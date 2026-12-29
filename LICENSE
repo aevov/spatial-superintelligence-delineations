@@ -10,14 +10,14 @@ not own. Read each section before reusing anything.
 
 1. DOCUMENTS — CC BY 4.0
 
-The prose and tables in README.md, NOTICE.md, VERIFICATION.md, CONNECTIONS.md, STATUS.md and REFERENCES.md are
-licensed under the Creative Commons Attribution 4.0 International licence. The canonical text is at
+The prose and tables in README.md, PRIORITY.md, NOTICE.md, VERIFICATION.md, CONNECTIONS.md, REFERENCES.md and
+STATUS.md are licensed under the Creative Commons Attribution 4.0 International licence. The canonical text is at
 https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
 https://creativecommons.org/licenses/by/4.0/deed.en
 
 The designated notice is carried under the same licence.
-`docs/uspace-arxiv-2612-41456-vs-opensi-delineation.pdf` is WPWakanda LLC's own delineation notice, and its text
-layer `docs/uspace.txt` is that file's extraction. `docs/estate-quotes.txt` carries six quotations from
+`docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf` is WPWakanda LLC's own delineation notice, and its
+text layer `docs/uspace-v2.txt` is that file's extraction. `docs/estate-quotes.txt` carries six quotations from
 estate repositories that publish under CC BY 4.0, each with its repository, commit and span.
 
 You may copy, redistribute, adapt and build commercially on these documents on one condition: attribution.

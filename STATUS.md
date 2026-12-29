@@ -23,7 +23,7 @@ The instrument is `check_delineations.py`, committed in this repository.
 | run | what it does |
 |---|---|
 | `python3 -I check_delineations.py` | 18 cells, offline, 0 findings, 5 named skips |
-| `python3 -I check_delineations.py --selftest` | 28 edits, one per cell, with `QUOTES`, `CITATION`, `STEMS`, `FILES` and `PINS` doubled, `LOCATORS` tripled and `BOUNDARY` quadrupled, each refused by the cell that grades it |
+| `python3 -I check_delineations.py --selftest` | 30 edits, one per cell, with `QUOTES`, `CITATION`, `STEMS`, `FILES`, `PINS` and `LICENSE` doubled, `LOCATORS` and `BOUNDARY` quadrupled, each refused by the cell that grades it |
 | `python3 -I check_delineations.py --pins ..` | re-reads the nine estate commits in `VERIFICATION.md` §3, the blob behind every span in `docs/estate-quotes.txt`, and both estate columns of `PRIORITY.md` §3 |
 | `python3 -I check_delineations.py --net` | re-reads the arXiv surfaces, the GitHub repository API and the Zenodo record behind `VERIFICATION.md` §1 and §8 |
 | `python3 -I check_delineations.py --census` | re-derives the block in `NOTICE.md` §4 from the paper's bytes and re-counts the artefact column of `PRIORITY.md` §3 |
@@ -75,16 +75,19 @@ Every line below is the last line of that run's stdout, copied rather than retyp
 
 | run | last stdout line | stamp |
 |---|---|---|
-| `python3 -I check_delineations.py` | `PASS 0 findings, 5 named skip(s)` | 2026-12-29T10:37:59Z |
-| `python3 -I check_delineations.py --selftest` | `SELFTEST PASS: 28 of 28 edits refused, 18 cells exercised, 0 failures` | 2026-12-29T10:37:59Z |
-| `python3 -I check_delineations.py --manifest` | `cells=18 …`, `mutants=28`, `pinned=9 arxiv_fields=3698 stems=36 word=15`, 13 `file` lines | 2026-12-29T10:38:05Z |
-| `python3 -I check_delineations.py --pins ..` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T10:38:05Z |
-| `... --pins .. --net` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T10:38:05Z |
-| `... --pins .. --net --census` | `PASS 0 findings, 0 named skip(s)` | 2026-12-29T10:38:07Z |
-| `... --pins .. --net --census --cascade` | `PASS 0 findings, 0 named skip(s)`, after the six-rung readout whose Λ24 line reads `+11.94 % from the theorem` | 2026-12-29T10:38:09Z |
+| `python3 -I check_delineations.py` | `PASS 0 findings, 5 named skip(s)` | 2026-12-29T11:03:44Z |
+| `python3 -I check_delineations.py --selftest` | `SELFTEST PASS: 30 of 30 edits refused, 18 cells exercised, 0 failures` | 2026-12-29T11:03:52Z |
+| `python3 -I check_delineations.py --manifest` | `cells=18 …`, `mutants=30`, `pinned=9 arxiv_fields=3698 stems=36 word=15`, 13 `file` lines | 2026-12-29T11:03:52Z |
+| `python3 -I check_delineations.py --pins ..` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T11:03:53Z |
+| `... --pins .. --net` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T11:03:54Z |
+| `... --pins .. --net --census` | `PASS 0 findings, 0 named skip(s)` | 2026-12-29T11:03:58Z |
+| `... --pins .. --net --census --cascade` | `PASS 0 findings, 0 named skip(s)`, after the six-rung readout whose Λ24 line reads `+11.94 % from the theorem` | 2026-12-29T11:04:01Z |
 
 The estate root in those runs is the directory holding the eight clones named in `CONNECTIONS.md`; the flags take
-it as an argument, so no absolute path enters this record. The offline run's five named skips are
+it as an argument, so no absolute path enters this record. Two of the added edits fall on [LICENSE](LICENSE): one replaces the committed text-layer path with the superseded
+revision's, which the `LOCATORS` cell refuses because that file is not in the record, and one drops `PRIORITY.md` from
+the licence's section 1 list, which the `LICENSE` cell refuses because the record commits that document. The offline
+run's five named skips are
 `PINS: the estate, arXiv and paper reads are not run` and four `PACK` skips, one for each column the `--census`
 and `--pins` reads re-count. `--pins` alone clears three of the four, `--census` clears the last.
 

@@ -91,6 +91,9 @@ DOCS = ("README.md", "PRIORITY.md", "NOTICE.md", "VERIFICATION.md", "CONNECTIONS
         "STATUS.md")
 NOTICE_PDF = "docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf"
 NOTICE_TXT = "docs/uspace-v2.txt"
+# The notice's first revision is stated as superseded in README.md section 2 by its digest and byte count. Its two
+# paths are not committed here, so a page that cites one of them cites a file this record does not hold.
+SUPERSEDED_PATHS = ("docs/uspace.txt", "docs/uspace-arxiv-2612-41456-vs-opensi-delineation.pdf")
 INVENTORY = tuple(sorted(DOCS + ("LICENSE", "CITATION.bib", "check_delineations.py", NOTICE_PDF,
                                  NOTICE_TXT, "docs/estate-quotes.txt")))
 
@@ -1264,6 +1267,10 @@ def cell_locators(root, texts, ctx):
         m = stale.search(texts[name])
         if m:
             out.append("LOCATORS %s cites %r, a text layer this record does not commit" % (name, m.group(0)))
+    for name in DOCS + ("LICENSE", "CITATION.bib"):
+        for path in SUPERSEDED_PATHS:
+            if path in texts[name]:
+                out.append("LOCATORS %s cites %r, a path this record does not commit" % (name, path))
     ff = [i for i, f in enumerate(layer, 1) if "\x0c" in f]
     m = re.search(r"the marker sits at the end of\s+fields ([0-9, ]+?)\u2014", texts["REFERENCES.md"], re.S)
     if not m:
@@ -1776,6 +1783,10 @@ def cell_license(root, texts, ctx):
             out.append("LICENSE the section that states %r is gone" % need)
     if "PRIOR ART" not in lic:
         out.append("LICENSE the prior-art section is missing, which is where this record bounds an audit of a description")
+    one = lic.split("2. CHECKER", 1)[0]
+    for name in DOCS:
+        if name not in one:
+            out.append("LICENSE section 1 does not name %s, a document this record commits" % name)
     if "| licence | CC BY 4.0" not in texts["STATUS.md"]:
         out.append("LICENSE STATUS.md no longer points at the licence the record states")
     ctx["licence_sections"] = len(sections)
@@ -2201,6 +2212,14 @@ def _mutate_readme_assertion(s):
                      "- The estate's substrate executes the mirror operator as a hardware primitive")
 
 
+def _mutate_license_superseded(s):
+    return s.replace("docs/uspace-v2.txt", "docs/uspace.txt", 1)
+
+
+def _mutate_license_docs(s):
+    return s.replace("PRIORITY.md, ", "", 1)
+
+
 MUTANTS = (
     ("AUDIT", "README.md", _mutate_readme, "this record's verdict for"),
     ("STEMS", "NOTICE.md", _mutate_notice_stems, "verdict"),
@@ -2218,6 +2237,8 @@ MUTANTS = (
     ("CITATION", "CITATION.bib", _mutate_citation, "no document of this record carries"),
     ("CITATION", "CITATION.bib", _mutate_citation_revision, "does not name the designated file"),
     ("LICENSE", "LICENSE", _mutate_license, "is gone or renamed"),
+    ("LOCATORS", "LICENSE", _mutate_license_superseded, "a path this record does not commit"),
+    ("LICENSE", "LICENSE", _mutate_license_docs, "section 1 does not name"),
     ("BOUNDARY", "STATUS.md", _mutate_status_path, "machine-local path"),
     ("BOUNDARY", "README.md", _mutate_readme_assertion, "hardware operation"),
     ("BOUNDARY", "README.md", _mutate_boundary_fragment, "fragment"),
