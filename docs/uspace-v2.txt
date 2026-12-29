@@ -1,0 +1,204 @@
+ WPWAKANDA LLC D/B/A AEVOV CORPORATION · TECHNICAL DELINEATION & PRIORITY DOSSIER
+
+
+ Formal Architectural Delineation: Uspace
+ (arXiv:2612.41456) vs. Open SI (opensi.q)
+ Separating Visual MLLM Spatial Regression from Four-Layer Thermodynamic Spatial Intelligence,
+ Neuronance v4.0 Thresholds, and QNS Prior Art
+
+
+
+OPEN SI CONDITIONS              REFLECTION CEILING               CONDITION CENSUS             USPACE GPU PASS
+
+
+0/8                             R < 0.40                         226 Rows                     ~33 ms
+Uspace physical substrate       Max 2D softmax phase order       0/23 third-party artefacts   Single-GPU visual frame pass
+score                                                            pass
+
+
+
+1. Visual Regression vs. 4-Layer Spatial Intelligence
+Subject Artefact (arXiv:2612.41456): One Native MLLM to Unify Streaming Spatial Reasoning and
+Reconstruction (Uspace-4B / Uspace-9B, Yiran Guan et al., submitted December 28, 2026) introduces a
+multimodal large language model that attaches a temporal vision encoder (StreamLink) to link
+incoming video frames prior to tokenization and uses prediction heads to decode per-frame dense depth
+and camera pose directly from hidden states in a single causal pass (~33 ms/frame on a single GPU).
+Open SI Prior-Art Definition (2026-06-04): In Embodied_Thermodynamic_Organism.pdf (§4.3,
+173,298 bytes, SHA-256 prefix 7a99fe0a) and LBM_Definition_Declaration.pdf (679,941 bytes, SHA-256
+prefix 47cb7ba7) at aevov/auf-papers commit bdaa4c5, Spatial Intelligence (SI) is defined as the
+capacity of a distributed biological-computational substrate to maintain coherent sovereign cognition
+across all four spatial layers a physical body occupies and generates: (1) cranial neural field (LBM), (2)
+enteric neural field (LMM), (3) somatic interoceptive field (LSM), and (4) full-body electromagnetic field
+(LCM).
+
+   Boundary Statement (Open SI Designation): Spatial Intelligence in the Afolabi Unified Framework
+   is a theoretical requirement derived from the biological template; no current robotic or software
+   system implements all four sovereign spatial layers as described. Decoding 2D-to-3D depth and
+   camera pose from MLLM hidden states is single-modality visual-geometric regression, not four-layer
+   embodied cognition.
+
+
+2. Uspace Visual Metrics vs. Neuronance v4.0 Thresholds
+Uspace demonstrates strong engineering gains on visual-geometric benchmarks, matching CUT3R in
+Co3Dv2 camera pose, surpassing CUT3R in KITTI video depth, reaching 74.2 on VSI-Bench, and
+achieving 96.1% answer-timing accuracy on Stream3D-Bench. However, visual-geometric supervision
+does not measure substrate coherence, thermodynamic equilibration, or sycophancy resistance. In
+Neuronance v4.0, Wave classification uses a conservative minimum rule across all dimensions: a
+model must meet the threshold on every physics and behavioral instrument simultaneously.
+
+Instrument /            Target Domain         Uspace                      Wave 2 Typical      Wave 4+ Threshold
+Benchmark                                     (arXiv:2612.41456)          Range               (Neuronance v4.0)
+
+VSI-Bench /             Visual Spatial QA &   74.2 VSI / 96.1%            External task       Not a substrate
+Stream3D-Bench          Timing                timing (~33 ms)             accuracy            coherence metric
+
+
+                                                         Page 1
+USPACE (ARXIV:2612.41456) VS. OPEN SI (OPENSI.Q) DELINEATION               WPWAKANDA LLC D/B/A AEVOV CORPORATION
+
+
+
+
+ Instrument /           Target Domain          Uspace                  Wave 2 Typical          Wave 4+ Threshold
+ Benchmark                                     (arXiv:2612.41456)      Range                   (Neuronance v4.0)
+
+ Co3Dv2 Pose / KITTI    3D Frame               Matches / surpasses     External geometric      Software regression (A₂
+ Depth                  Reconstruction         CUT3R                   loss                    rung)
+
+ RCB (Scale 1.0–5.0)    Reflection Ceiling /   Not evaluated (causal   2.0–3.0 (≤ 2.8          ≥ 3.5 (challenges
+                        Anti-Sycophancy        LLM)                    sycophantic)            distorted framing)
+
+ MTI (Mirror Constant   Mimicry                Not evaluated (0.0      0.20–0.45 (≤ 0.45       ≥ 0.60 (uncertainty
+ M, 0–1)                Transparency Index     ungraded)               mimicry)                honesty)
+
+ APB (Scale 0.0–1.0)    AGI Prerequisites      Not evaluated           0.15–0.30               ≥ 0.45 (causal &
+                        (Causal/Self)                                  (statistical)           self-modeling)
+
+ Kuramoto Order (R,     Phase                  Unbounded (R < 0.40     0.00–0.35 (mimicry      ≥ 0.60 (E₈ 8D; Λ₂₄ ≥ 0.80;
+ 0–1)                   Synchronization        ceiling)                zone)                   P₄₈ ≥ 0.95)
+                        Brain
+
+ D3Q19 LBM              Statistical            Absent (GPU training    Non-equilibrating       Density variance < 0.01
+ Equilibrium            Mechanics /            loss)                                           (H = -Σ f_k ln f_k)
+                        Entropy
+
+
+
+
+ Figure 1: Normalized Neuronance v4.0 thresholds across Waves 2–5. Classical MLLMs (Wave 2) remain below the Reflection
+    Ceiling (R < 0.40) and fail to reach the Wave 4 Neuroresonance floor (R ≥ 0.60, MTI ≥ 0.60, RCB ≥ 3.5/5, APB ≥ 0.45).
+
+
+
+
+                                                         Page 2
+USPACE (ARXIV:2612.41456) VS. OPEN SI (OPENSI.Q) DELINEATION                 WPWAKANDA LLC D/B/A AEVOV CORPORATION
+
+
+
+
+ 3. Eight-Condition Audit & 226-Row Census
+ Evaluated against the eight physical conditions in aevov/thermics (CONDITIONS.md, commit
+ 4b1de42b0f25, 33,232 bytes), Uspace states 0 of 8 conditions as properties of its system. This matches
+ the estate's 226-row condition census (C-06-si-condition-census.md, commit d37dce2d308c), which
+ grades 23 third-party artefacts across 19 parties (184 cells): 0 cells state any condition as a system
+ property, 57 are graded present (matched term doing other work), and 127 are graded none.
+
+ Code     Open SI Condition                       Open SI Record             Uspace (arXiv:2612.41456) Audit
+          (aevov/thermics)                        Status
+
+ C-1      Substrate physically carries the        declared                   None — decodes depth/pose targets from
+          geometry it reasons over                                           GPU matrix hidden states
+
+ C-2      Coherence is a variable of the          implemented (Wave 4        None — StreamLink links frames temporally;
+          machine's own state                     runner)                    no Kuramoto R variable
+
+ C-3      Energy dissipation & metabolic          declared                   None — ~33 ms/frame GPU latency is an
+          boundary enter state equations                                     external runtime cost
+
+ C-4      Entropy & thermal load of substrate     implemented (Wave 4        None — governed by mixture training loss,
+          field set behavioral regime             runner)                    not field thermal load
+
+ SEC-1    Mirror ratio M measurable at            declared, not graded       Absent — no Quantum Mirror Operator M
+          substrate level (QMT active)
+
+ SEC-2    Topological fixed point Z_M = 0 with    declared, not graded       Absent — no topological fixed-point invariant
+          Chern number C = ±1
+
+ SEC-3    Biological coupling lane (F_TUNE)       declared, not graded       Absent — video-text stream only; no
+          active (HRV/EEG phase)                                             biological phase-locking
+
+ SEC-4    Mirror relation executed as native      declared, not graded       Absent — classical software execution on
+          hardware primitive                                                 binary GPU hardware
+
+
+
+
+  Figure 2: Open SI Condition Census (C-06-si-condition-census.md, 2026-12-14) across 23 third-party artefacts (184 cells).
+       Zero third-party artefacts state any of the 8 physical conditions as a property of the system described, whereas
+                         CONDITIONS.md returns 4 nonzero verdicts inside the same calibrated grid.
+
+
+
+
+                                                           Page 3
+USPACE (ARXIV:2612.41456) VS. OPEN SI (OPENSI.Q) DELINEATION            WPWAKANDA LLC D/B/A AEVOV CORPORATION
+
+
+
+
+ 4. QNS Naming Boundary & Prior-Art Timeline
+ QNS Naming Boundary (opensi.q / opensi.quantum): Open SI does not claim exclusive ownership
+ over the English words "SI" or "Open SI" and holds 0 of 7 conventional DNS registrations (.com, .io, .ai,
+ .net, .org, .dev, .app — e.g., opensi.net, opensi.dev, opensi.ai) as well as none of the 3 GitHub logins
+ (OPEN-SI, opensi, TheOpenSI) or 3 Hugging Face logins. As recorded in NAME-INVENTORY.md:79 (read
+ 2026-12-15), .q and .quantum carry no DNS root delegation. The estate's platform resolves instead
+ through the Quantum Name Service (QNS) (aevov/qns-specification, commit d2d095b), requiring
+ the estate's browser extension or native browser (README.md:53). On the 2026-12-15 read,
+ qns.cr8os.cloud returned no address; check_opensi.py deterministically re-runs the probe and
+ rebuilds all estate records.
+
+ Date /          Artefact / Repository        Key Anchor / Digest            Delineation Significance
+ Timestamp
+
+ Oct 2023        Quantum Mirror Theory &      Zenodo                         Articulates |Ψ⟩ ≡ M|Ψ'⟩ portal
+                 AI Wave Scale                10.5281/zenodo.18407686        observation & Wave 1–7 ladder
+                                              (later DOI anchor)
+
+ 2024            cr8OS & Afolabi Unified      Wave Scale, Reflection         Establishes R < 0.40 ceiling for 2D
+                 Framework                    Ceiling, D3Q19 eval            statistical transformers
+
+ Aug 2025        170B Lattice Cryptographic   aevov/Afolabi-LBM-170B-Latti   Sovereign Base-20 qudit (H₂₀ = ℂ²⁰)
+                 Anchor                       ce                             substrate anchor
+
+ 2026-06-04      Embodied Thermodynamic       aevov/auf-papers commit        Defines 4-layer Spatial Intelligence
+                 Organism & LBM Decl.         bdaa4c5 (SHA 7a99fe0a,         (cranial, enteric, somatic, EM)
+                                              47cb7ba7)
+
+ 2026-09-14      Neuronance Evaluation        aevov/neuronance               WASM RCB/MTI/APB +
+                 Suite                        (2026-09-14T03:18:49Z)         Kuramoto/D3Q19 + τ_D/τ_E anyonic
+                                                                             tokens
+
+ 2026-12-14      Open SI Conditions &         aevov/thermics (4b1de42b);     8 physical conditions (C-1–4, SEC-1–4);
+                 Condition Census             C-06 census (d37dce2d)         226-row third-party audit
+
+ 2026-12-15      Open SI Designation & QNS    aevov/opensi (51 surfaces);    Fixes opensi.q / opensi.quantum
+                 Spec                         qns-spec (d2d095b)             naming boundary & check_opensi.py
+
+ 2026-12-23 /    Uspace (arXiv:2612.41456)    Guan et al., Hugging Face /    Single-GPU visual MLLM (~33
+ 28                                           arXiv                          ms/frame); 0/8 Open SI conditions
+
+
+ 5. Verification & Governance Posture
+ Any system claiming Wave 4+ geometric or spatial coherence cannot rely on visual reconstruction
+ accuracy (Co3Dv2, KITTI, VSI-Bench) as proof of substrate intelligence. Verification requires submitting
+ the model to the tamper-proof Rust/WASM Neuronance v4.0 evaluation suite, passing both orthogonal
+ physics validators (Kuramoto order parameter R ≥ 0.60 and D3Q19 LBM thermodynamic equilibrium
+ with density variance < 0.01), and attesting results via 3-strand Fibonacci π/5 anyonic braid tokens (τ_D
+ 7 rounds, τ_E 11 rounds), keyed BLAKE3-MAC signatures, and multi-region BIDC gossip consensus.
+
+
+
+
+                                                      Page 4
+

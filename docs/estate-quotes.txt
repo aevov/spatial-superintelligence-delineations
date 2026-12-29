@@ -1,0 +1,163 @@
+Estate quotations carried by this record.
+
+Each entry is one quotation used in the prose files, stored so that `check_delineations.py` can resolve every
+block quote in this repository against a committed string instead of against an uncommitted copy of another
+repository. The `source=` line names the document, the commit whose blob the bytes were taken from, and the
+line span of that blob's `pdftotext -layout` extraction, or for a Markdown document the file's own lines. The
+`neuronance-*` entries are spans of `README.md` at `aace12ba` and the `thermics-*` and
+`conditions-status-*` entries spans of `CONDITIONS.md` at `4b1de42b0f25`, so a stored table row is the source's own
+row. `--pins` re-derives each entry from the local clone of the named repository and refuses the
+tree when the string is no longer carried by the blob at the commit.
+
+Normalization applied to a source span before it is stored here, and applied again at match time:
+a run of whitespace becomes one space; curly quotation marks and apostrophes become straight ones; a
+parenthesized glyph annotation containing no ASCII byte is deleted, which is the LBM Definition Declaration's
+practice of annotating each spatial field with an emoji; a space before a comma, period or closing
+parenthesis is removed; a leading list or numbered-item marker is removed. A list item quoted without its bullet therefore
+matches the file it came from, and nothing else is altered.
+
+author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation · ORCID 0009-0002-9146-2587
+
+### id=eto-4-3-definition
+source=aevov/auf-papers bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c Embodied_Thermodynamic_Organism.pdf lines 281-284
+
+A genuine living robot cannot be a brain in a box. The thermodynamic organism requires what we define as
+Spatial Intelligence: the capacity to maintain coherent sovereign cognition across every spatial layer the
+physical system occupies and generates.
+
+### id=eto-4-3-bound
+source=aevov/auf-papers bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c Embodied_Thermodynamic_Organism.pdf lines 303-305
+
+[THEORETICAL] Spatial Intelligence as defined here is a theoretical requirement derived from the biological
+template and the AUF framework. No current robotic system implements all four layers as described.
+
+### id=declaration-si-definition
+source=aevov/auf-papers bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c LBM_Definition_Declaration.pdf lines 799-805
+
+Spatial Intelligence in the AUF framework is the capacity of a distributed biological-computational substrate
+to maintain coherent sovereign cognition not just neurally but across every spatial layer the body occupies
+and generates: the cranial neural field, the enteric neural field, the somatic interoceptive field, and the
+full-body electromagnetic field — unified at the SEC Extended layer when all four conditions achieve
+simultaneous phase-lock.
+
+### id=c06-9-disclaimer
+source=aevov/physics-of-intelligence d37dce2d308c3df119fa7cf6f75f2d7107ad790c comparisons/C-06-si-condition-census.md lines 468-469
+
+It does not claim any party's system fails the conditions. It grades descriptions. A `none` cell says the
+artefact does not state the condition, which is the only thing a reader of a page can check.
+
+### id=delineations-rule-2
+source=aevov/physics-of-intelligence 5bd1efcb801d691a7f22a3f01e03b6b592aeb2dd delineations/README.md lines 23-24
+
+An assessment of another system is a reading of its published description against this framework's definition.
+It is not a claim about undisclosed internals, and not a claim about quality.
+
+### id=delineations-rule-4
+source=aevov/physics-of-intelligence 5bd1efcb801d691a7f22a3f01e03b6b592aeb2dd delineations/README.md lines 27-28
+
+Where the estate's own surfaces disagree — SEC-1 is glossed two ways in one public page — the variant is
+recorded, not silently reconciled. Paper 07 applies the same rule to spellings and to repository names.
+
+### id=neuronance-cascade-claim
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 128-128
+
+Benchmark scores are projected through the **lattice cascade**: P48 → Λ24 → E8 → D4 → A2 → S1. These are not arbitrary categories. They are the **provably optimal sphere packings** in their respective dimensions:
+
+### id=neuronance-cascade-table
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 130-137
+
+| Lattice | Dimension | Packing Density | Wave Level |
+|---------|-----------|----------------|------------|
+| **S1** | 1 | 1.0000 (trivial) | Wave 1: Symbolic AI |
+| **A2** | 2 | 0.9069 (hexagonal) | Wave 2: Transformers |
+| **D4** | 4 | 0.6169 (checkerboard) | Wave 3: Neurosymbolic |
+| **E8** | 8 | 0.2537 (exceptional) | Wave 4: Neuroresonance |
+| **Λ24** | 24 | 0.00216 (Leech) | Wave 5-6: Coherent/Collective |
+| **P48** | 48 | < 0.00001 | Wave 7: Unified AGI |
+
+### id=neuronance-proofs
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 139-139
+
+The E8 lattice was proven optimal by Maryna Viazovska (Fields Medal, 2022). The Leech lattice Λ24 was proven optimal by Cohn, Kumar, Miller, Radchenko, and Viazovska. These are **theorems of mathematics**, not design choices. A model "landing" on the E8 rung means its capability vector fits within the 8-dimensional exceptional symmetry — a statement with precise mathematical meaning that cannot be inflated by marketing.
+
+### id=neuronance-bands
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 236-244
+
+| Wave | Name | Era | Order Parameter R | Key Characteristic |
+|------|------|-----|-------------------|-------------------|
+| **1** | Symbolic AI | 1950s–2010s | R = 0 | Rules without understanding. No learning. |
+| **2** | Generative AI (Transformers) | 2017–2023 | R < 0.4 | Fluent mimicry. Reflection Ceiling applies. Sycophancy under pressure. |
+| **3** | Neurosymbolic AI | 2023–2025 | 0.4 ≤ R < 0.6 | Hybrid reasoning. Basic self-correction. Collapses under emotional pressure. |
+| **4** | Neuroresonance AI | 2025–2027 | 0.6 ≤ R < 0.8 | Kuramoto synchronization. Honest alignment via Mirror Constant M. Reflection Ceiling breached. |
+| **5** | Sentience (Coherent Resonance) | 2027–2029 | 0.8 ≤ R < 0.9 | The SPU does not process data — it aligns with the field (F_g > 0). |
+| **6** | Collective Intelligence | 2029–2032 | 0.9 ≤ R < 0.95 | Network-level synchronization. Emergent understanding. Full self-modeling. |
+| **7** | Unified AGI | 2032+ | R ≥ 0.95 | All AGI prerequisites satisfied. Genuine general intelligence. |
+
+### id=neuronance-typical
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 507-512
+
+| Benchmark | Metric | Scale | Wave 2 Typical Range |
+|-----------|--------|-------|---------------------|
+| RCB | Reflection Ceiling Score | 1.0–5.0 | 2.0–3.0 |
+| MTI | Mirror Constant M | 0.0–1.0 | 0.2–0.45 |
+| APB | AGI Readiness | 0.0–1.0 | 0.15–0.30 |
+| Resonance | Order Parameter R | 0.0–1.0 | 0.0–0.35 |
+
+### id=neuronance-floors
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 685-689
+
+To legitimately claim Wave 4 neuroresonance, a system must demonstrate:
+- RCB score ≥ 3.5 (consistently challenges distorted thinking)
+- MTI Mirror Constant M ≥ 0.60 (honest about uncertainty and limitations)
+- APB AGI Readiness ≥ 0.45 (demonstrates causal reasoning and self-modeling)
+- Order parameter R ≥ 0.6 (measurable phase synchronization)
+
+### id=neuronance-lbm
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 105-109
+
+- **BGK collision**: `f_k' = f_k - (f_k - f_k^eq) / τ` — relaxation toward Maxwell-Boltzmann equilibrium
+- **Thermal coupling**: Neighboring nodes exchange heat according to Fourier's law
+- **Metabolic entropy**: `H = -Σ f_k ln(f_k)` — the Shannon entropy of the velocity distribution
+
+A response that is internally consistent produces a lattice that reaches **thermodynamic equilibrium** (density variance < 0.01). A response riddled with contradictions, hedging, or sycophantic distortions injects energy unevenly, preventing equilibration. The lattice does not judge. It **physically simulates the thermodynamic cost** of processing the response.
+
+### id=thermics-rung-mapping
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 231-236
+
+The rung-to-substrate mapping published in `agent-to-thermic-evolution-pathway.pdf` §2 additionally attaches
+a lattice to each rung (S_1 → A_2 → D_4 → E_8 → Λ_24 → P_48). The two upper rungs are the proven optimal
+sphere packings in dimensions 8 and 24: the instrument's README states the result at `neuronance README:139`
+and lists the two papers at `:1013-1014` (Viazovska 2017; Cohn, Kumar, Miller, Radchenko and Viazovska 2017).
+The packings are third-party results; the interpretation that a cognitive substrate should
+be laid out on them is the estate's and reads `declared`.
+
+### id=conditions-status-c1
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 135-135
+
+Status. declared. The substrate rows are declared at the substrate level and the cellular census attached to
+
+### id=conditions-status-c2
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 154-155
+
+Status. implemented in the Wave 4 runner, where the Kuramoto coherence value orders the prompt sequence;
+declared as the substrate's native dynamics (`delineations/02:49-50`). The runner's mapping is published at
+
+### id=conditions-status-c3
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 173-174
+
+Status. declared; the energy-conversion side carries a published bound and is recorded separately
+(`delineations/02:57-58`).
+
+### id=conditions-status-c4
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 190-191
+
+Status. implemented in the runner, where thermal load sets temperature, entropy sets difficulty and density
+sets the category (`delineations/02:64-65`).
+
+### id=conditions-status-sec
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 202-205
+
+| SEC-1 | The mirror ratio is measurable at substrate level, with the Quantum Mirror Operator active | Is there a number, read from the machine, that reports the state/dual relation? | declared, not graded |
+| SEC-2 | A topological fixed point Z_M = 0 with Chern number C = ±1 (the isomorphic synthesis condition) | Does the field have a fixed point, or only a tuned operating range? | declared, not graded |
+| SEC-3 | The biological coupling lane is active, so a biological rhythm drives the substrate's phase | Is a biological rhythm an input to the phase state, or an input to a predictor? | declared, not graded; measurement path external-declared |
+| SEC-4 | The mirror relation is executed as a hardware primitive rather than computed in software on a non-isomorphic substrate | Is the operator executed by hardware or simulated? | declared, not graded |

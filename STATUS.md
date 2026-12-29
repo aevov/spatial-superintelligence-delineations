@@ -1,0 +1,133 @@
+# Status of this record
+
+Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). This file carries the stamps, the gate
+results, the reproduction commands, and the work this record leaves undone. Author: Babatope Afolabi · WPWakanda
+LLC d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
+
+## 1. The record
+
+| | |
+|---|---|
+| repository | `aevov/spatial-superintelligence-delineations` |
+| version | 1.0 |
+| designated document | the notice at its second revision, `docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf`, `README.md` §2 |
+| notice reference date | 2026-12-28, the date the notice's §1 places the artefact's submission on |
+| built | 2026-12-29, from the reads in §4 |
+| rendering | `https://huggingface.co/spaces/wpwakanda/spatial-delineations` |
+| licence | CC BY 4.0 for the documents and the checker, `LICENSE` §1 and §2 |
+
+## 2. Gate
+
+The instrument is `check_delineations.py`, committed in this repository.
+
+| run | what it does |
+|---|---|
+| `python3 -I check_delineations.py` | 18 cells, offline, 0 findings, 5 named skips |
+| `python3 -I check_delineations.py --selftest` | 28 edits, one per cell, with `QUOTES`, `CITATION`, `STEMS`, `FILES` and `PINS` doubled, `LOCATORS` tripled and `BOUNDARY` quadrupled, each refused by the cell that grades it |
+| `python3 -I check_delineations.py --pins ..` | re-reads the nine estate commits in `VERIFICATION.md` §3, the blob behind every span in `docs/estate-quotes.txt`, and both estate columns of `PRIORITY.md` §3 |
+| `python3 -I check_delineations.py --net` | re-reads the arXiv surfaces, the GitHub repository API and the Zenodo record behind `VERIFICATION.md` §1 and §8 |
+| `python3 -I check_delineations.py --census` | re-derives the block in `NOTICE.md` §4 from the paper's bytes and re-counts the artefact column of `PRIORITY.md` §3 |
+| `python3 -I check_delineations.py --cascade` | prints the six rungs recomputed from `math.pi` and `math.factorial` against `README.md` §7 and the estate's own ladder table |
+| `python3 -I check_delineations.py --manifest` | prints the cell list, the file inventory and the pinned counts |
+
+The recorded outputs, with their stamps, are in §5. A reader who wants to see a cell fail runs `--selftest`;
+the cell names in that output are the cell names in this record's prose.
+
+## 3. What a reviewer runs
+
+```sh
+git clone https://github.com/aevov/spatial-superintelligence-delineations
+cd spatial-superintelligence-delineations
+python3 -I check_delineations.py --manifest
+python3 -I check_delineations.py
+python3 -I check_delineations.py --selftest
+```
+
+No credential, no network and no other repository is needed for those three. The flags in §2 that do reach
+outside take the local clone roots as arguments, so the reviewer's own paths never enter the record.
+
+## 4. Read stamps
+
+| what was read | value | when |
+|---|---|---|
+| the designated notice and its text layer | 239,867 and 12,188 bytes, 4 pages, digests in `README.md` §2 | 2026-12-29T10:29:40Z |
+| arXiv abstract page | HTTP 200, 43,036 bytes, prefix `a518f2086fcfe555` | 2026-12-29T05:19Z |
+| arXiv Atom API | HTTP 200, 3,538 bytes, `<published>2026-12-24T18:59:56Z` | 2026-12-29T05:17:33Z |
+| arXiv v1 PDF | HTTP 200, 5,277,589 bytes, prefix `d2aa58acb5012233`, 21 pages | 2026-12-29T05:17Z |
+| the graded text of the paper | 100,123 bytes, 3,698 `\n`-delimited fields, prefix `08a38e5ffb370f77` | same |
+| `aevov/thermics` `CONDITIONS.md` | 33,232 bytes at `4b1de42b0f25`, author instant 2026-12-14T03:00:40Z | 2026-12-29T05:55:31Z |
+| `aevov/physics-of-intelligence` `comparisons/C-06-si-condition-census.md` | 56,796 bytes at `d37dce2d308c`, 226 published lines | same |
+| `aevov/auf-papers` ETO and declaration | 173,298 and 679,941 bytes at `bdaa4c54e6b3` | same |
+| `aevov/auf-papers` tier document | 8,506 bytes at `38f6b02dfe14` | same |
+| `aevov/neuronance-…` `README.md` | 74,242 bytes at `aace12ba246b` | same |
+| `aevov/opensi` `DESIGNATION.md` | 8,681 bytes at `aa7a1563f2d8` | same |
+| `aevov/qns-specification` `README.md:107` | names `opensi.q` and `opensi.quantum`, at `18092e5be12b` | same |
+| `aevov/physics-of-intelligence` `delineations/` | 8 files and `README.md`, tip `5bd1efcb801d`, index line 3 | same |
+| `aevov/neuronance-…` repository creation | 2026-09-14T03:18:49Z | 2026-12-29T05:14Z |
+
+The notice's first revision, 184,882 bytes at `CreationDate` 2026-12-29T03:55:01Z, is not committed here and is
+graded by no cell; `README.md` §2 records it as superseded, and the estate-verification marks this record drew
+against it are not carried forward.
+
+## 5. Recorded instrument output
+
+Every line below is the last line of that run's stdout, copied rather than retyped. Python 3.12.3, `python3 -I`.
+
+| run | last stdout line | stamp |
+|---|---|---|
+| `python3 -I check_delineations.py` | `PASS 0 findings, 5 named skip(s)` | 2026-12-29T10:37:59Z |
+| `python3 -I check_delineations.py --selftest` | `SELFTEST PASS: 28 of 28 edits refused, 18 cells exercised, 0 failures` | 2026-12-29T10:37:59Z |
+| `python3 -I check_delineations.py --manifest` | `cells=18 …`, `mutants=28`, `pinned=9 arxiv_fields=3698 stems=36 word=15`, 13 `file` lines | 2026-12-29T10:38:05Z |
+| `python3 -I check_delineations.py --pins ..` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T10:38:05Z |
+| `... --pins .. --net` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T10:38:05Z |
+| `... --pins .. --net --census` | `PASS 0 findings, 0 named skip(s)` | 2026-12-29T10:38:07Z |
+| `... --pins .. --net --census --cascade` | `PASS 0 findings, 0 named skip(s)`, after the six-rung readout whose Λ24 line reads `+11.94 % from the theorem` | 2026-12-29T10:38:09Z |
+
+The estate root in those runs is the directory holding the eight clones named in `CONNECTIONS.md`; the flags take
+it as an argument, so no absolute path enters this record. The offline run's five named skips are
+`PINS: the estate, arXiv and paper reads are not run` and four `PACK` skips, one for each column the `--census`
+and `--pins` reads re-count. `--pins` alone clears three of the four, `--census` clears the last.
+
+### 5.1 The Space that renders this record
+
+`spaces/wpwakanda/spatial-delineations` is a static Space whose 12 pages carry the seven documents of §1, built by
+that lane's `make_space.py` out of the record read at one commit of this repository, and graded by that lane's
+`check_space.py` over the built tree. The Hub card is uploaded there under the name `README.md`, so the lane keeps
+its local copy as `hub-card.md`.
+
+| read on the built tree | last stdout line | stamp |
+|---|---|---|
+| `python3 -I check_space.py` | `SPATIAL-DELINEATIONS SPACE PASS: 0 findings over 16 files` | 2026-12-29T06:13:38Z |
+| `python3 -I check_space.py --selftest` | `SPATIAL-DELINEATIONS SPACE selftest PASS: 9 cells graded, 13 mutants, 0 failures` | 2026-12-29T06:13:39Z |
+| `python3 -I check_space.py --served` | `SPATIAL-DELINEATIONS SPACE served PASS: 17 routes, 0 unread, 0 drift` | 2026-12-29T06:13:54Z |
+
+| write to the Space | commit | date the Hub printed |
+|---|---|---|
+| the repository's own initial commit | `ab5d4c4` | 2026-12-29T06:12:58Z |
+| the card | `0c28d9b` | 2026-12-29T06:12:59Z |
+| the 15 page, stylesheet and robot files | `63d5f32` | 2026-12-29T06:13:00Z |
+| the scaffold file this build does not emit | `e6e13a8` | 2026-12-29T06:13:00Z |
+
+Those three reads were taken against the Space built from the record's earlier history, which carried the notice's
+first revision. That history is being replaced by one corrected commit, so the figure printed on each page is the
+commit the next build takes and not a commit named here; §5.1 is re-stamped when that build lands.
+
+## 6. Work not done here
+
+- No sibling estate repository cites this record. `aevov/opensi`'s holder inventory, `aevov/thermics`,
+  `aevov/physics-of-intelligence` `comparisons/C-06` and `aevov/ten-commandments-of-intelligence` do not name
+  it, and this record does not edit them.
+- The notice's register words `None` and `Absent` are recorded against the census's own vocabulary
+  (`none`, `present`, `stated`), not corrected in the notice. Amending the estate's published PDF is the owner's
+  call.
+- The Λ24 density is not corrected anywhere. `README.md` §7 counts the reach: one occurrence each in 3 of the
+  64 PDFs at `aevov/auf-papers` tip, one at `aevov/neuronance` `README.md:136`, one in the notice. The value
+  `0.00192` is printed in none of them. Correcting four published surfaces, and the Space renderings of two of
+  them, is a decision for the owner.
+- `aevov/physics-of-intelligence` `delineations/README.md:3` prints "Seven papers" while the directory holds
+  eight. Recorded in `CONNECTIONS.md` §2, not amended.
+- C-06's instrument is not in its repository. `CONNECTIONS.md` and `NOTICE.md` §4 carry the stem lists this
+  record uses so this artefact's read is reproducible; the other 23 remain reproducible only from the rows
+  C-06 publishes.
+- The `--census` read needs the paper's bytes, which are not committed here for licence reasons
+  (`REFERENCES.md` §5). A reviewer fetches them with the command in `VERIFICATION.md` §7.

@@ -1,0 +1,69 @@
+Licence terms for this repository
+
+Copyright (c) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation.
+ORCID 0009-0002-9146-2587. Reference record 2026-12-28, version 1.0.
+
+This repository distinguishes three classes of material: the estate documents it records, the checker that grades
+them, and the mechanisms those documents describe. The first two carry a licence, the third does not. It then
+states the position on third-party material, because this record audits a notice about a paper the estate does
+not own. Read each section before reusing anything.
+
+1. DOCUMENTS — CC BY 4.0
+
+The prose and tables in README.md, NOTICE.md, VERIFICATION.md, CONNECTIONS.md, STATUS.md and REFERENCES.md are
+licensed under the Creative Commons Attribution 4.0 International licence. The canonical text is at
+https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+The designated notice is carried under the same licence.
+`docs/uspace-arxiv-2612-41456-vs-opensi-delineation.pdf` is WPWakanda LLC's own delineation notice, and its text
+layer `docs/uspace.txt` is that file's extraction. `docs/estate-quotes.txt` carries six quotations from
+estate repositories that publish under CC BY 4.0, each with its repository, commit and span.
+
+You may copy, redistribute, adapt and build commercially on these documents on one condition: attribution.
+Credit as
+
+    Babatope Afolabi, "Uspace vs. Open SI: the delineation notice, audited", Aevov / WPWakanda LLC, 2026.
+    ORCID 0009-0002-9146-2587.
+
+2. CHECKER — CC BY 4.0
+
+`check_delineations.py` is licensed CC BY 4.0 for the purpose of reproducing the reads in this record. A fork
+that changes what a cell refuses must say so in its own README, because the record's figures are the point of
+the instrument and a silently re-graded checker is not the same measurement.
+
+3. MECHANISMS — NOT LICENSED BY THIS REPOSITORY
+
+Nothing in this repository licenses the making, using or selling of any apparatus, method or system described in
+the documents recorded here. Lattice cascades, wave ladders, braid tokens, name-service records, mirror
+operators and verification suites are described as what the estate's documents state about them. Patents and
+designs are separate property and are not granted by a copyright licence.
+
+4. THIRD-PARTY MATERIAL — WHAT IS NOT REDISTRIBUTED
+
+arXiv:2612.41456, "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction", is held under
+arXiv's non-exclusive distribution licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/). This repository
+commits none of its bytes. It commits the digest of the served PDF, the byte and field counts of its extracted
+text, the derived condition-count block, and short attributed quotations of the paper's own sentences. The
+authors' names appear as the paper's byline, which is what a citation is for. No benchmark figure in this
+repository is a measurement taken here: each one is reported as the paper's statement, with its route and read
+date. The census parties named in these tables are identified so a reader can find the page that was read; no
+party's mark, logo or artwork is carried, and nothing here is a licence to any party's material.
+
+5. PRIOR ART AND DESIGNATIONS
+
+This record grades a description, not a device. A row that says a published text states or does not state a
+condition is a reading of that text at a date, and it is not an adjudication of what any system does inside. The
+estate's own status labels — declared, implemented, declared, not graded, hypothesis — are reproduced from the
+documents that print them, and no row of this record promotes one. Where this record reports a disagreement
+inside the estate's surfaces, it names both readings and the files they sit in, and it leaves the correction to
+the owner of the surface.
+
+6. NO WARRANTY
+
+THE MATERIALS IN THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW NEITHER THE AUTHOR NOR WPWAKANDA LLC d/b/a AEVOV CORPORATION IS
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM USE OF THESE MATERIALS. THE READS ARE DATED BECAUSE
+THE SURFACES THEY NAME MOVE; A FIGURE IN THIS RECORD IS A STATEMENT ABOUT A FILE AT A STAMP, NOT A
+PERPETUAL FACT.
