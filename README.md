@@ -204,7 +204,7 @@ arXiv stamp stops appearing beside the notice's line.
 | [VERIFICATION.md](VERIFICATION.md) | the dated external reads: arXiv abs, API, the paper PDF, the Zenodo registrar, the repository creation dates, the estate documents, the density arithmetic | 242 |
 | [CONNECTIONS.md](CONNECTIONS.md) | the estate records this notice sits among, with their pins | 80 |
 | [REFERENCES.md](REFERENCES.md) | routes, quotes with locators, the grading rules this record inherits, licence position | 113 |
-| [STATUS.md](STATUS.md) | read stamps, gate results, the Space that renders this record, what is not done here | 133 |
+| [STATUS.md](STATUS.md) | read stamps, gate results, the Space that renders this record, what is not done here | 130 |
 | `check_delineations.py` | the instrument: 18 cells, the committed reads, the mutation selftest | 2384 |
 | `LICENSE` | CC BY 4.0 | 69 |
 | `CITATION.bib` | 9 entries for the notice, the paper, and the estate documents it quotes | 146 |

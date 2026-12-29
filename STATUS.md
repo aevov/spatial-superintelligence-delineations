@@ -90,27 +90,24 @@ and `--pins` reads re-count. `--pins` alone clears three of the four, `--census`
 
 ### 5.1 The Space that renders this record
 
-`spaces/wpwakanda/spatial-delineations` is a static Space whose 12 pages carry the seven documents of §1, built by
+`spaces/wpwakanda/spatial-delineations` is a static Space whose 13 pages carry the eight documents of §1, built by
 that lane's `make_space.py` out of the record read at one commit of this repository, and graded by that lane's
 `check_space.py` over the built tree. The Hub card is uploaded there under the name `README.md`, so the lane keeps
-its local copy as `hub-card.md`.
+its local copy as `hub-card.md`. Each publish writes two Hub commits, one for the card and one for the tree, and the
+card names the record commit its build took, so the pin a reader needs is printed on the Space rather than copied
+into this table. Three earlier commits of this repository, built from the notice's first revision, were replaced and
+are not published; a bundle of that history is held on the build host.
 
-| read on the built tree | last stdout line | stamp |
+| read | last stdout line | stamp |
 |---|---|---|
-| `python3 -I check_space.py` | `SPATIAL-DELINEATIONS SPACE PASS: 0 findings over 16 files` | 2026-12-29T06:13:38Z |
-| `python3 -I check_space.py --selftest` | `SPATIAL-DELINEATIONS SPACE selftest PASS: 9 cells graded, 13 mutants, 0 failures` | 2026-12-29T06:13:39Z |
-| `python3 -I check_space.py --served` | `SPATIAL-DELINEATIONS SPACE served PASS: 17 routes, 0 unread, 0 drift` | 2026-12-29T06:13:54Z |
+| `python3 -I check_space.py` | `SPATIAL-DELINEATIONS SPACE PASS: 0 findings over 17 files` | 2026-12-29T10:45:30Z |
+| `python3 -I check_space.py --selftest` | `SPATIAL-DELINEATIONS SPACE selftest PASS: 9 cells graded, 13 mutants, 0 failures` | 2026-12-29T10:45:30Z |
+| `python3 -I check_space.py --served` | `SPATIAL-DELINEATIONS SPACE served PASS: 18 routes, 0 unread, 0 drift` | 2026-12-29T10:45:40Z |
 
-| write to the Space | commit | date the Hub printed |
-|---|---|---|
-| the repository's own initial commit | `ab5d4c4` | 2026-12-29T06:12:58Z |
-| the card | `0c28d9b` | 2026-12-29T06:12:59Z |
-| the 15 page, stylesheet and robot files | `63d5f32` | 2026-12-29T06:13:00Z |
-| the scaffold file this build does not emit | `e6e13a8` | 2026-12-29T06:13:00Z |
-
-Those three reads were taken against the Space built from the record's earlier history, which carried the notice's
-first revision. That history is being replaced by one corrected commit, so the figure printed on each page is the
-commit the next build takes and not a commit named here; §5.1 is re-stamped when that build lands.
+The served run is the byte comparison against the published Space: 18 routes, 17 of them the paths that build plans
+and one the root document, with 0 paths unread and 0 differing from the tree. The build takes the record at a commit
+of its working tree and refuses a dirty tree, so the figures on the pages are the figures in the commit the card
+names, and `README.md` §11 counts the lines those pages render.
 
 ## 6. Work not done here
 
