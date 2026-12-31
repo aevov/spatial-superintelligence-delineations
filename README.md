@@ -1,20 +1,26 @@
-# Uspace vs. Open SI: the delineation notice, audited
+# Uspace and autoTQFT vs. Open SI: the delineation notices, audited
 
-The estate's delineation notice of 2026-12-28 sets a third-party paper, arXiv:2612.41456 ("Uspace"), against the
-estate's own definition of Spatial Intelligence, its eight physical conditions, and the lattice cascade its Wave
-ladder is set on. This repository is the record of that notice at its current revision: the document at its own
-digest, the estate documents whose words it quotes, a fresh run of the estate's condition census over the paper it
-audits, a count of the substrate vocabulary in that paper's full text, the estate's dated priority against the
-paper's single public date, and the arithmetic behind the density column. Author: Babatope Afolabi · WPWakanda LLC
+The estate authored two delineation notices. The notice of 2026-12-28 sets a third-party paper, arXiv:2612.41456
+("Uspace"), against the estate's own definition of Spatial Intelligence, its eight physical conditions, and the
+lattice cascade its Wave ladder is set on. The notice of 2026-12-31 sets a second third-party paper,
+arXiv:2612.49146v1 ("autoTQFT"), against the same condition set, the same ladder, and the estate's Fibonacci-anyon
+braid token. This repository is the record of both notices at their current revisions: the documents at their own
+digests, the estate documents whose words they quote, a fresh run of the estate's condition census over each paper
+it audits, a count of the substrate vocabulary in each paper's full text, the estate's dated priority against each
+artefact's public dates, and the arithmetic behind the density column. Author: Babatope Afolabi · WPWakanda LLC
 d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 
-The conclusion is stated here rather than left to a reader: the artefact meets 0 of the 8 conditions, it carries no
-lattice, packing, phase-order or substrate claim anywhere in its published text, and every estate anchor that
-defines those requirements predates the artefact. This record does not verify the artefact's benchmark numbers. It
-prints them only to say what they measure, which is task accuracy on a visual regression, not coherence of a
-substrate.
+The conclusion is stated here rather than left to a reader. Against the Uspace artefact: it meets 0 of the 8
+conditions, it carries no lattice, packing, phase-order or substrate claim anywhere in its published text, and
+every estate anchor that defines those requirements predates the artefact. Against the autoTQFT artefact: the
+notice's "0/8" tile holds on the census's own `stated` reading — 0 `stated`, 5 `present` and 3 `none` cells over
+the paper's 208,883 bytes — but the paper names lattices, topological order and entropy, so the vocabulary claim
+that decides the Uspace audit does not decide this one, and [AUTOTQFT.md](AUTOTQFT.md) grades each of the
+notice's rows against the documents that own the figures. This record does not verify either artefact's benchmark
+numbers. It prints them only to say what they measure: task accuracy and solver output on a classical machine,
+not coherence of a substrate.
 
-The instrument is [`check_delineations.py`](check_delineations.py). It has 18 cells, runs offline over the files
+The instrument is [`check_delineations.py`](check_delineations.py). It has 21 cells, runs offline over the files
 committed here, and every figure in this README is one of its reads rather than a typed value. The mutation run is
 `python3 -I check_delineations.py --selftest`; the recorded result is in [STATUS.md](STATUS.md) §2.
 
@@ -23,8 +29,8 @@ committed here, and every figure in this README is one of its reads rather than 
 | # | What was checked | Read | Where |
 |---|---|---|---|
 | 1 | The notice's eight condition rows against the estate's own conditions file | the estate's status label reproduces in all 8 rows, 3 are shortened, and C-4 prints a Wave 4 attribution the estate's own C-4 line does not | [NOTICE.md](NOTICE.md) §5 |
-| 2 | The subject paper against the census's stem lists and against the substrate vocabulary | 0 of 8 conditions carry any stem occurrence, and 18 of the 19 counted strings occur 0 times, over 100,123 bytes | [NOTICE.md](NOTICE.md) §4, [PRIORITY.md](PRIORITY.md) §3 |
-| 3 | The estate's priority, by date | the earliest estate anchor reads 341 days before the artefact's arXiv publication, and the four-layer definition commit 203 days | [PRIORITY.md](PRIORITY.md) §1 |
+| 2 | Each subject paper against the census's stem lists and against the substrate vocabulary | for the Uspace paper, 0 of 8 conditions carry any stem occurrence, and 18 of the 19 counted strings occur 0 times, over 100,123 bytes; for the autoTQFT paper, 13 of the 19 occur 0 times over 208,883 bytes | [NOTICE.md](NOTICE.md) §4, [AUTOTQFT.md](AUTOTQFT.md) §3, [PRIORITY.md](PRIORITY.md) §3 |
+| 3 | The estate's priority, by date | the earliest estate anchor reads 341 days before the Uspace artefact's arXiv publication, and the four-layer definition commit 203 days; the earliest anyon route reads 227 days before the autoTQFT artefact, and the π/5 token file 107 | [PRIORITY.md](PRIORITY.md) §1 and §1.1 |
 | 4 | The density column the estate's ladder prints, against the closed forms | 4 of 6 rows match the theorem to the printed 4 decimals, 1 row does not, 1 row states no closed form | [README.md](README.md) §7 |
 | 5 | The notice's audit register against the register the estate's census publishes | the notice prints `None` on 4 rows and `Absent` on 4; the census publishes `none`, `present`, `stated` | [NOTICE.md](NOTICE.md) §5 |
 | 6 | The four-layer list against the two documents the notice cites for it | the field names are the declaration's, the model letters are the tier document's, and the notice's own cited paper prints a different four | [README.md](README.md) §8 |
@@ -33,7 +39,9 @@ Finding 4 and finding 6 are corrections to the estate's own surfaces, and they a
 silently applied, which is rule 4 of `aevov/physics-of-intelligence` `delineations/README.md`: a variant in the
 estate's surfaces is recorded, not reconciled without saying so.
 
-## 2. The designated document
+## 2. The designated documents
+
+Both notices are designated documents of this record, each committed beside its text layer. The Uspace notice:
 
 | | |
 |---|---|
@@ -47,20 +55,50 @@ estate's surfaces is recorded, not reconciled without saying so.
 | PDF metadata | Producer `ReportLab PDF Library - (opensource)`, version 1.4, `CreationDate` and `ModDate` both `Mon Dec 28 20:01:12 2026 PST` = 2026-12-29T04:01:12Z, Title `(anonymous)`, Author `(anonymous)`, no form fields, no JavaScript, not encrypted |
 | committed text layer | `docs/uspace-v2.txt`, 12,188 bytes, SHA-256 `e0309d7e283419635f4ec3e41b354c890673ebbe5ce9725e7d115e50667e9d52`, produced with `pdftotext -layout` |
 | text-layer field count | 204 `\n`-delimited fields, 203 newlines, the final byte a form feed |
-| committed line counts | `docs/uspace-v2.txt` 203 lines, `docs/estate-quotes.txt` 163 lines, 19 stored quotations; cell `FILES` compares every line count in section 11 to the newline count of the file on disk |
+| committed line counts | `docs/uspace-v2.txt` 203 lines, `docs/estate-quotes.txt` 334 lines, 45 stored quotations; cell `FILES` compares every line count in section 11 to the newline count of the file on disk |
 | read from | the file the owner placed in the Downloads directory of their machine on 2026-12-29; the absolute path is not carried in this public record |
 | superseded revision | the notice's first revision, 184,882 bytes, SHA-256 `2f61ff1a91541ba390ed56c5beb02971076eeabbcdb9e56facde7453de3ab227`, `CreationDate` 2026-12-29T03:55:01Z, is not committed here. It printed a lattice-cascade table this revision moves to `aevov/neuronance`, and it carried the dating line quoted in section 9. Section 7 keeps its density column because the estate's own ladder prints the same six figures |
 
-Cell `DOCS` re-runs `pdftotext -layout` on the committed PDF and compares the bytes to the committed text layer, so
+The autoTQFT notice:
+
+| | |
+|---|---|
+| file | `docs/autotqft-arxiv-2612-49146-vs-opensi-delineation.pdf` |
+| title as printed | "Architectural Delineation: autoTQFT (arXiv:2612.49146v1) vs. Open SI (opensi.q)"; subtitle "Separating LLM-Guided Topological Matter Discovery on Classical Solvers from Physical Base-20 Qudit Substrates" |
+| header line | "AFOLABI UNIFIED FRAMEWORK (AUF) · WPWAKANDA LLC D/B/A AEVOV CORPORATION · DEC 31, 2026"; each page footer prints "AUTOTQFT (ARXIV:2612.49146) VS. OPEN SI (OPENSI.Q)" and "ARCHITECTURAL DELINEATION DOSSIER" |
+| dateline as printed | "DEC 31, 2026", in the header line; the notice's own §1 dates the artefact "Published December 30, 2026" (autotqft.txt:21-32) |
+| bytes | 292,426 |
+| SHA-256 | `c524c2b3fa4d363a47d25e7b04f0e795eef49a7296b911f8642089515120d8bc` |
+| pages | 3, 612 × 792 pt (US letter) |
+| PDF metadata | Producer `ReportLab PDF Library - (opensource)`, version 1.4, `CreationDate` and `ModDate` both `Thu Dec 31 04:19:23 2026 PST` = 2026-12-31T12:19:23Z, Title `(anonymous)`, Author `(anonymous)`, no form fields, no JavaScript, not encrypted |
+| committed text layer | `docs/autotqft.txt`, 9,201 bytes, SHA-256 `2c71703806e05baea56b2093087905b537918dd56d19e37f39e56ffc5d293cb7`, produced with `pdftotext -layout` |
+| text-layer field count | 163 `\n`-delimited fields, 162 newlines, the final byte a form feed; the page markers sit at the ends of fields 48 and 101 and at the file's end, per [REFERENCES.md](REFERENCES.md) §1 |
+| committed line counts | `docs/autotqft.txt` 162 lines |
+| read from | the file the owner placed in the Downloads directory of their machine on 2026-12-31; the absolute path is not carried in this public record |
+| superseded revision | none; this is the notice's first and only revision, and the record commits it whole |
+
+Cell `DOCS` re-runs `pdftotext -layout` on each committed PDF and compares the bytes to the committed text layer, so
 a text layer that drifts from its own document fails the gate instead of quietly supporting the prose.
 
-## 3. Priority, and the requirement the artefact does not reach
+## 3. Priority, and the requirements the artefacts do not reach
 
 The estate defined four-layer Spatial Intelligence at `aevov/auf-papers` commit `bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c`
 on 2026-06-04, 203 days before the artefact's arXiv record was published. Its Quantum Mirror Theory deposit carries
 the registrar's `publication_date` 2026-01-28 with the creator `Afolabi, Babatope`, 330 days before. Its `qns-specification`
-repository was created 2026-01-17, 341 days before. [PRIORITY.md](PRIORITY.md) §1 gives each anchor with the route
+repository was created 2026-01-17, 341 days before the artefact's arXiv publication. [PRIORITY.md](PRIORITY.md) §1
+gives each anchor with the route
 the date was read from and the arithmetic, and cell `PRIORITY` recomputes every day count from those two strings.
+
+The second artefact's date is its own: arXiv:2612.49146v1 was published 2026-12-30T18:57:32Z, and the notice's §6
+timeline dates no anyon route. [PRIORITY.md](PRIORITY.md) §1.1 does, against that publication: the estate's naming
+of the anyon construction reads 227 days before it at `aevov/afolabi-unified-framework` at `8a7e38f78b44`, and the
+`PI / 5.0` Fibonacci-anyon braid token ships 107 days before it at `aevov/neuronance` at `a946444d5987`, the same
+`wave4-wasm/src/token.rs` blob the record pins 95 days later. The construction is also served on the estate's web
+surface at `https://aevov.com/`; [VERIFICATION.md](VERIFICATION.md) §10 carries that read at its stamp
+2026-12-31T13:07:43Z and the limit placed on it — the read postdates the artefact by one day, so it dates
+presence, not priority, and the served braid key is a minute-rolled hash rather than the 3-strand π/5 token.
+Cell `PRIORITY` re-derives every §1.1 route, margin and count line, and cell `PINS` re-reads the blobs, the
+certificate history and the served bytes under `--pins` and `--net`.
 
 The requirement side is in [PRIORITY.md](PRIORITY.md) §2 and §3. The estate's Wave floors are set on the lattice
 cascade `P48 → Λ24 → E8 → D4 → A2 → S1`, which `aevov/neuronance` `README.md:128` at `aace12ba246b` states as "the
@@ -195,16 +233,19 @@ arXiv stamp stops appearing beside the notice's line.
 
 | file | what it is | lines |
 |---|---|---|
-| `docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf` | the designated notice, 4 pages | — |
+| `docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf` | the designated Uspace notice, 4 pages | — |
 | `docs/uspace-v2.txt` | its committed text layer, 204 fields | 203 |
-| `docs/estate-quotes.txt` | estate quotations with their repository, commit and span | 163 |
-| [README.md](README.md) | this file | 210 |
-| [PRIORITY.md](PRIORITY.md) | the dated estate anchors, the dimension requirement, the vocabulary count, the naming table | 128 |
-| [NOTICE.md](NOTICE.md) | the notice read row by row: header strip, §1 to §5, the audit table, the derived census block | 263 |
-| [VERIFICATION.md](VERIFICATION.md) | the dated external reads: arXiv abs, API, the paper PDF, the Zenodo registrar, the repository creation dates, the estate documents, the density arithmetic | 242 |
+| `docs/autotqft-arxiv-2612-49146-vs-opensi-delineation.pdf` | the designated autoTQFT notice, 3 pages | — |
+| `docs/autotqft.txt` | its committed text layer, 163 fields | 162 |
+| `docs/estate-quotes.txt` | estate quotations with their repository, commit and span | 334 |
+| [README.md](README.md) | this file | 251 |
+| [PRIORITY.md](PRIORITY.md) | the dated estate anchors, the anyon routes, the dimension requirement, the vocabulary count, the naming table | 183 |
+| [NOTICE.md](NOTICE.md) | the Uspace notice read row by row: header strip, §1 to §5, the audit table, the derived census block | 263 |
+| [AUTOTQFT.md](AUTOTQFT.md) | the autoTQFT notice read row by row: header tiles, the scope summary against the paper, the derived census block, the matrix, the cascade figure, the timeline | 342 |
+| [VERIFICATION.md](VERIFICATION.md) | the dated external reads: both arXiv records, the paper PDFs, the Zenodo registrar, the repository creation dates, the estate documents, the density arithmetic, the anyon routes and the estate's served web surface | 306 |
 | [CONNECTIONS.md](CONNECTIONS.md) | the estate records this notice sits among, with their pins | 80 |
-| [REFERENCES.md](REFERENCES.md) | routes, quotes with locators, the grading rules this record inherits, licence position | 113 |
-| [STATUS.md](STATUS.md) | read stamps, gate results, the Space that renders this record, what is not done here | 133 |
-| `check_delineations.py` | the instrument: 18 cells, the committed reads, the mutation selftest | 2405 |
-| `LICENSE` | CC BY 4.0 | 69 |
-| `CITATION.bib` | 9 entries for the notice, the paper, and the estate documents it quotes | 146 |
+| [REFERENCES.md](REFERENCES.md) | routes, quotes with locators, the grading rules this record inherits, licence position | 140 |
+| [STATUS.md](STATUS.md) | read stamps, gate results, the Space that renders this record, what is not done here | 143 |
+| `check_delineations.py` | the instrument: 21 cells, the committed reads, the mutation selftest | 3316 |
+| `LICENSE` | CC BY 4.0 | 72 |
+| `CITATION.bib` | 12 entries for the two notices, the two papers, and the estate documents they quote | 201 |

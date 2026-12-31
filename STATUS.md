@@ -1,6 +1,6 @@
 # Status of this record
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). This file carries the stamps, the gate
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). This file carries the stamps, the gate
 results, the reproduction commands, and the work this record leaves undone. Author: Babatope Afolabi · WPWakanda
 LLC d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 
@@ -9,10 +9,10 @@ LLC d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 | | |
 |---|---|
 | repository | `aevov/spatial-superintelligence-delineations` |
-| version | 1.0 |
-| designated document | the notice at its second revision, `docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf`, `README.md` §2 |
-| notice reference date | 2026-12-28, the date the notice's §1 places the artefact's submission on |
-| built | 2026-12-29, from the reads in §4 |
+| version | 1.1 |
+| designated documents | the Uspace notice at its second revision, `docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf`, and the autoTQFT notice at its first, `docs/autotqft-arxiv-2612-49146-vs-opensi-delineation.pdf`, both in `README.md` §2 |
+| notice reference dates | 2026-12-28, the date the Uspace notice's §1 places the artefact's submission on, and 2026-12-31, the autoTQFT notice's printed dateline |
+| built | 2026-12-29, from the reads in §4; extended 2026-12-31 with the autoTQFT notice, its artefact reads, and the anyon priority routes |
 | rendering | `https://huggingface.co/spaces/wpwakanda/spatial-delineations` |
 | licence | CC BY 4.0 for the documents and the checker, `LICENSE` §1 and §2 |
 
@@ -22,11 +22,11 @@ The instrument is `check_delineations.py`, committed in this repository.
 
 | run | what it does |
 |---|---|
-| `python3 -I check_delineations.py` | 18 cells, offline, 0 findings, 5 named skips |
-| `python3 -I check_delineations.py --selftest` | 30 edits, one per cell, with `QUOTES`, `CITATION`, `STEMS`, `FILES`, `PINS` and `LICENSE` doubled, `LOCATORS` and `BOUNDARY` quadrupled, each refused by the cell that grades it |
-| `python3 -I check_delineations.py --pins ..` | re-reads the nine estate commits in `VERIFICATION.md` §3, the blob behind every span in `docs/estate-quotes.txt`, and both estate columns of `PRIORITY.md` §3 |
-| `python3 -I check_delineations.py --net` | re-reads the arXiv surfaces, the GitHub repository API and the Zenodo record behind `VERIFICATION.md` §1 and §8 |
-| `python3 -I check_delineations.py --census` | re-derives the block in `NOTICE.md` §4 from the paper's bytes and re-counts the artefact column of `PRIORITY.md` §3 |
+| `python3 -I check_delineations.py` | 21 cells, offline, 0 findings, 6 named skips |
+| `python3 -I check_delineations.py --selftest` | 33 edits over all 21 cells — `STEMS`, `LOCATORS` (3), `QUOTES`, `CITATION`, `LICENSE`, `BOUNDARY` (3), `FILES` and `PINS` carried more than once — each refused by the cell that grades it |
+| `python3 -I check_delineations.py --pins ..` | re-reads the nine estate commits in `VERIFICATION.md` §3, the blob behind every span in `docs/estate-quotes.txt`, both estate columns of `PRIORITY.md` §3, and the anyon route blobs and instants of `VERIFICATION.md` §10 |
+| `python3 -I check_delineations.py --net` | re-reads the arXiv surfaces, the GitHub repository API and the Zenodo record behind `VERIFICATION.md` §1, §1.1 and §8, the certificate history and the served bytes of `VERIFICATION.md` §10, and re-derives the text layers of both notices |
+| `python3 -I check_delineations.py --census` | re-derives the blocks in `NOTICE.md` §4 and `AUTOTQFT.md` §3 from the papers' bytes and re-counts both artefact columns of `PRIORITY.md` §3 |
 | `python3 -I check_delineations.py --cascade` | prints the six rungs recomputed from `math.pi` and `math.factorial` against `README.md` §7 and the estate's own ladder table |
 | `python3 -I check_delineations.py --manifest` | prints the cell list, the file inventory and the pinned counts |
 
@@ -51,10 +51,15 @@ outside take the local clone roots as arguments, so the reviewer's own paths nev
 | what was read | value | when |
 |---|---|---|
 | the designated notice and its text layer | 239,867 and 12,188 bytes, 4 pages, digests in `README.md` §2 | 2026-12-29T10:29:40Z |
+| the second designated notice and its text layer | 292,426 and 9,201 bytes, 3 pages, digests in `README.md` §2 | 2026-12-31T14:33:52Z |
 | arXiv abstract page | HTTP 200, 43,036 bytes, prefix `a518f2086fcfe555` | 2026-12-29T05:19Z |
 | arXiv Atom API | HTTP 200, 3,538 bytes, `<published>2026-12-24T18:59:56Z` | 2026-12-29T05:17:33Z |
 | arXiv v1 PDF | HTTP 200, 5,277,589 bytes, prefix `d2aa58acb5012233`, 21 pages | 2026-12-29T05:17Z |
 | the graded text of the paper | 100,123 bytes, 3,698 `\n`-delimited fields, prefix `08a38e5ffb370f77` | same |
+| arXiv:2612.49146 abs page and Atom API | 42,515 bytes prefix `27f888d9cf29a68c`; 3,189 bytes `<published>2026-12-30T18:57:32Z`, five authors, one version | 2026-12-31T13:42:56Z and 13:43:01Z |
+| arXiv:2612.49146 v1 PDF and graded text | 1,172,256 bytes, 46 pages; text 208,883 bytes, 6,235 fields, prefix `540fa27c0945605d` | 2026-12-31T13:43:18Z |
+| `https://aevov.com/` served document | HTTP 200, 2,218,373 bytes, prefix `83a0c3afce4e24e5`, `anyon` 95 times case-insensitively | 2026-12-31T13:07:43Z |
+| `crt.sh` history for `aevov.com` | 158 log entries, earliest `not_before` 2020-03-02 | 2026-12-31 |
 | `aevov/thermics` `CONDITIONS.md` | 33,232 bytes at `4b1de42b0f25`, author instant 2026-12-14T03:00:40Z | 2026-12-29T05:55:31Z |
 | `aevov/physics-of-intelligence` `comparisons/C-06-si-condition-census.md` | 56,796 bytes at `d37dce2d308c`, 226 published lines | same |
 | `aevov/auf-papers` ETO and declaration | 173,298 and 679,941 bytes at `bdaa4c54e6b3` | same |
@@ -75,21 +80,26 @@ Every line below is the last line of that run's stdout, copied rather than retyp
 
 | run | last stdout line | stamp |
 |---|---|---|
-| `python3 -I check_delineations.py` | `PASS 0 findings, 5 named skip(s)` | 2026-12-29T11:03:44Z |
-| `python3 -I check_delineations.py --selftest` | `SELFTEST PASS: 30 of 30 edits refused, 18 cells exercised, 0 failures` | 2026-12-29T11:03:52Z |
-| `python3 -I check_delineations.py --manifest` | `cells=18 …`, `mutants=30`, `pinned=9 arxiv_fields=3698 stems=36 word=15`, 13 `file` lines | 2026-12-29T11:03:52Z |
-| `python3 -I check_delineations.py --pins ..` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T11:03:53Z |
-| `... --pins .. --net` | `PASS 0 findings, 1 named skip(s)` | 2026-12-29T11:03:54Z |
-| `... --pins .. --net --census` | `PASS 0 findings, 0 named skip(s)` | 2026-12-29T11:03:58Z |
-| `... --pins .. --net --census --cascade` | `PASS 0 findings, 0 named skip(s)`, after the six-rung readout whose Λ24 line reads `+11.94 % from the theorem` | 2026-12-29T11:04:01Z |
+| `python3 -I check_delineations.py` | `PASS 0 findings, 6 named skip(s)` | 2026-12-31T14:37:34Z |
+| `python3 -I check_delineations.py --selftest` | `SELFTEST PASS: 33 of 33 edits refused, 21 cells exercised, 0 failures` | 2026-12-31T14:37:34Z |
+| `python3 -I check_delineations.py --manifest` | `cells=21 …`, `mutants=33`, `pinned=9 arxiv_fields=3698 stems=36 word=15`, 16 `file` lines | 2026-12-31T14:37:40Z |
+| `python3 -I check_delineations.py --pins ..` | `PASS 0 findings, 2 named skip(s)` | 2026-12-31T14:37:40Z |
+| `... --pins .. --net` | `PASS 0 findings, 3 named skip(s)`, one being `SKIP PINS: crt.sh could not be read (HTTP Error 502: Bad Gateway), so the certificate history was not re-derived` | 2026-12-31T14:37:42Z |
+| `... --pins .. --net --census` | `PASS 0 findings, 0 named skip(s)` | 2026-12-31T14:38:25Z |
+| `... --pins .. --net --census --cascade` | `PASS 0 findings, 1 named skip(s)`, after the six-rung readout whose Λ24 line reads `+11.94 % from the theorem` | 2026-12-31T14:38:41Z |
 
 The estate root in those runs is the directory holding the eight clones named in `CONNECTIONS.md`; the flags take
 it as an argument, so no absolute path enters this record. Two of the added edits fall on [LICENSE](LICENSE): one replaces the committed text-layer path with the superseded
 revision's, which the `LOCATORS` cell refuses because that file is not in the record, and one drops `PRIORITY.md` from
 the licence's section 1 list, which the `LICENSE` cell refuses because the record commits that document. The offline
-run's five named skips are
-`PINS: the estate, arXiv and paper reads are not run` and four `PACK` skips, one for each column the `--census`
-and `--pins` reads re-count. `--pins` alone clears three of the four, `--census` clears the last.
+run's six named skips are
+`PINS: the estate, arXiv and paper reads are not run` and five `PACK` skips, one for each artefact or estate
+column the `--census` and `--pins` reads re-count. `--pins` alone clears three of the five, `--census` clears the
+last two. The `--net` runs reach `crt.sh` for the certificate history of `VERIFICATION.md` §10. That service
+moves and rate-limits: one run at 2026-12-31T14:36:33Z read 160 log entries against the 158 the record states,
+which the gate names as a skip because the earliest `not_before` still matches, and the runs above met
+`HTTP Error 502: Bad Gateway`, recorded as the skip printed there rather than as a finding, because the log is a
+moving surface and the record's own read of it is dated in `VERIFICATION.md` §10.
 
 ### 5.1 The Space that renders this record
 

@@ -1,6 +1,6 @@
 # Connections: where this notice sits in the estate
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). This file names the estate records the
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). This file names the estate records the
 notice's four claims rest on, the sibling notices that use the same form, and the pins each route was read at.
 Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 

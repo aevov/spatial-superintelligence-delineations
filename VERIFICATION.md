@@ -1,6 +1,6 @@
 # Verification reads
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). Every value in this file was read on
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). Every value in this file was read on
 the date printed beside it, from the route printed in the same row. Nothing here is copied from the notice
 without a second read of the document the notice cites. Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov
 Corporation. ORCID 0009-0002-9146-2587.
@@ -40,6 +40,28 @@ estate's instruments measure.
 | hidden-state decoding | "geometry is decoded from its hidden states (Sec. 3.2)" | the paper describes the decoding the notice describes |
 | model sizes | Uspace-4B, Uspace-9B | the paper names both sizes |
 | base model | "We build Uspace on Qwen3.5 series [41]" | not cited by the notice; recorded because it is the artefact's own substrate statement |
+
+### 1.1 The second subject artefact, read at arXiv
+
+The autoTQFT notice's designated document demarcates a second artefact, arXiv:2612.49146v1. `AUTOTQFT.md` quotes
+that paper's lines and derives its stem block from these bytes, so the reads behind it are here, not there.
+
+| read | value | stamp |
+|---|---|---|
+| abstract page | HTTP 200, 42,515 bytes, SHA-256 prefix `27f888d9cf29a68c`, licence field `arxiv.org/licenses/nonexclusive-distrib/1.0/` | 2026-12-31T13:42:56Z |
+| title, as the page prints it | "Agentic exploration of topological quantum matter" | same |
+| authors, in page order | Tang, Qicheng; Hu, Liangdong; Guo, Naixu; Zhu, Wei; Cai, Jiaqi — five `citation_author` meta entries | same |
+| subject | cond-mat.str-el, primary | same |
+| submission line | "Submitted on 30 Dec 2026", one version `[v1]` | same |
+| Atom API record | HTTP 200, 3,189 bytes, `<published>2026-12-30T18:57:32Z</published>`, one `<entry>`, `primary_category term="cond-mat.str-el"` | 2026-12-31T13:43:01Z |
+| v1 PDF | HTTP 200, 1,172,256 bytes, SHA-256 `9e274513edffaab5628d8398b2d169bc165eb506e8ca46251145e1c43e9f8446`, fetched twice with the same digest | 2026-12-31T13:43:18Z |
+| v1 PDF metadata | 46 pages, per `pdfinfo` | same |
+| graded text layer | `pdftotext` of the v1 PDF: 208,883 bytes, SHA-256 `540fa27c0945605dac36502b9efec3f476bae3decd2b43dbf75e40ff19ef604d`, 6,235 `\n`-delimited fields | same |
+
+The text layer is not committed here, for the same reason §1 states. The derived reads over these bytes — the
+eight-condition stem block totaling 698 occurrences (`AUTOTQFT.md` §3), the 19-string vocabulary read (`PRIORITY.md`
+§3's fourth column), and the three line positions `AUTOTQFT.md` §2 cites — are re-run by cell `STEMS` and by
+`--census`, so no figure in that notice rests on a typed value.
 
 ## 2. What the audit rows rest on in the paper's text
 
@@ -240,3 +262,45 @@ is `(2026-12-24 − anchor)`, so a row whose anchor moves fails the gate instead
 - They do not date an idea earlier than the route in the same row. §8 gives the registry dates; the notice's
   October 2023 and 2024 rows are the notice's assertion and this record prints them as such.
 - They do not assert a hardware operation by any party. No instrument committed here grades one.
+
+## 10. The anyon construction, at its routes
+
+The autoTQFT notice prints "Live 3-strand Fibonacci π/5 braid tokens (τ_D, τ_E) in Rust/WASM" at
+docs/autotqft.txt:72-73 and dates none of it. Each row below is a route, the field that carries the date, and what
+the file at that commit prints. The reference date is the artefact's publication instant,
+`2026-12-30T18:57:32Z` (`AUTOTQFT.md` §10), not the 2026-12-24 date §8 uses for the Uspace artefact. Every read
+below was taken 2026-12-31.
+
+| route | the date field read | value | what the file at that commit prints | days before the artefact |
+|---|---|---|---|---|
+| `aevov/afolabi-unified-framework` `papers/plasma-drives-unified-field` at `8a7e38f78b44` | the commit's author instant | 2026-05-17T01:23:55Z | line 23 prints "Topological Confinement via Anyonic Braiding", line 25 prints "Anyonic Field Theory (AFT)" and "Merkle-Braid topology" | 227 |
+| `aevov/Afolabi-LBM-170B-Lattice` at `27165c692759`, its initial commit | the commit's author instant; the repository's GitHub `created_at` is 2026-05-19T09:11:30Z (§8) | 2026-05-19T09:11:28Z | `README.md:26` names "AFT-Q (Anyonic Field Theory)", `neuro-cognitive-stack/neuro-memory.md:6` prints "structurally locked anyonic braids" | 225 |
+| `aevov/auf-papers` `Embodied_Thermodynamic_Organism.pdf` at `bdaa4c54e6b3`, the pin in §3 | the commit's author instant | 2026-06-04T20:43:04Z | extraction lines 244-248 print "Brain B (The Braid) handles deep topological logic via Anyonic Field Theory" | 209 |
+| `aevov/neuronance` at `a946444d5987`, its initial commit | the commit's author instant; GitHub `created_at` 2026-09-14T03:18:49Z (§8) | 2026-09-14T03:40:28Z | `README.md:134` prints τ_D (7 braid rounds) and τ_E (11) as "Fibonacci π/5 anyonic braiding"; `wave4-wasm/src/token.rs` is blob `3eb47ce594947e0f`, 7,482 bytes, the same blob §3 pins at `aace12ba246b` | 107 |
+| `aevov/auf-papers` `papers-2026-10-12/formal-prior-art-notice-and-architectural-demarcation-paper.pdf` at `38f6b02dfe14` | the PDF's own `CreationDate` field | 2026-11-03T17:11:13Z | 216,185 bytes, blob `55881630c734f442099f69f6279074aca813d341`, 3 pages, Producer `pdfTeX-1.40.24`, SHA-256 prefix `7da47b9d663cb10f`; Table 1 occupies extraction lines 77-82 and prints "π/5 anyonic braid tokens (τD , τE"; line 6 prints "March 2026 / November 2026 — Version 2.4" | 57 |
+| the same file at the same commit | the carrying commit's author instant | 2026-12-09T18:53:19Z | a `CreationDate` is a field inside the document; the commit is the date the route can corroborate | 21 |
+
+Three further reads bear on the same construction and none of them is a priority date.
+
+| surface | what was read | what it shows |
+|---|---|---|
+| `https://aevov.com/` | HTTP 200, response `date` 2026-12-31T13:07:43Z, 2,218,373 bytes, SHA-256 `83a0c3afce4e24e531f7361916941a239d98b752c40e44972f872640d53b3b71`, which the server also prints in its own `x-cr8-digest` header next to `x-cr8-site: aevov` and `via: 1.1 Caddy` | the document's `<title>` is "Aevov Network · Human/AI Social Mesh Desktop"; the served script prints `AnyonicVFS` 7 times, `anyonKeys` 6 times, `:anyonic-braid:` once, and `_computeBraidToken` at page line 469, whose body hashes `meshId + ':anyonic-braid:' + Math.floor(Date.now() / 60000)` into 32 bits at page lines 469-477; `Math.PI / 5` and `meshwork` occur 0 times, and `Fibonacci` once, at page line 29217 in a passage naming "braids of Fibonacci anyons" |
+| `https://crt.sh/?q=aevov.com&output=json` | 158 log entries read 2026-12-31: earliest `not_before` 2020-03-02 issued by Let's Encrypt, latest `not_before` 2026-09-09 expiring 2026-12-08, distribution 6 in 2020, none in 2021 through 2023, 25 in 2024, 62 in 2025, 65 in 2026 | the hostname has held a public certificate since 2020-03-02, 2,494 days before the artefact; a certificate logs the name, not the bytes served under it |
+| `https://web.archive.org/cdx/search/cdx?url=aevov.com` | HTTP 429 on two attempts, 2026-12-31 | no third-party capture date was obtainable, so this record states no date for the site's contents earlier than the read above |
+
+The table's counts: 6 route rows, 5 distinct commits, 4 distinct repositories, 6 day counts before the artefact
+ranging 21 to 227, and one file read byte-for-byte identical at two commits. Cell `PRIORITY` recomputes each day
+count from the date string in its own row against 2026-12-30, and cell `PINS` re-reads each blob under `--pins`.
+
+What these routes establish: an anyonic naming on a public estate route since 2026-05-17, the same naming on the
+two routes already pinned in §3 by 2026-06-04, and the π/5 construction with its two round counts in committed
+Rust since 2026-09-14, 107 days before the artefact. The naming label moves with the route: at `aevov/afolabi-unified-framework`'s
+initial commit, 2026-02-02T07:17:43Z, `MANIFESTATION_PIPELINE.md:12` and `VISUAL_ATLAS.md:12` expand AFT as
+"Afolabi Field Theory"; the expansion "Anyonic Field Theory" appears at `8a7e38f78b44`, 104 days later. What they
+do not establish: no route dates the construction to October 2023, which `PRIORITY.md` §5 records as the estate's
+assertion, and the braid token served on aevov.com is a minute-rolled hash over a mesh identifier, not the
+3-strand π/5 braid in `wave4-wasm/src/token.rs`, so this record does not quote the site as the construction
+running. `anyon` occurs 0 times, `Fibonacci` 0 times and `π/5` 0 times in the Zenodo deposit the notice's own
+timeline puts first: that record's file `QUANTUM_MIRROR_THEORY.md` is 67,809 bytes at SHA-256 prefix
+`0507542c0f8fd5c9`, read 2026-12-31 from the record API for 18407686, whose `publication_date` is 2026-01-28,
+`created` 2026-01-28T22:54:28Z and `modified` 2026-03-08T21:20:49Z.

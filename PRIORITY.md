@@ -1,8 +1,9 @@
 # Priority, dated
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). This file establishes the estate's
-priority on the four claims the subject artefact touches: the four-layer definition of Spatial Intelligence, the
-lattice cascade and its packing floors, the eight physical conditions, and the substrate named after its author.
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). This file establishes the estate's
+priority on the claims the two subject artefacts touch: the four-layer definition of Spatial Intelligence, the
+lattice cascade and its packing floors, the eight physical conditions, the Fibonacci-anyon braid token, and the
+substrate named after its author.
 Every date below was read from the route printed in the same row on the stamp in the same column. Nothing here is
 dated by inference. Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation. ORCID
 0009-0002-9146-2587.
@@ -32,6 +33,57 @@ four-layer definition commit is 203 days before it. Cell `PRIORITY` re-derives e
 from the two date strings in its own row, so a moved date on either side fails the gate rather than silently
 shortening the margin.
 
+### 1.1 The anyon construction, and the routes that date it
+
+The autoTQFT notice's §6 timeline prints four dated rows (`docs/autotqft.txt:151-157`) and its matrix calls the
+estate's braid token live (`docs/autotqft.txt:72-73`). No row of that timeline carries a date for the anyon
+construction. The routes that do are below, measured against the artefact's publication date 2026-12-30 rather
+than the 2026-12-24 date §1 uses, because 2612.49146v1 is a different artefact.
+[VERIFICATION.md](VERIFICATION.md) §10 carries each read, the field name it came from, and its stamp.
+
+| route | date read | what that commit prints | label | days before the artefact |
+|---|---|---|---|---|
+| `aevov/afolabi-unified-framework` at `8a7e38f78b44` | 2026-05-17 | `papers/plasma-drives-unified-field:23` "Topological Confinement via Anyonic Braiding" | declared | 227 |
+| `aevov/Afolabi-LBM-170B-Lattice` at `27165c692759` | 2026-05-19 | `README.md:26` "AFT-Q (Anyonic Field Theory)", `neuro-cognitive-stack/neuro-memory.md:6` "structurally locked anyonic braids" | declared | 225 |
+| `aevov/auf-papers` at `bdaa4c54e6b3` | 2026-06-04 | `Embodied_Thermodynamic_Organism.pdf` extraction lines 244-248, "Brain B (The Braid) handles deep topological logic via Anyonic Field Theory" | declared | 209 |
+| `aevov/neuronance` at `a946444d5987` | 2026-09-14 | `README.md:134` prints τ_D (7 braid rounds) and τ_E (11) as "Fibonacci π/5 anyonic braiding"; `wave4-wasm/src/token.rs` carries the code | implemented, not graded here | 107 |
+| `aevov/auf-papers` at `38f6b02dfe14` | 2026-11-03 | the prior-art notice's Table 1, extraction lines 77-82, prints "π/5 anyonic braid tokens (τD , τE" | declared at a date the file sets for itself | 57 |
+
+The last two rows reach the two dates the notice's own §6 timeline prints; it states "aevov/neuronance (Sep 14,
+2026)" and stops. What the September row adds is that the commit dated that day is not a placeholder. It carries
+`wave4-wasm/src/token.rs`, 7,482 bytes at blob `3eb47ce594947e0f`, whose first constant is
+
+> const BRAID_PHASE: f64 = PI / 5.0; // Fibonacci anyon phase
+
+at `wave4-wasm/src/token.rs:10`, with `d_braid.braid_n(7)` at `:160` and `e_braid.braid_n(11)` at `:183`. That
+blob is byte-identical to the one this record pins at `aace12ba246b`, 95 days later, so the three `token.rs` spans
+already carried in `docs/estate-quotes.txt` are readable at the initial commit too, and `--pins` re-derives them
+from both.
+
+Two of the routes above are earlier than anything the notice's timeline dates for the substrate, and one of its
+rows is not usable for this claim. The notice's first row is the Quantum Mirror Theory deposit of 2026-01-28, 336
+days before the artefact; that deposit's file `QUANTUM_MIRROR_THEORY.md` is 67,809 bytes and prints `anyon` 0
+times, `Fibonacci` 0 times and `π/5` 0 times, so the row dates the estate's registry history, not the anyon
+construction. The naming on `aevov/afolabi-unified-framework` moves with the commit: at its initial commit of
+2026-02-02, `AFT` is expanded as "Afolabi Field Theory" at `MANIFESTATION_PIPELINE.md:12` and
+`VISUAL_ATLAS.md:12`, and "Anyonic Field Theory" appears 104 days later at `8a7e38f78b44`.
+
+The construction is on the estate's web surface, and that surface is the mesh framework. The document served at
+`https://aevov.com/` on 2026-12-31T13:07:43Z is 2,218,373 bytes, SHA-256 prefix `83a0c3afce4e24e5`, a digest the
+server prints in its own `x-cr8-digest` header, and it titles itself "Aevov Network · Human/AI Social Mesh
+Desktop". It prints `anyon` 95 times case-insensitively, `anyonic` 63 times, `window.AnyonicVFS` at page line 569
+behind the gate at `:548-551`, and one embedded passage at page line 29217 naming "braids of Fibonacci anyons".
+That read is one day after the artefact, so it is not a priority date. The hostname's certificate history is
+older: 158 log entries beginning at `not_before` 2020-03-02, which dates the name and not the bytes served under
+it. The braid token the page computes is `meshId + ':anyonic-braid:' + Math.floor(Date.now() / 60000)` hashed into
+32 bits at page lines 469-477, a minute-rolled key rather than the 3-strand π/5 braid in `token.rs`, and
+`Math.PI / 5` occurs 0 times in the served document. The word `meshwork` occurs 0 times there, so this record
+names the surface as the page names itself and writes "Open Meshwork" only where the estate's documents print it.
+
+Cell `PRIORITY` grades these rows against §1's table: the two artefact dates differ, every §1.1 margin is
+recomputed against 2026-12-30 and every §1 margin against 2026-12-24, and a day count in either table that stops
+matching its own two date strings fails the gate.
+
 ## 2. The dimension requirement, in the estate's own words
 
 The delineation notice sets its Wave-to-rung mapping and its Reflection Ceiling on the lattice cascade. The cascade
@@ -53,51 +105,54 @@ is a packing claim, and the estate's records state it as one before the artefact
 ## 3. The vocabulary read, which is the part that decides
 
 The estate's condition set is stated with a fixed vocabulary: substrate, lattice, packing, Kuramoto order,
-coherence, entropy, thermal load, mirror, Chern, topological. The subject artefact's full text layer carries none
-of it. Both columns below were counted with one command over the bytes this record names, and cell `PACK` re-runs
-the count and refuses a published figure that disagrees.
+coherence, entropy, thermal load, mirror, Chern, topological. The Uspace artefact's full text layer reads 18 of
+these strings 0 times; the autoTQFT artefact's text reads 13 of them 0 times. All four columns below were counted
+with one command over the bytes this record names, and cell `PACK` re-runs each count and refuses a published
+figure that disagrees.
 
-| term | the artefact's text, 100,123 bytes | the estate's conditions file, 33,232 bytes | the estate's instrument README, 74,242 bytes |
-|---|---|---|---|
-| `substrate` | 0 | 25 | 21 |
-| `lattice` | 0 | 8 | 45 |
-| `packing` | 0 | 5 | 5 |
-| `sphere packing` | 0 | 4 | 3 |
-| `Kuramoto` | 0 | 16 | 30 |
-| `coheren-` | 0 | 15 | 28 |
-| `phase lock` | 0 | 3 | 0 |
-| `phase-lock` | 0 | 7 | 5 |
-| `D3Q19` | 0 | 1 | 16 |
-| `entropy` | 0 | 7 | 9 |
-| `thermal` | 0 | 4 | 6 |
-| `mirror` | 0 | 8 | 15 |
-| `Chern` | 0 | 3 | 0 |
-| `topolog-` | 0 | 4 | 6 |
-| `isomorphic` | 0 | 7 | 2 |
-| `sentien-` | 0 | 8 | 13 |
-| `Leech` | 0 | 0 | 4 |
-| `P48` | 0 | 0 | 5 |
-| `dimension` | 1 | 11 | 23 |
+| term | the artefact's text, 100,123 bytes | the estate's conditions file, 33,232 bytes | the estate's instrument README, 74,242 bytes | the autoTQFT artefact's text, 208,883 bytes |
+|---|---|---|---|---|
+| `substrate` | 0 | 25 | 21 | 0 |
+| `lattice` | 0 | 8 | 45 | 119 |
+| `packing` | 0 | 5 | 5 | 0 |
+| `sphere packing` | 0 | 4 | 3 | 0 |
+| `Kuramoto` | 0 | 16 | 30 | 0 |
+| `coheren-` | 0 | 15 | 28 | 0 |
+| `phase lock` | 0 | 3 | 0 | 0 |
+| `phase-lock` | 0 | 7 | 5 | 0 |
+| `D3Q19` | 0 | 1 | 16 | 0 |
+| `entropy` | 0 | 7 | 9 | 32 |
+| `thermal` | 0 | 4 | 6 | 1 |
+| `mirror` | 0 | 8 | 15 | 0 |
+| `Chern` | 0 | 3 | 0 | 11 |
+| `topolog-` | 0 | 4 | 6 | 229 |
+| `isomorphic` | 0 | 7 | 2 | 0 |
+| `sentien-` | 0 | 8 | 13 | 0 |
+| `Leech` | 0 | 0 | 4 | 0 |
+| `P48` | 0 | 0 | 5 | 0 |
+| `dimension` | 1 | 11 | 23 | 63 |
 
 The read is case-insensitive over the whole bytes of each file, with `phase lock` and `phase-lock` counted as
-separate strings. The table holds 19 counted strings; 18 read 0 occurrences in the artefact's text, and the
-nineteenth is `dimension` at 1. Cell `PACK` re-runs the count in the gate and refuses any published figure that
-disagrees.
+separate strings. The table holds 19 counted strings; 18 read 0 occurrences in the Uspace artefact's text, and the
+nineteenth is `dimension` at 1. In the autoTQFT artefact's text the same count reads 13 zeros and 6 non-zeros:
+`topolog-` 229, `lattice` 119, `dimension` 63, `entropy` 32, `Chern` 11 and `thermal` 1. Cell `PACK` re-runs the
+count in the gate and refuses any published figure that disagrees.
 Under `--pins ESTATE_ROOT` the two estate columns are re-counted from the blobs at their pinned commits and
-`--census` re-counts the artefact column from the paper's bytes, so no column of this table is a typed value.
+`--census` re-counts both artefact columns from the papers' bytes, so no column of this table is a typed value.
 
-The artefact's single `dimension` occurrence is at line 2185 of its text layer, where the camera head "projects the
-2560d output of `<camera>` to 2048 dimensions and applies a" loss. That is an output-projection width. It is the
-only line in 100,123 bytes in which the word occurs, and no line in which a lattice, a packing, a phase order
-parameter or a substrate appears.
+The Uspace artefact's single `dimension` occurrence is at line 2185 of its text layer, where the camera head
+"projects the 2560d output of `<camera>` to 2048 dimensions and applies a" loss. That is an output-projection
+width. It is the only line in 100,123 bytes in which the word occurs, and no line in which a lattice, a packing,
+a phase order parameter or a substrate appears.
 
 The consequence for the eight conditions is direct. Conditions C-1 and C-4 and sections SEC-1 and SEC-2 are stated
 in the estate's file as claims about a substrate's lattice, its entropy and thermal load, its mirror ratio and its
-topological fixed point. An artefact whose published text contains no lattice, no packing, no mirror, no Chern and
-no Kuramoto term states none of them, and an artefact that states no packing above the two-dimensional case has no
-route to the E8, Lambda-24 or P48 rungs that the estate's own floors are set on. This record therefore prints `not
-met` for all eight conditions against the artefact, on the reading of its published text, and `not met` on the
-count of its published vocabulary.
+topological fixed point. The Uspace artefact's published text contains no lattice, no packing, no mirror, no Chern
+and no Kuramoto term, so it states none of them, and it states no packing above the two-dimensional case, so it
+has no route to the E8, Lambda-24 or P48 rungs that the estate's own floors are set on. This record therefore
+prints `not met` for all eight conditions against the Uspace artefact, on the reading of its published text, and
+`not met` on the count of its published vocabulary. The autoTQFT artefact carries a different count of the same
+strings, and its per-condition verdict is read and graded in `AUTOTQFT.md` §3.
 
 ## 4. What is named after whom
 

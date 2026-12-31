@@ -1,21 +1,23 @@
 # References, rules and licence
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). Author: Babatope Afolabi · WPWakanda
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). Author: Babatope Afolabi · WPWakanda
 LLC d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 
 ## 1. How a citation in this record is written
 
 | form | resolves against | graded by |
 |---|---|---|
-| `uspace-v2.txt:NN` | `docs/uspace-v2.txt`, the committed text layer of the notice, `\n`-delimited fields | cell `LOCATORS`, offline |
+| `uspace-v2.txt:NN` | `docs/uspace-v2.txt`, the committed text layer of the Uspace notice, `\n`-delimited fields | cell `LOCATORS`, offline |
+| `autotqft.txt:NN` | `docs/autotqft.txt`, the committed text layer of the autoTQFT notice, `\n`-delimited fields | cell `LOCATORS`, offline |
 | `docs/estate-quotes.txt` id | a committed quotation string | cell `QUOTES`, offline |
 | `aevov/<repo>` + 12-hex prefix + a path, with an optional `:NN` | a commit in that repository; the line number addresses that file's own lines or its `pdftotext -layout` extraction, as named in the sentence | cell `PINS` grades the pin tables offline and re-reads the blobs under `--pins` |
-| an arXiv route, `https://arxiv.org/abs/2612.41456` or `/pdf/2612.41456v1` | the live arXiv surface | cell `PINS`, run with `--net` |
+| an arXiv route, `https://arxiv.org/abs/2612.41456` or `/pdf/2612.41456v1`, and `https://arxiv.org/abs/2612.49146` or `/pdf/2612.49146v1` | the live arXiv surface | cell `PINS`, run with `--net` |
 | a Zenodo DOI | the records API | cell `PINS`, run with `--net` |
 
-`pdftotext` writes a form feed at the end of each page. In the notice's text layer the marker sits at the end of
+`pdftotext` writes a form feed at the end of each page. In the Uspace notice's text layer the marker sits at the end of
 fields 57, 95, 145, 204 — the three page footers and the file's final field — so a reader who splits on every line boundary instead of on
-`\n` gets a field count inflated by the page breaks and reads each locator beside the wrong line. This record's locators count `\n`-delimited
+`\n` gets a field count inflated by the page breaks and reads each locator beside the wrong line. In the autoTQFT
+notice's text layer the marker sits at the end of fields 48, 101, 163 — the two page footers and the file's final field — and the same rule counts its locators. This record's locators count `\n`-delimited
 fields, which is what `grep -n`, `sed -n 'Np'` and `awk 'NR==N'` print. The same trap for the estate's other
 PDFs is recorded in `aevov/Afolabi-LMM-Base` `REFERENCES.md` §1.
 
@@ -41,6 +43,25 @@ git -C auf-papers cat-file blob 38f6b02dfe14:papers-2026-10-12/laws-of-sentience
 
 # the neuronance cascade table and wave ladder, at aace12ba
 git -C neuronance cat-file blob aace12ba:README.md | sed -n '128,139p;234,244p'
+
+# the anyon naming on the two May 2026 routes, PRIORITY.md section 1.1
+git -C auf-repo cat-file blob 8a7e38f78b44:papers/plasma-drives-unified-field | sed -n '23,25p'
+git -C lbm-repo cat-file blob 27165c692759:README.md | sed -n '26p'
+git -C lbm-repo cat-file blob 27165c692759:neuro-cognitive-stack/neuro-memory.md | sed -n '6p'
+
+# the pi/5 braid token at the neuronance initial commit, and the blob comparison
+git -C neuronance cat-file blob a946444d5987:wave4-wasm/src/token.rs | sed -n '10p;160p;183p'
+git -C neuronance rev-parse a946444d5987:wave4-wasm/src/token.rs aace12ba246b:wave4-wasm/src/token.rs
+
+# the prior-art notice's Table 1 cell and its own version line, at 38f6b02d
+git -C auf-papers cat-file blob 38f6b02dfe14:papers-2026-10-12/formal-prior-art-notice-and-architectural-demarcation-paper.pdf |
+  pdftotext -layout - - | sed -n '6p;77,82p'
+
+# the estate's web surface and the hostname's certificate history, VERIFICATION.md section 10
+curl -sS -D - -o /tmp/aevov-root.html https://aevov.com/ | grep -i "x-cr8-digest"
+sha256sum /tmp/aevov-root.html
+curl -sS "https://crt.sh/?q=aevov.com&output=json" |
+  python3 -I -c "import json,sys;d=json.load(sys.stdin);print(len(d), min(x['not_before'][:10] for x in d))"
 ```
 
 ## 3. Quotations, with their sources
@@ -55,6 +76,12 @@ git -C neuronance cat-file blob aace12ba:README.md | sed -n '128,139p;234,244p'
 | `NOTICE.md` §6 | "Open SI does not claim exclusive ownership over the English words \"SI\" or \"Open SI\"" | `docs/uspace-v2.txt:151-159` |
 | `REFERENCES.md` §4 | "An assessment of another system is a reading of its published description against this framework's definition. It is not a claim about undisclosed internals, and not a claim about quality." | id `delineations-rule-2` |
 | `REFERENCES.md` §4, `README.md` §1 | "Where the estate's own surfaces disagree — SEC-1 is glossed two ways in one public page — the variant is recorded, not silently reconciled." | id `delineations-rule-4` |
+| `PRIORITY.md` §1.1 | "Topological Confinement via Anyonic Braiding" | `docs/estate-quotes.txt` id `anyon-auf-plasma` |
+| `PRIORITY.md` §1.1, `AUTOTQFT.md` §10 | "AFT-Q (Anyonic Field Theory)" | id `anyon-170b-readme` |
+| `PRIORITY.md` §1.1 | "structurally locked anyonic braids" | id `anyon-170b-memory` |
+| `PRIORITY.md` §1.1 | "Brain B (The Braid) handles deep topological logic via Anyonic Field Theory" | id `anyon-eto-braid` |
+| `PRIORITY.md` §1.1 | "π/5 anyonic braid tokens (τD , τE" | id `anyon-priorart-braid` |
+| `PRIORITY.md` §1.1 | "const BRAID_PHASE: f64 = PI / 5.0; // Fibonacci anyon phase" | id `token-braid-phase-v1` |
 
 ## 4. Rules this record inherits from the estate
 

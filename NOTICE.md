@@ -1,6 +1,6 @@
 # The notice, read row by row
 
-Part of [Uspace vs. Open SI: the delineation notice, audited](README.md). This file transcribes what the designated
+Part of [Uspace and autoTQFT vs. Open SI: the delineation notices, audited](README.md). This file transcribes what the designated
 PDF prints and grades each row against the document that owns the figure. Author: Babatope Afolabi · WPWakanda LLC
 d/b/a Aevov Corporation. ORCID 0009-0002-9146-2587.
 

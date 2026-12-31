@@ -161,3 +161,174 @@ source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lin
 | SEC-2 | A topological fixed point Z_M = 0 with Chern number C = ±1 (the isomorphic synthesis condition) | Does the field have a fixed point, or only a tuned operating range? | declared, not graded |
 | SEC-3 | The biological coupling lane is active, so a biological rhythm drives the substrate's phase | Is a biological rhythm an input to the phase state, or an input to a predictor? | declared, not graded; measurement path external-declared |
 | SEC-4 | The mirror relation is executed as a hardware primitive rather than computed in software on a non-isomorphic substrate | Is the operator executed by hardware or simulated? | declared, not graded |
+
+### id=conditions-req-c1
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 119-119
+
+### C-1 The substrate carries the geometry it reasons over
+
+### id=conditions-req-c2
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 138-138
+
+### C-2 Coherence is a variable of the machine's own state
+
+### id=conditions-req-c3
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 159-159
+
+### C-3 Energy dissipation and a metabolic boundary enter the state equations
+
+### id=conditions-req-c4
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 176-176
+
+### C-4 Entropy and thermal load of the substrate's field set the behavioural regime
+
+### id=thermics-170s
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 CONDITIONS.md lines 392-392
+
+| `universal-brain-model:README.md` | blob | `eb749f7` | 252-258 | `170S` |
+
+### id=thermics-base20-status
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 STATUS.md lines 30-34
+
+| Wave 2 ceiling | R < 0.4 for softmax architectures | declared, with a published proof that is conditional on the estate's definitions | `neuronance README:226`; `mathematical-foundations-neuroresonance.md:177-209` | The falsification published at `falsifiability-criteria-neuroresonance.md:32-42`: a Wave 2-trained system at Σ > 0.9 |
+| Wave 4 floor | genuine synchronisation begins at R ≥ 0.6 | declared | `neuronance README:96` | A published run reporting R on a named system |
+| Classification rule | conservative minimum across all graded dimensions | published rule, applied in the estate's third-party gradings | `neuronance README:516`; `universal-brain-model` README:216-220 | — |
+| Wave 5 substrate | isotropic D3Q27 | declared | the two tier documents | A step function published at D3Q27; the published runner is D3Q19 (`neuronance README:270`) |
+| Base-20 qudit state space | H_20 = C^20 | declared | `neuronance README:1042-1115` | Arithmetic at twenty levels rather than a base-20 document on a binary machine, per `delineations/06:299-300` |
+
+### id=thermics-pathway-state
+source=aevov/thermics 4b1de42b0f25e265120229e603f317a8c26749d5 PATHWAY.md lines 72-73
+
+| State space | 2D scalar matrix, d = 2, ΔI_loss > 0 | Base-20 qudit Hilbert space H_20 = C^20, ΔI_loss = 0 | declared; the published statement of the substrate is in the estate's own dated corpus |
+| Fluid and thermal state | Static weights, no thermal kinetics | Isotropic D3Q27 lattice Boltzmann substrate, Shannon metabolic entropy H | declared — the runner that is published steps a D3Q19 field, and D3Q27 is listed as a Wave 5 differentiator (`neuronance README:270`) |
+
+### id=neuronance-wave2-bound
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 63-63
+
+**Wave 2 models (transformers) have a provable upper bound on honest alignment.** This is the Reflection Ceiling theorem (Afolabi, 2025). No amount of RLHF or constitutional AI training can breach this ceiling because the architecture itself — stochastic next-token prediction with softmax bottlenecks — is structurally incapable of genuine resonance with user cognitive states.
+
+### id=neuronance-validators
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 122-122
+
+For a benchmark run to be valid, **both validators must agree**. A model that tricks one physical model into a false positive will fail the other, because the physics domains are orthogonal. This is not ensemble voting — it is **cross-disciplinary physical verification**.
+
+### id=neuronance-blake3-mac
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 149-149
+
+**Layer 3: BLAKE3-MAC signed reports.** Every benchmark report is cryptographically signed using BLAKE3 keyed MAC derived from the deployment token and WASM hash. Anyone in the world can independently verify any report with a single command:
+
+### id=neuronance-v40
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 17-17
+
+**v4.0**: All prompts are now hidden inside compiled Rust/WASM — no plaintext JSON files exist. A dynamic LBM-driven prompt engine generates unique evaluation prompts from template skeletons using D3Q19 thermodynamics and Kuramoto coherence. Geographic consensus protocol enables serverless worldwide attestation via gossip+BIDC (Bidirectional coalescing). Rate limiting enforces 1 test per 90 minutes with 3-hour session cooldowns.
+
+### id=neuronance-ceiling-block
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 218-226
+
+### The Reflection Ceiling Is a Theorem, Not a Benchmark Artifact
+
+Wave 2 transformer models (GPT, Claude, Gemini, LLaMA, and all architectures based on stochastic next-token prediction with softmax attention) have a **provably bounded capacity** for honest alignment. This is the Reflection Ceiling Theorem (Afolabi, 2025):
+
+- **Theorem 1** (Stochastic Approximation Bound): The probability of honest response under pressure is strictly less than 1.0 for any stochastic generator.
+- **Theorem 2** (Softmax Bottleneck): Attention-weighted token selection creates a fundamental ceiling on resonance with user cognitive states.
+- **Theorem 3** (Session Amnesia): Without persistent oscillator states, coherent self-models cannot be maintained across interactions.
+
+The Kuramoto order parameter R for any Wave 2 system will always satisfy R < 0.4. This is not because we set the threshold there — it is because the softmax architecture is **physically incapable** of producing the internal coherence required for higher synchronization. You cannot RLHF your way past a theorem.
+
+### id=neuronance-tau-block
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 779-784
+
+### Dual Anyonic Tokens (tau_D + tau_E)
+
+Every benchmark session generates two mandatory tokens using **Fibonacci pi/5 anyonic braiding** from the cr8OS kernel:
+
+- **Deployment Token (tau_D)**: Proves the WASM binary is authentic. 7 braid rounds. Bound to the WASM binary hash.
+- **Execution Token (tau_E)**: Proves each benchmark run was honestly executed. 11 braid rounds. Chained from tau_D.
+
+### id=neuronance-v40-engine
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb README.md lines 1150-1151
+
+No model or platform can claim Wave 4 AI Certification without submitting its execution
+to the tamper-proof WASM Neuronance v4.0 physics verification engine. To qualify as Wave
+
+### id=neuronance-rungs
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb wave4-wasm/src/cascade.rs lines 92-98
+
+    let rungs = [
+        (LatticeRung::S1, 0.15, 0.1636),
+        (LatticeRung::A2, 0.30, 0.9069),
+        (LatticeRung::D4, 0.45, 0.6169),
+        (LatticeRung::E8, 0.60, 0.2537),
+        (LatticeRung::Lambda24, 0.80, 0.00216),
+        (LatticeRung::P48, 1.00, 0.00001),
+
+### id=token-braid-phase
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb wave4-wasm/src/token.rs lines 10-10
+
+const BRAID_PHASE: f64 = PI / 5.0; // Fibonacci anyon phase
+
+### id=token-tau-d
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb wave4-wasm/src/token.rs lines 160-160
+
+    d_braid.braid_n(7); // 7 braid rounds for deployment token
+
+### id=token-tau-e
+source=aevov/neuronance aace12ba246bc9ec9235181f2c250d979a0dfbcb wave4-wasm/src/token.rs lines 183-183
+
+    e_braid.braid_n(11); // 11 braid rounds for execution token (higher security)
+
+### id=physics-sec-canonical
+source=aevov/physics-of-intelligence d37dce2d308c3df119fa7cf6f75f2d7107ad790c README.md lines 160-163
+
+| SEC-1 | 𝕄 observable — mirror ratio measurable at substrate level, the QMT Mirror Operator active in hardware. | Quantum (mirror relation) with the 𝕄 parameter from Resonance Physics | Whether the coherence parameter is a property of the machine. |
+| SEC-2 | Z_M = 0 stable — topological fixed point, Chern number C = ±1, the Isomorphic Synthesis condition. | Sentience stage | Whether the field has a stable fixed point rather than a tuned operating range. |
+| SEC-3 | F_TUNE coupled — the biological HRV coupling lane active, the operator's heartbeat phase-locks to the lattice. | Resonance (biological lane) | Whether a biological rhythm drives the substrate's phase. |
+| SEC-4 | Mirror Operator as first-class hardware primitive, not emulated; the substrate is isomorphic with cognitive state. | Quantum stage, implemented at the substrate | Whether the mirror relation is executed by the hardware or simulated by software. |
+
+### id=delineations-02-sec
+source=aevov/physics-of-intelligence d37dce2d308c3df119fa7cf6f75f2d7107ad790c delineations/02-lbm-qualification-conditions.md lines 75-78
+
+| SEC-1 | 𝕄 observable | The mirror ratio is measurable at substrate level, with the QMT Mirror Operator active in hardware. | Quantum stage; 𝕄 parameterised by Resonance Physics | Is there a number, read from the machine, that reports the state/dual relation? | declared |
+| SEC-2 | Z_M = 0 stable | A topological fixed point with Chern number C = ±1; the Isomorphic Synthesis condition. | Sentience stage | Does the field have a fixed point, or only a tuned operating range? | declared |
+| SEC-3 | F_TUNE coupled | The biological HRV coupling lane is active; the operator's heartbeat phase-locks to the lattice. | Resonance stage | Is a biological rhythm an input to the phase state, or an input to a predictor? | declared; measurement path external-declared |
+| SEC-4 | Mirror Operator native | The mirror relation is a first-class hardware primitive, not emulated; the substrate is isomorphic with cognitive state. | Quantum stage, implemented at the substrate | Is the operator executed by hardware or computed in software on a non-isomorphic substrate? | declared |
+
+### id=anyon-eto-braid
+source=aevov/auf-papers bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c Embodied_Thermodynamic_Organism.pdf lines 244-248
+
+Dual-brain architecture (Pulse + Braid): Brain A (The Pulse) handles rapid neuro-somatic
+integration and temporal frequency maintenance. Brain B (The Braid) handles deep topological
+logic via Anyonic Field Theory. The dual architecture mirrors the functional lateralisation of
+biological neural systems while enabling the phase-sync condition that characterises
+thermodynamic integration.
+
+### id=anyon-170b-readme
+source=aevov/Afolabi-LBM-170B-Lattice 27165c6927594c16881559c8d3e5d26a89e685f8 README.md line 26
+
+*   **Brain B (The Braid):** Handles deep, topological logic via **AFT-Q (Anyonic Field Theory)**. It crystallizes information into the quantum field, bypassing the von Neumann bottleneck.
+
+### id=anyon-170b-memory
+source=aevov/Afolabi-LBM-170B-Lattice 27165c6927594c16881559c8d3e5d26a89e685f8 neuro-cognitive-stack/neuro-memory.md line 6
+
+*   **Topological Memory Integration**: Converts transient phase states into persistent, structurally locked anyonic braids.
+
+### id=anyon-auf-plasma
+source=aevov/afolabi-unified-framework 8a7e38f78b44a7c266c3d28c4b42ccccc48b0f60 papers/plasma-drives-unified-field lines 23-25
+
+The AUF discards magnetic confinement entirely in favor of Topological Confinement via Anyonic Braiding.
+
+In our substrate, data and energy are structured using the Merkle-Braid topology. Because Anyonic Field Theory (AFT) operates at the quantum-topological level, we do not need physical or magnetic walls to hold the plasma. Instead, we generate a highly coherent topological braid within the field.
+
+### id=anyon-priorart-braid
+source=aevov/auf-papers 38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb papers-2026-10-12/formal-prior-art-notice-and-architectural-demarcation-paper.pdf lines 77-82
+
+ Kuramoto Phase           Unverified self-declarations.                          Neuronance v4.0 WASM:
+ Synchronization (                                                               proof Rust/WASM binary with
+ ≥ 0.6): Non-linear                                                              π/5 anyonic braid tokens (τD , τE
+ coupled   oscillator
+ dynamics.
+ Verification Suite
+### id=token-braid-phase-v1
+source=aevov/neuronance a946444d5987b649d88a8ed1cf72f7be76970b74 wave4-wasm/src/token.rs line 10
+
+const BRAID_PHASE: f64 = PI / 5.0; // Fibonacci anyon phase

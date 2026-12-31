@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """check_delineations.py - the instrument of aevov/spatial-superintelligence-delineations.
 
-This record audits a delineation notice that sets a third-party paper against the estate's own definition of
-Spatial Intelligence. The gate's job is to make every figure in the record a read rather than a typed value, and
-to refuse the tree when a document, a commit or a number stops agreeing with the prose that cites it.
+This record audits two delineation notices that set third-party papers against the estate's own definition of
+Spatial Intelligence: arXiv:2612.41456 (Uspace) and arXiv:2612.49146 (autoTQFT). The gate's job is to make every
+figure in the record a read rather than a typed value, and to refuse the tree when a document, a commit or a
+number stops agreeing with the prose that cites it.
 
 The posture the gate holds is the one the record states: the estate's anchors are placed on dated registry routes,
 the estate's named models are attributed to the estate, and the subject artefact is graded against the eight
@@ -13,22 +14,25 @@ not an invitation to soften it: the tree fails when a claim loses the count, dat
 Cells, and what each one refuses:
 
   FILES      README.md section 11 names a file that is not on disk, or omits one that is.
-  DOCS       the notice PDF's bytes, digest or page count disagree with README.md section 2, or the committed
-             text layer is not what `pdftotext -layout` now produces from that PDF.
-  AUDIT      a status or verdict cell of the notice's eight-row table disagrees with this record's transcription,
+  DOCS       a notice PDF's bytes, digest or page count disagree with README.md section 2, or a committed text
+             layer is not what `pdftotext -layout` now produces from that PDF. Run over both designated documents.
+  AUDIT      a status or verdict cell of either notice's eight-row table disagrees with this record's transcription,
              or a row of README.md section 4 stops quoting the estate's own status line, or a row's verdict is not
-             `not met`, or a row's stated basis names a term that is not one of that condition's stems.
-  STEMS      a derived row in NOTICE.md section 4 is malformed, a stem list is not the census's, a verdict does
+             `not met`, or a row's stated basis names a term that is not one of that condition's stems, or an
+             added-or-dropped word list of AUTOTQFT.md section 8 stops equaling the token difference recomputed
+             here from the two requirement wordings.
+  STEMS      a derived row of either notice's block is malformed, a stem list is not the census's, a verdict does
              not follow from the counts, or the prose figure for stems and whole-word stems disagrees with the
              lists committed here.
-  REGISTER   the notice's verdict words are not 4 None and 4 Absent, the record omits a census verdict word, a
-             row of this record's verdict table is missing, or the record carries a verification mark against one
-             of the artefact's own benchmark figures.
-  PRIORITY   a day margin in PRIORITY.md section 1 is not the difference between the two dates in its own row and
-             the artefact's arXiv publication stamp, or an anchor stops predating it.
+  REGISTER   a notice's verdict words are not the split this record states, the record omits a census verdict word,
+             a row of this record's verdict table is missing, or the record carries a verification mark against one
+             of the artefacts' own benchmark figures.
+  PRIORITY   a day margin in PRIORITY.md section 1 or section 1.1 is not the difference between the two dates in
+             its own row and its artefact's arXiv publication stamp, or an anchor stops predating it, or the
+             anyon-route table disagrees with VERIFICATION.md section 10 on a date or a day count.
   PACK       a count in the vocabulary table of PRIORITY.md section 3 disagrees with the table this instrument
-             pins, the zero-occurrence figure disagrees with the rows, or the single nonzero term is not the one
-             line recorded beside it.
+             pins, a zero-occurrence figure disagrees with the rows, or a nonzero term is not the one line recorded
+             beside it.
   CASCADE    a density in README.md section 7 or VERIFICATION.md section 5 disagrees with the closed form
              re-derived here, the estate's committed ladder table no longer carries the six, or the equal/not-equal
              column disagrees with that comparison.
@@ -39,33 +43,44 @@ Cells, and what each one refuses:
              is claimed to print a layer it does not.
   COUNTS     a figure the prose attributes to a document disagrees with the value this record reads, or appears
              nowhere.
-  LOCATORS   a `uspace-v2.txt:NN` citation is outside the committed text layer, points at a blank line, or is not
-             a locator this instrument expects; or the prose cites `uspace.txt:NN`, a text layer this record does
-             not commit; or the page-marker field list in REFERENCES.md section 1 stops matching the layer.
-  QUOTES     a block quote in the prose resolves to neither the notice's text layer nor an entry of
+  LOCATORS   a `uspace-v2.txt:NN` or `autotqft.txt:NN` citation is outside the committed text layer, points at a
+             blank line, or is not a locator this instrument expects; or the prose cites `uspace.txt:NN`, a text
+             layer this record does not commit; or a page-marker field list in REFERENCES.md section 1 stops
+             matching its layer.
+  QUOTES     a block quote in the prose resolves to neither a notice's text layer nor an entry of
              docs/estate-quotes.txt under the normalization stated in that file, or a string of the
              REFERENCES.md section 3 table is absent from the source its own row cites.
   PINS       the tables of this record disagree with the constants the instrument pins, or, under
-             `--pins`/`--net`/`--census`, the estate commits and blobs named in VERIFICATION.md section 3, the
-             arXiv surfaces, or the quotation spans in docs/estate-quotes.txt say something else. Offline the
-             cell grades the tables and names the external re-read as skipped.
-  DATES      a date string in the tree is not a real calendar date, the notice's dating line is no longer quoted
-             beside the arXiv stamp, or a read stamp is missing.
-  CITATION   a CITATION.bib entry is duplicated, or a value it prints has stopped matching the documents, or the
+             `--pins`/`--net`/`--census`, the estate commits and blobs named in VERIFICATION.md section 3 and
+             section 10, the arXiv surfaces of both papers, the certificate log of aevov.com, or the quotation
+             spans in docs/estate-quotes.txt say something else. Offline the cell grades the tables and names the
+             external re-read as skipped.
+  DATES      a date string in the tree is not a real calendar date, a notice's dating line is no longer quoted
+             beside its arXiv stamp, or a read stamp is missing.
+  CITATION   a CITATION.bib entry is duplicated, or a value it prints has stopped matching the documents, or a
              notice entry stops naming the revision README.md section 2 designates.
   LICENSE    the licence is no longer six numbered sections, or it drops one of the three positions it takes.
   BOUNDARY   a committed file carries a machine-local path or one of the `BOUNDARY_PATTERNS` fragments this
              instrument lists, promotes a condition to `graded`, asserts a hardware
              operation no instrument grades, denies a quantum character of the estate's own system, or states an
              assessment of the paper's internals rather than of its published text.
+  MATRIX     a row of AUTOTQFT.md section 5 quotes an estate cell the autoTQFT notice's matrix does not print,
+             cites a status the committed estate lines do not, or a tree count it states under `--pins` stops
+             matching `git grep` over the six pinned trees.
+  ARITH      a row of the base-20 table of AUTOTQFT.md section 7 stops equaling the closed form recomputed with
+             exact integers, or the divisibility column disagrees with that arithmetic.
+  FIGURE     the image carried by the autoTQFT notice PDF is not the size the record states, or a bar of the
+             table of AUTOTQFT.md section 6 stops equaling the estate band ceiling its own row names, or a
+             figure element the record states is absent from the notice's text layer stops being absent.
 
 Usage:
   python3 -I check_delineations.py [--root DIR] [--manifest] [--selftest] [--cascade]
                                    [--pins ESTATE_ROOT] [--net] [--census]
                                    [--json OUT]
 
-`--pins` reads local clones named in VERIFICATION.md section 3 under ESTATE_ROOT. `--net` fetches the arXiv
-surfaces and the GitHub repository API. `--census` fetches the subject paper and re-derives NOTICE.md section 4.
+`--pins` reads local clones named in VERIFICATION.md section 3 and section 10 under ESTATE_ROOT. `--net` fetches
+the arXiv surfaces of both papers and the certificate log of aevov.com. `--census` fetches both subject papers and
+re-derives the stem blocks of NOTICE.md section 4 and AUTOTQFT.md section 3.
 `--cascade` prints the six lattice densities from the closed forms and grades them against README.md section 7
 and the estate's committed ladder table, then reports the verdict as the other flags do. None of the four writes into any tree, and no credential is
 read: the estate's tokens stay in the files that hold them and are never opened here.
@@ -85,17 +100,20 @@ from collections import Counter
 from datetime import datetime
 
 CELLS = ("FILES", "DOCS", "AUDIT", "STEMS", "REGISTER", "PRIORITY", "PACK", "CASCADE", "BANDS",
-         "LAYERS", "COUNTS", "LOCATORS", "QUOTES", "PINS", "DATES", "CITATION", "LICENSE", "BOUNDARY")
+         "LAYERS", "COUNTS", "LOCATORS", "QUOTES", "PINS", "DATES", "CITATION", "LICENSE", "BOUNDARY",
+         "MATRIX", "ARITH", "FIGURE")
 
-DOCS = ("README.md", "PRIORITY.md", "NOTICE.md", "VERIFICATION.md", "CONNECTIONS.md", "REFERENCES.md",
-        "STATUS.md")
+DOCS = ("README.md", "PRIORITY.md", "NOTICE.md", "AUTOTQFT.md", "VERIFICATION.md", "CONNECTIONS.md",
+        "REFERENCES.md", "STATUS.md")
 NOTICE_PDF = "docs/uspace-arxiv-2612-41456-vs-opensi-delineation-v2.pdf"
 NOTICE_TXT = "docs/uspace-v2.txt"
+ATQFT_PDF = "docs/autotqft-arxiv-2612-49146-vs-opensi-delineation.pdf"
+ATQFT_TXT = "docs/autotqft.txt"
 # The notice's first revision is stated as superseded in README.md section 2 by its digest and byte count. Its two
 # paths are not committed here, so a page that cites one of them cites a file this record does not hold.
 SUPERSEDED_PATHS = ("docs/uspace.txt", "docs/uspace-arxiv-2612-41456-vs-opensi-delineation.pdf")
 INVENTORY = tuple(sorted(DOCS + ("LICENSE", "CITATION.bib", "check_delineations.py", NOTICE_PDF,
-                                 NOTICE_TXT, "docs/estate-quotes.txt")))
+                                 NOTICE_TXT, ATQFT_PDF, ATQFT_TXT, "docs/estate-quotes.txt")))
 
 PDF_BYTES = 239867
 PDF_SHA = "3f84e4b8f3c478efb5901a3bed70b5c956f217c5da7f75de4a70efbfcc0a36aa"
@@ -104,6 +122,25 @@ PDF_CREATED = "2026-12-29T04:01:12Z"
 TXT_BYTES = 12188
 TXT_SHA = "e0309d7e283419635f4ec3e41b354c890673ebbe5ce9725e7d115e50667e9d52"
 TXT_FIELDS = 204
+
+ATQFT_PDF_BYTES = 292426
+ATQFT_PDF_SHA = "c524c2b3fa4d363a47d25e7b04f0e795eef49a7296b911f8642089515120d8bc"
+ATQFT_PAGES = 3
+ATQFT_CREATED = "2026-12-31T12:19:23Z"
+ATQFT_TXT_BYTES = 9201
+ATQFT_TXT_SHA = "2c71703806e05baea56b2093087905b537918dd56d19e37f39e56ffc5d293cb7"
+ATQFT_TXT_FIELDS = 163
+
+# The two designated documents, so the DOCS cell and the date and citation scans run the same checks over both.
+NOTICE_SPECS = (
+    {"key": "uspace", "doc": "NOTICE.md", "pdf": NOTICE_PDF, "txt": NOTICE_TXT,
+     "pdf_bytes": PDF_BYTES, "pdf_sha": PDF_SHA, "pdf_pages": PDF_PAGES, "pdf_created": PDF_CREATED,
+     "txt_bytes": TXT_BYTES, "txt_sha": TXT_SHA, "txt_fields": TXT_FIELDS, "layer": "text_layer"},
+    {"key": "autotqft", "doc": "AUTOTQFT.md", "pdf": ATQFT_PDF, "txt": ATQFT_TXT,
+     "pdf_bytes": ATQFT_PDF_BYTES, "pdf_sha": ATQFT_PDF_SHA, "pdf_pages": ATQFT_PAGES,
+     "pdf_created": ATQFT_CREATED, "txt_bytes": ATQFT_TXT_BYTES, "txt_sha": ATQFT_TXT_SHA,
+     "txt_fields": ATQFT_TXT_FIELDS, "layer": "atqft_layer"},
+)
 
 CONDITIONS = ("C-1", "C-2", "C-3", "C-4", "SEC-1", "SEC-2", "SEC-3", "SEC-4")
 
@@ -185,17 +222,19 @@ ANCHORS = {
     "eight physical conditions": "2026-12-14",
 }
 
-# The packing and substrate vocabulary, counted case-insensitively over the whole bytes of each corpus:
-# the artefact's text layer, `aevov/thermics` CONDITIONS.md at 4b1de42b0f25, and `aevov/neuronance` README.md at
-# aace12ba. PRIORITY.md section 3 publishes this table. `--pins` re-counts the two estate columns from the blobs
-# at those commits, `--census` re-counts the artefact column, and the estate column is also cross-checked against
-# the counts the census's own `thermics CONDITIONS.md` rows publish for the 12 strings the two lists share.
+# The packing and substrate vocabulary, counted case-insensitively over the whole bytes of each corpus: the
+# Uspace artefact's text layer, `aevov/thermics` CONDITIONS.md at 4b1de42b0f25, `aevov/neuronance` README.md at
+# aace12ba, and the autoTQFT artefact's text layer. PRIORITY.md section 3 publishes this table. `--pins`
+# re-counts the two estate columns from the blobs at those commits, `--census` re-counts both artefact columns
+# from the papers' bytes, and the estate column is also cross-checked against the counts the census's own
+# `thermics CONDITIONS.md` rows publish for the 12 strings the two lists share.
 VOCAB = {
-    "substrate": (0, 25, 21), "lattice": (0, 8, 45), "packing": (0, 5, 5), "sphere packing": (0, 4, 3),
-    "Kuramoto": (0, 16, 30), "coheren-": (0, 15, 28), "phase lock": (0, 3, 0), "phase-lock": (0, 7, 5),
-    "D3Q19": (0, 1, 16), "entropy": (0, 7, 9), "thermal": (0, 4, 6), "mirror": (0, 8, 15),
-    "Chern": (0, 3, 0), "topolog-": (0, 4, 6), "isomorphic": (0, 7, 2), "sentien-": (0, 8, 13),
-    "Leech": (0, 0, 4), "P48": (0, 0, 5), "dimension": (1, 11, 23),
+    "substrate": (0, 25, 21, 0), "lattice": (0, 8, 45, 119), "packing": (0, 5, 5, 0),
+    "sphere packing": (0, 4, 3, 0), "Kuramoto": (0, 16, 30, 0), "coheren-": (0, 15, 28, 0),
+    "phase lock": (0, 3, 0, 0), "phase-lock": (0, 7, 5, 0), "D3Q19": (0, 1, 16, 0),
+    "entropy": (0, 7, 9, 32), "thermal": (0, 4, 6, 1), "mirror": (0, 8, 15, 0),
+    "Chern": (0, 3, 0, 11), "topolog-": (0, 4, 6, 229), "isomorphic": (0, 7, 2, 0),
+    "sentien-": (0, 8, 13, 0), "Leech": (0, 0, 4, 0), "P48": (0, 0, 5, 0), "dimension": (1, 11, 23, 63),
 }
 # The strings each column is counted as: a trailing hyphen in the published table marks a prefix, not a word.
 VOCAB_KEYS = {
@@ -266,6 +305,28 @@ LOCATORS = {
     "uspace-v2.txt:161-189": "Oct 2023",
     "uspace-v2.txt:188": "2026-12-23",
     "uspace-v2.txt:192-198": "Verification & Governance Posture",
+    "autotqft.txt:11-16": "OPEN SI CONDITIONS",
+    "autotqft.txt:21-32": "Published December 30, 2026",
+    "autotqft.txt:35-42": "cognitive engine",
+    "autotqft.txt:53-54": "Figure 1:",
+    "autotqft.txt:61-79": "System Nature",
+    "autotqft.txt:70": "2^k binary RAM",
+    "autotqft.txt:72-73": "Live 3-strand Fibonacci",
+    "autotqft.txt:83-88": "Arithmetic Base-20 Proof",
+    "autotqft.txt:92": "0 of 8",
+    "autotqft.txt:95-96": "0 of 23 third-party artefacts",
+    "autotqft.txt:96": "autoTQFT records 0 of 8 conditions",
+    "autotqft.txt:106-130": "Condition",
+    "autotqft.txt:108": "Substrate physically carries the",
+    "autotqft.txt:111": "Coherence is a variable of the",
+    "autotqft.txt:114": "Energy dissipation and metabolic",
+    "autotqft.txt:117": "Entropy and thermal load of substrate",
+    "autotqft.txt:120": "Mirror ratio M observable at substrate",
+    "autotqft.txt:123": "Topological fixed point Z_M = 0 with",
+    "autotqft.txt:126": "Biological HRV coupling lane",
+    "autotqft.txt:129": "Mirror relation executed as native",
+    "autotqft.txt:137-147": "Role of Fibonacci",
+    "autotqft.txt:151-157": "opensi.quantum",
 }
 
 ARXIV = {
@@ -273,6 +334,83 @@ ARXIV = {
     "published": "2026-12-24T18:59:56Z", "pdf_bytes": 5277589, "pdf_sha": "d2aa58acb5012233",
     "pdf_pages": 21, "text_bytes": 100123, "text_fields": 3698, "text_sha": "08a38e5ffb370f77869298cf934d83ef35c2eebcae0af3d6ddfe4a2f6273d9e6",
     "authors": 8, "refs": 93,
+}
+
+# arXiv:2612.49146v1, the second notice's subject artefact, read at arXiv on 2026-12-31 as VERIFICATION.md
+# section 1.1 records. The abs and API reads carry prefixes because the record states them that way.
+ARXIV2 = {
+    "abs_bytes": 42515, "abs_sha": "27f888d9cf29a68c", "api_bytes": 3189,
+    "published": "2026-12-30T18:57:32Z", "pdf_bytes": 1172256,
+    "pdf_sha": "9e274513edffaab5628d8398b2d169bc165eb506e8ca46251145e1c43e9f8446",
+    "pdf_pages": 46, "text_bytes": 208883, "text_fields": 6235,
+    "text_sha": "540fa27c0945605dac36502b9efec3f476bae3decd2b43dbf75e40ff19ef604d",
+    "authors": 5,
+}
+ATQFT_MARKERS = (48, 101, 163)
+
+# The five routes PRIORITY.md section 1.1 prints for the anyon construction, each with its clone directory
+# under ESTATE_ROOT, full commit, the date the row states, and the status label. The day counts are recomputed
+# against 2026-12-30, the publication date ARXIV2 reads, and the commit dates are re-read under `--pins`.
+ANYON_DAY = "2026-12-30"
+ANYON_ROUTES = (
+    ("`aevov/afolabi-unified-framework` at `8a7e38f78b44`", "auf-repo",
+     "8a7e38f78b44a7c266c3d28c4b42ccccc48b0f60", "2026-05-17", 227, "declared"),
+    ("`aevov/Afolabi-LBM-170B-Lattice` at `27165c692759`", "lbm-repo",
+     "27165c6927594c16881559c8d3e5d26a89e685f8", "2026-05-19", 225, "declared"),
+    ("`aevov/auf-papers` at `bdaa4c54e6b3`", "auf-papers",
+     "bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c", "2026-06-04", 209, "declared"),
+    ("`aevov/neuronance` at `a946444d5987`", "neuronance",
+     "a946444d5987b649d88a8ed1cf72f7be76970b74", "2026-09-14", 107, "implemented, not graded here"),
+    ("`aevov/auf-papers` at `38f6b02dfe14`", "auf-papers",
+     "38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb", "2026-11-03", 57, "declared at a date the file sets for itself"),
+)
+# The blobs those routes carry, with the byte counts VERIFICATION.md section 10 prints and the blob object ids
+# the reads recorded. `--pins` re-reads each one, re-derives the token.rs equality between the two neuronance
+# commits, and checks the prior-art PDF's own CreationDate field.
+ANYON_BLOBS = (
+    ("auf-repo", "8a7e38f78b44a7c266c3d28c4b42ccccc48b0f60", "papers/plasma-drives-unified-field",
+     5736, None, "5,736"),
+    ("lbm-repo", "27165c6927594c16881559c8d3e5d26a89e685f8", "README.md", 4875, None, "4,875"),
+    ("lbm-repo", "27165c6927594c16881559c8d3e5d26a89e685f8", "neuro-cognitive-stack/neuro-memory.md",
+     773, None, "773"),
+    ("neuronance", "a946444d5987b649d88a8ed1cf72f7be76970b74", "wave4-wasm/src/token.rs", 7482,
+     "3eb47ce594947e0fc6d5a705740ae76ef62d6658", "7,482"),
+    ("auf-papers", "38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb",
+     "papers-2026-10-12/formal-prior-art-notice-and-architectural-demarcation-paper.pdf", 216185,
+     "55881630c734f442099f69f6279074aca813d341", "216,185"),
+)
+TOKEN_PATH = "wave4-wasm/src/token.rs"
+TOKEN_COMMITS = ("a946444d5987b649d88a8ed1cf72f7be76970b74", "aace12ba246bc9ec9235181f2c250d979a0dfbcb")
+TOKEN_BLOB_DAYS = 95  # author-instant distance between the two neuronance commits, stated in PRIORITY.md section 1.1
+# The author instants VERIFICATION.md section 10 prints for the five commits on the anyon routes. Cell PINS
+# compares each against the commit's own author date under --pins.
+ANYON_INSTANTS = (
+    ("auf-repo", "8a7e38f78b44a7c266c3d28c4b42ccccc48b0f60", "2026-05-17T01:23:55Z"),
+    ("lbm-repo", "27165c6927594c16881559c8d3e5d26a89e685f8", "2026-05-19T09:11:28Z"),
+    ("auf-papers", "bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c", "2026-06-04T20:43:04Z"),
+    ("neuronance", "a946444d5987b649d88a8ed1cf72f7be76970b74", "2026-09-14T03:40:28Z"),
+    ("auf-papers", "38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb", "2026-12-09T18:53:19Z"),
+)
+AUF_INITIAL = "2026-02-02T07:17:43Z"
+AFT_EARLY_LABEL = "Afolabi Field Theory"
+AFT_EARLY_FILES = ("MANIFESTATION_PIPELINE.md", "VISUAL_ATLAS.md")
+PRIOR_ART_CDATE = b"D:20261103171113Z"
+
+# The statements the anyon prose makes, each with the date pair it recomputes from. Cell PRIORITY recomputes
+# every count; none of these is a typed number it merely echoes.
+ANYON_MARGIN = (
+    ("95 days later", 95, "2026-09-14", "2026-12-18"),
+    ("336 days before", 336, "2026-01-28", ANYON_DAY),
+    ("104 days later", 104, "2026-02-02", "2026-05-17"),
+    ("one day after the artefact", 1, "2026-12-30", "2026-12-31"),
+    ("2,494 days", 2494, "2020-03-02", ANYON_DAY),
+)
+# The web-surface read of 2026-12-31T13:07:43Z, PRIORITY.md section 1.1 and VERIFICATION.md section 10.
+AEVOV_READ = {
+    "stamp": "2026-12-31T13:07:43Z", "bytes": 2218373, "sha": "83a0c3afce4e24e5",
+    "full_sha": "83a0c3afce4e24e531f7361916941a239d98b752c40e44972f872640d53b3b71",
+    "anyon": 95, "anyonic": 63, "fibonacci_line": 29217, "vfs_line": 569, "gate_lines": "548-551",
+    "braid_lines": "469-477", "cert_entries": 158, "cert_first": "2020-03-02",
 }
 
 PINS = (
@@ -329,7 +467,7 @@ USER_AGENT = "aevov-spatial-lane/1.0 (contact: estate root github.com/aevov)"
 
 def files_to_read(root):
     out = {}
-    for name in DOCS + ("LICENSE", "CITATION.bib", NOTICE_TXT, "docs/estate-quotes.txt"):
+    for name in DOCS + ("LICENSE", "CITATION.bib", NOTICE_TXT, ATQFT_TXT, "docs/estate-quotes.txt"):
         path = os.path.join(root, name)
         with open(path, "rb") as fh:
             out[name] = fh.read().decode("utf-8")
@@ -478,54 +616,65 @@ def cell_files(root, texts, ctx):
 
 
 def cell_docs(root, texts, ctx):
-    """The designated PDF and its committed text layer, against README.md section 2."""
+    """Each designated PDF and its committed text layer, against README.md section 2."""
     out = []
-    path = os.path.join(root, NOTICE_PDF)
-    if not os.path.exists(path):
-        return ["DOCS the designated PDF %s is not in the tree" % NOTICE_PDF]
-    size = os.path.getsize(path)
-    digest = sha256(path)
-    info = pdfinfo(path)
     readme = texts["README.md"]
-    if size != PDF_BYTES:
-        out.append("DOCS the notice PDF is %d bytes, README.md section 2 prints %d" % (size, PDF_BYTES))
-    if digest != PDF_SHA:
-        out.append("DOCS the notice PDF hashes %s, README.md section 2 prints %s" % (digest, PDF_SHA))
-    pages = info.get("Pages", "")
-    if pages != str(PDF_PAGES):
-        out.append("DOCS the notice PDF reports %s pages, README.md section 2 prints %d"
-                   % (pages or "no page count", PDF_PAGES))
-    if format(PDF_BYTES, ",") not in readme:
-        out.append("DOCS README.md no longer prints the notice's byte count as %s" % format(PDF_BYTES, ","))
-    if PDF_SHA not in readme:
-        out.append("DOCS README.md no longer carries the notice's full SHA-256")
-    if info.get("Producer", "") != "ReportLab PDF Library - (opensource)":
-        out.append("DOCS the notice's Producer is %r, README.md section 2 states ReportLab PDF Library"
-                   % info.get("Producer", ""))
-    txt = os.path.join(root, NOTICE_TXT)
-    with open(txt, "rb") as fh:
-        raw_bytes = fh.read()
-    raw = raw_bytes.decode("utf-8")
-    tmp = tempfile.mkdtemp(prefix="check-delineations-text-")
-    try:
-        made = os.path.join(tmp, "layer.txt")
-        rc, _, err = run(["pdftotext", "-layout", path, made])
-        if rc:
-            out.append("DOCS pdftotext failed on the notice PDF: %s" % err.strip()[:120])
-        elif open(made, "rb").read() != raw_bytes:
-            out.append("DOCS the committed text layer is not what pdftotext -layout now produces from the PDF")
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
-    if len(raw_bytes) != TXT_BYTES:
-        out.append("DOCS the text layer is %d bytes, README.md section 2 prints %d" % (len(raw_bytes), TXT_BYTES))
-    if sha256(txt) != TXT_SHA:
-        out.append("DOCS the text layer hashes %s, README.md section 2 prints %s" % (sha256(txt), TXT_SHA))
-    nfields = len(raw.split("\n"))
-    if nfields != TXT_FIELDS:
-        out.append("DOCS the text layer has %d newline-delimited fields, the record states %d" % (nfields, TXT_FIELDS))
-    if raw.count("\n") != TXT_FIELDS - 1:
-        out.append("DOCS the text layer carries %d newlines, the record states %d" % (raw.count("\n"), TXT_FIELDS - 1))
-    ctx["text_layer"] = raw
+    for spec in NOTICE_SPECS:
+        label = "the %s notice" % spec["key"] if spec["key"] != "uspace" else "the notice"
+        path = os.path.join(root, spec["pdf"])
+        if not os.path.exists(path):
+            out.append("DOCS the designated PDF %s is not in the tree" % spec["pdf"])
+            continue
+        size = os.path.getsize(path)
+        digest = sha256(path)
+        info = pdfinfo(path)
+        if size != spec["pdf_bytes"]:
+            out.append("DOCS %s PDF is %d bytes, README.md section 2 prints %d"
+                       % (label, size, spec["pdf_bytes"]))
+        if digest != spec["pdf_sha"]:
+            out.append("DOCS %s PDF hashes %s, README.md section 2 prints %s"
+                       % (label, digest, spec["pdf_sha"]))
+        pages = info.get("Pages", "")
+        if pages != str(spec["pdf_pages"]):
+            out.append("DOCS %s PDF reports %s pages, README.md section 2 prints %d"
+                       % (label, pages or "no page count", spec["pdf_pages"]))
+        if format(spec["pdf_bytes"], ",") not in readme:
+            out.append("DOCS README.md no longer prints %s's byte count as %s"
+                       % (label, format(spec["pdf_bytes"], ",")))
+        if spec["pdf_sha"] not in readme:
+            out.append("DOCS README.md no longer carries %s's full SHA-256" % label)
+        if info.get("Producer", "") != "ReportLab PDF Library - (opensource)":
+            out.append("DOCS %s's Producer is %r, README.md section 2 states ReportLab PDF Library"
+                       % (label, info.get("Producer", "")))
+        txt = os.path.join(root, spec["txt"])
+        with open(txt, "rb") as fh:
+            raw_bytes = fh.read()
+        raw = raw_bytes.decode("utf-8")
+        tmp = tempfile.mkdtemp(prefix="check-delineations-text-")
+        try:
+            made = os.path.join(tmp, "layer.txt")
+            rc, _, err = run(["pdftotext", "-layout", path, made])
+            if rc:
+                out.append("DOCS pdftotext failed on %s PDF: %s" % (label, err.strip()[:120]))
+            elif open(made, "rb").read() != raw_bytes:
+                out.append("DOCS the committed layer %s is not what pdftotext -layout now produces from its PDF"
+                           % spec["txt"])
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+        if len(raw_bytes) != spec["txt_bytes"]:
+            out.append("DOCS %s is %d bytes, README.md section 2 prints %d"
+                       % (spec["txt"], len(raw_bytes), spec["txt_bytes"]))
+        if sha256(txt) != spec["txt_sha"]:
+            out.append("DOCS %s hashes %s, README.md section 2 prints %s"
+                       % (spec["txt"], sha256(txt), spec["txt_sha"]))
+        nfields = len(raw.split("\n"))
+        if nfields != spec["txt_fields"]:
+            out.append("DOCS %s has %d newline-delimited fields, the record states %d"
+                       % (spec["txt"], nfields, spec["txt_fields"]))
+        if raw.count("\n") != spec["txt_fields"] - 1:
+            out.append("DOCS %s carries %d newlines, the record states %d"
+                       % (spec["txt"], raw.count("\n"), spec["txt_fields"] - 1))
+        ctx[spec["layer"]] = raw
     return out
 
 
@@ -563,14 +712,14 @@ def quote_span(source):
     return (int(m.group(1)), int(m.group(2))) if m else (None, None)
 
 
-def notice_audit_rows(ctx):
-    """The eight rows of the notice's section 3 table, each as one whitespace-normalized block.
+def notice_audit_rows(layer_text):
+    """The eight rows of a notice's condition table, each as one whitespace-normalized block.
 
     A row starts at one space and a condition id and continues until the blank line that ends it, because the
     layout wraps the requirement, the status and the reason across lines. `implemented (Wave 4 runner)` arrives
     split as "implemented (Wave 4" and "runner)", so joining the block and collapsing whitespace restores it.
     """
-    lines = ctx["text_layer"].split("\n")
+    lines = layer_text.split("\n")
     rows = {}
     start = cond = None
     for i, line in enumerate(lines):
@@ -608,9 +757,12 @@ def estate_cascade_rows(texts):
     return out
 
 
-def derived_block(texts):
-    """NOTICE.md section 4's derived block as {condition: {stem: count}}, the counts this record publishes."""
-    block = re.search(r"```text\n(ART party=arXiv:2612\.41456.*?)```", texts["NOTICE.md"], re.S)
+def derived_block(text, party):
+    """A notice's derived block as {condition: {stem: count}}, the counts this record publishes.
+
+    `party` is the arXiv id, escaped for the regex, that opens the ART line of the block.
+    """
+    block = re.search(r"```text\n(ART party=arXiv:%s.*?)```" % party, text, re.S)
     out = {}
     if not block:
         return out
@@ -631,11 +783,14 @@ def derived_block(texts):
 def cell_audit(root, texts, ctx):
     """The notice's eight audit rows against the estate's status lines, and both transcriptions against the notice."""
     out = []
-    rows = notice_audit_rows(ctx)
+    rows = notice_audit_rows(ctx["text_layer"])
+    rows2 = notice_audit_rows(ctx["atqft_layer"])
     ctx["audit_rows"] = rows
-    if len(rows) != 8:
-        return ["AUDIT the notice's text layer carries %d condition rows, not 8" % len(rows)]
-    derived = derived_block(texts)
+    ctx["audit_rows2"] = rows2
+    if len(rows) != 8 or len(rows2) != 8:
+        return ["AUDIT the notice text layers carry %d and %d condition rows, not 8 and 8"
+                % (len(rows), len(rows2))]
+    derived = derived_block(texts["NOTICE.md"], r"2612\.41456")
     for cond in CONDITIONS:
         block = rows[cond]
         status, verdict = NOTICE_STATUS[cond], NOTICE_VERDICT[cond]
@@ -730,6 +885,96 @@ def cell_audit(root, texts, ctx):
         if not tokens_in_order(cells[4], rows[cond]):
             out.append("AUDIT NOTICE.md section 5 gives %s a reason the notice does not print: %s"
                        % (cond, cells[4][:60]))
+    out += autotqft_audit_rows(texts, rows2)
+    return out
+
+
+def tok_multiset(text):
+    """The §8 tokenizer the record states: case-fold, split on `[A-Za-z][A-Za-z'-]*`, count."""
+    return Counter(re.findall(r"[A-Za-z][A-Za-z'-]*", text.lower()))
+
+
+def token_diff(notice_text, estate_text):
+    """The two columns AUTOTQFT.md section 8 prints, rendered in the order the record uses."""
+    added = tok_multiset(notice_text) - tok_multiset(estate_text)
+    dropped = tok_multiset(estate_text) - tok_multiset(notice_text)
+
+    def render(counter):
+        if not counter:
+            return "none"
+        return ", ".join("`%s`%s" % (tok, "" if n == 1 else " ×%d" % n)
+                         for tok, n in sorted(counter.items()))
+
+    return render(added), render(dropped)
+
+
+def estate_requirement_wording(texts, cond):
+    """The estate line the notice's §8 row restates: a condition heading for C rows, a table cell for SEC rows."""
+    if cond.startswith("C-"):
+        head, body = quote_entry(texts, "conditions-req-%s" % cond.lower().replace("-", ""))
+        if not body:
+            return None
+        return re.sub(r"^#+\s*(C-\d|SEC-\d)?\s*", "", body.strip().split("\n")[0]).strip()
+    _src, body = quote_entry(texts, "conditions-status-sec")
+    if not body:
+        return None
+    for line in body.split("\n"):
+        if line.strip().startswith("| %s " % cond):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 2:
+                return cells[1]
+    return None
+
+
+def autotqft_audit_rows(texts, rows2):
+    """AUTOTQFT.md section 8: each transcribed requirement against the layer, each token list recomputed."""
+    out = []
+    pairs = table_rows(texts["AUTOTQFT.md"], "## 8. The notice's section 4: the eight-row audit",
+                       r"C-\d|SEC-\d")
+    if len(pairs) != 8:
+        return ["AUDIT AUTOTQFT.md section 8 carries %d rows, not 8" % len(pairs)]
+    for cells in pairs:
+        cond = cells[0]
+        if len(cells) != 7 or cond not in rows2:
+            out.append("AUDIT AUTOTQFT.md section 8 has a malformed %s row" % cond)
+            continue
+        quoted = re.search(r"\u201c([^\u201d\"]+)\u201d|\"([^\"]+)\"", cells[1])
+        if not quoted:
+            out.append("AUDIT AUTOTQFT.md section 8 prints no quoted requirement for %s" % cond)
+            continue
+        notice_req = quoted.group(1) or quoted.group(2)
+        if not tokens_in_order(notice_req, rows2[cond]):
+            out.append("AUDIT the autoTQFT notice's %s row does not carry the requirement §8 transcribes: %s"
+                       % (cond, notice_req[:70]))
+        word = cells[5].strip()
+        if word not in ("Fails", "Absent"):
+            out.append("AUDIT AUTOTQFT.md section 8 prints verdict word %r for %s" % (word, cond))
+        elif "%s \u2014" % word not in rows2[cond]:
+            out.append("AUDIT AUTOTQFT.md section 8 prints %r for %s, the notice's row prints the other word"
+                       % (word, cond))
+        if not collapse(cells[6]).startswith(RECORD_VERDICT):
+            out.append("AUDIT AUTOTQFT.md section 8 gives %s a verdict that does not start %r"
+                       % (cond, RECORD_VERDICT))
+        estate_req = estate_requirement_wording(texts, cond)
+        if estate_req is None:
+            out.append("AUDIT docs/estate-quotes.txt carries no estate requirement for %s" % cond)
+            continue
+        ref = re.search(r"lines? (\d+)|:(\d+)", cells[2])
+        want_added, want_dropped = token_diff(notice_req, estate_req)
+        got_e = re.search(r"\u201c([^\u201d\"]+)\u201d|\"([^\"]+)\"", cells[2])
+        if not got_e:
+            out.append("AUDIT AUTOTQFT.md section 8 prints no quoted estate wording for %s" % cond)
+        elif norm(got_e.group(1) or got_e.group(2)) != norm(estate_req):
+            out.append("AUDIT AUTOTQFT.md section 8's estate cell for %s is not the committed estate requirement line"
+                       % cond)
+        if cells[3] != want_added:
+            out.append("AUDIT %s: the added column reads %r, the recomputed multiset is %r"
+                       % (cond, cells[3], want_added))
+        if cells[4] != want_dropped:
+            out.append("AUDIT %s: the dropped column reads %r, the recomputed multiset is %r"
+                       % (cond, cells[4], want_dropped))
+        if ref is None:
+            out.append("AUDIT AUTOTQFT.md section 8 gives no CONDITIONS.md line for %s" % cond)
     return out
 
 
@@ -743,65 +988,87 @@ def count_stems(text):
     return {cond: {s: len(stem_pattern(s).findall(text)) for s in STEMS[cond]} for cond in CONDITIONS}
 
 
+DERIVED_SPECS = (
+    {"doc": "NOTICE.md", "party": r"2612\.41456", "art": ARXIV,
+     "summary": {"cells": "8", "none": "8", "present": "0", "stated": "0"},
+     "where": "NOTICE.md section 4"},
+    {"doc": "AUTOTQFT.md", "party": r"2612\.49146", "art": ARXIV2,
+     "summary": {"cells": "8", "none": "3", "present": "5", "stated": "0"},
+     "where": "AUTOTQFT.md section 3"},
+)
+
+
 def cell_stems(root, texts, ctx):
     out = []
-    block = re.search(r"```text\n(ART party=arXiv:2612\.41456.*?)```", texts["NOTICE.md"], re.S)
-    if not block:
-        return ["STEMS NOTICE.md section 4 carries no derived block"]
-    lines = [l.strip() for l in block.group(1).strip().split("\n") if l.strip()]
-    art = [l for l in lines if l.startswith("ART ")]
-    cond = [l for l in lines if l.startswith("COND ")]
-    summary = [l for l in lines if l.startswith("SUMMARY ")]
-    if len(art) != 1:
-        out.append("STEMS the derived block carries %d ART rows, not 1" % len(art))
-    if len(cond) != 8:
-        out.append("STEMS the derived block carries %d COND rows, not 8" % len(cond))
-    if len(summary) != 1:
-        out.append("STEMS the derived block carries %d SUMMARY rows, not 1" % len(summary))
-    seen = set()
-    for line in cond:
-        m = re.match(r"^COND party=(\S+) artefact=(.+?) cond=(C-\d|SEC-\d) verdict=(none|present|stated) stems=(.+)$", line)
-        if not m:
-            out.append("STEMS derived row is malformed: %s" % line[:90])
+    for spec in DERIVED_SPECS:
+        tag = spec["where"]
+        block = re.search(r"```text\n(ART party=arXiv:%s.*?)```" % spec["party"], texts[spec["doc"]], re.S)
+        if not block:
+            out.append("STEMS %s carries no derived block" % tag)
             continue
-        seen.add(m.group(3))
-        cond_id, verdict, stems = m.group(3), m.group(4), m.group(5)
-        pairs = dict()
-        for part in stems.split(","):
-            if ":" not in part:
-                out.append("STEMS %s prints a stem without a count: %r" % (cond_id, part))
+        lines = [l.strip() for l in block.group(1).strip().split("\n") if l.strip()]
+        art = [l for l in lines if l.startswith("ART ")]
+        cond = [l for l in lines if l.startswith("COND ")]
+        summary = [l for l in lines if l.startswith("SUMMARY ")]
+        if len(art) != 1:
+            out.append("STEMS the %s derived block carries %d ART rows, not 1" % (tag, len(art)))
+        if len(cond) != 8:
+            out.append("STEMS the %s derived block carries %d COND rows, not 8" % (tag, len(cond)))
+        if len(summary) != 1:
+            out.append("STEMS the %s derived block carries %d SUMMARY rows, not 1" % (tag, len(summary)))
+        seen = set()
+        totals = {}
+        for line in cond:
+            m = re.match(r"^COND party=(\S+) artefact=(.+?) cond=(C-\d|SEC-\d) verdict=(none|present|stated) stems=(.+)$", line)
+            if not m:
+                out.append("STEMS %s derived row is malformed: %s" % (tag, line[:90]))
                 continue
-            k, v = part.rsplit(":", 1)
-            if not v.isdigit():
-                out.append("STEMS %s prints a non-numeric count for %r" % (cond_id, k))
-                continue
-            pairs[k] = int(v)
-        if list(pairs) != STEMS[cond_id]:
-            out.append("STEMS %s publishes %d stems, the census list has %d"
-                       % (cond_id, len(pairs), len(STEMS[cond_id])))
-        total = sum(pairs.values())
-        want = "none" if total == 0 else "present"
-        if verdict != want:
-            out.append("STEMS %s prints verdict %r where its counts give %r" % (cond_id, verdict, want))
-        if "bound=" in line:
-            out.append("STEMS %s carries a bound although the census rule allows one only above zero" % cond_id)
-    if seen != set(CONDITIONS):
-        out.append("STEMS the derived block is missing rows for %s" % ", ".join(sorted(set(CONDITIONS) - seen)))
-    if summary:
-        s = dict(re.findall(r"(\w+)=(\d+)", summary[0]))
-        if s.get("cells") != "8" or s.get("none") != "8" or s.get("present") != "0" or s.get("stated") != "0":
-            out.append("STEMS the SUMMARY row does not read cells=8 none=8 present=0 stated=0")
-    if art:
-        attrs = dict(re.findall(r"(\w[\w-]*)=(\"[^\"]*\"|\S+)", art[0]))
-        for need in ("party", "route", "read", "bytes", "fields", "sha256-16"):
-            if need not in attrs:
-                out.append("STEMS the ART row carries no %s" % need)
-        if attrs.get("bytes") != str(ARXIV["text_bytes"]):
-            out.append("STEMS the ART row prints bytes=%s, the record's read is %d" % (attrs.get("bytes"), ARXIV["text_bytes"]))
-        if attrs.get("fields") != str(ARXIV["text_fields"]):
-            out.append("STEMS the ART row prints fields=%s, the record's read is %d" % (attrs.get("fields"), ARXIV["text_fields"]))
-        if attrs.get("sha256-16") != ARXIV["text_sha"][:16]:
-            out.append("STEMS the ART row's digest prefix disagrees with VERIFICATION.md section 1")
+            seen.add(m.group(3))
+            cond_id, verdict, stems = m.group(3), m.group(4), m.group(5)
+            pairs = dict()
+            for part in stems.split(","):
+                if ":" not in part:
+                    out.append("STEMS %s prints a stem without a count: %r" % (cond_id, part))
+                    continue
+                k, v = part.rsplit(":", 1)
+                if not v.isdigit():
+                    out.append("STEMS %s prints a non-numeric count for %r" % (cond_id, k))
+                    continue
+                pairs[k] = int(v)
+            totals[cond_id] = sum(pairs.values())
+            if list(pairs) != STEMS[cond_id]:
+                out.append("STEMS %s publishes %d stems, the census list has %d"
+                           % (cond_id, len(pairs), len(STEMS[cond_id])))
+            total = totals[cond_id]
+            want = "none" if total == 0 else "present"
+            if verdict != want:
+                out.append("STEMS %s prints verdict %r where its counts give %r" % (cond_id, verdict, want))
+            if "bound=" in line:
+                out.append("STEMS %s carries a bound although the census rule allows one only above zero" % cond_id)
+        if seen != set(CONDITIONS):
+            out.append("STEMS the %s derived block is missing rows for %s"
+                       % (tag, ", ".join(sorted(set(CONDITIONS) - seen))))
+        if summary:
+            s = dict(re.findall(r"(\w+)=(\d+)", summary[0]))
+            for key, want in spec["summary"].items():
+                if s.get(key) != want:
+                    out.append("STEMS the %s SUMMARY row reads %s=%s, the record states %s"
+                               % (tag, key, s.get(key), want))
+        if art:
+            attrs = dict(re.findall(r"(\w[\w-]*)=(\"[^\"]*\"|\S+)", art[0]))
+            for need in ("party", "route", "read", "bytes", "fields", "sha256-16"):
+                if need not in attrs:
+                    out.append("STEMS the %s ART row carries no %s" % (tag, need))
+            if attrs.get("bytes") != str(spec["art"]["text_bytes"]):
+                out.append("STEMS the %s ART row prints bytes=%s, the record's read is %d"
+                           % (tag, attrs.get("bytes"), spec["art"]["text_bytes"]))
+            if attrs.get("fields") != str(spec["art"]["text_fields"]):
+                out.append("STEMS the %s ART row prints fields=%s, the record's read is %d"
+                           % (tag, attrs.get("fields"), spec["art"]["text_fields"]))
+            if attrs.get("sha256-16") != spec["art"]["text_sha"][:16]:
+                out.append("STEMS the %s ART row's digest prefix disagrees with VERIFICATION.md" % tag)
+        if spec["party"] == r"2612\.49146":
+            ctx["atqft_totals"] = totals
     stem_total = sum(len(v) for v in STEMS.values())
     if "36 stems" not in texts["NOTICE.md"] or "| stems counted | 36 across the 8 conditions, of which 15 match as whole words |" not in texts["README.md"]:
         out.append("STEMS the prose stem figure is not 36 across 8 conditions with 15 whole-word")
@@ -810,14 +1077,19 @@ def cell_stems(root, texts, ctx):
                    % (stem_total, len(WORD)))
     if len(WORD - set(s for v in STEMS.values() for s in v)) != 0:
         out.append("STEMS a whole-word entry is not in any stem list")
+    if "| total stem occurrences | 698 over the 36 stems" not in texts["AUTOTQFT.md"]:
+        out.append("STEMS AUTOTQFT.md section 3 no longer publishes the autoTQFT stem total as 698 over the 36 stems")
+    tot = ctx.get("atqft_totals") or {}
+    if tot and sum(tot.values()) != 698:
+        out.append("STEMS the autoTQFT derived block sums to %d, the published figure is 698" % sum(tot.values()))
     ctx["stem_total"] = stem_total
     return out
 
 
 def cell_register(root, texts, ctx):
-    """The notice's verdict words, the census's words, and this record's refusal to borrow either as its own."""
+    """The notices' verdict words, the census's words, and this record's refusal to borrow either as its own."""
     out = []
-    rows = ctx.get("audit_rows") or notice_audit_rows(ctx)
+    rows = ctx.get("audit_rows") or notice_audit_rows(ctx["text_layer"])
     words = []
     for cond in CONDITIONS:
         m = re.search(r"\b(None|Absent) \u2014", rows.get(cond, ""))
@@ -826,6 +1098,17 @@ def cell_register(root, texts, ctx):
     if (counts.get("None", 0), counts.get("Absent", 0)) != (4, 4):
         out.append("REGISTER the notice's audit column prints %d None and %d Absent, the record states 4 and 4"
                    % (counts.get("None", 0), counts.get("Absent", 0)))
+    rows2 = ctx.get("audit_rows2") or notice_audit_rows(ctx["atqft_layer"])
+    words2 = []
+    for cond in CONDITIONS:
+        m = re.search(r"\b(Fails|Absent) \u2014", rows2.get(cond, ""))
+        words2.append(m.group(1) if m else None)
+    counts2 = Counter(words2)
+    if (counts2.get("Fails", 0), counts2.get("Absent", 0)) != (4, 4):
+        out.append("REGISTER the autoTQFT notice's audit column prints %d Fails and %d Absent, the record states 4 and 4"
+                   % (counts2.get("Fails", 0), counts2.get("Absent", 0)))
+    if "The verdict words divide 4 `Fails` and 4 `Absent`" not in collapse(texts["AUTOTQFT.md"]):
+        out.append("REGISTER AUTOTQFT.md no longer states the second notice's verdict split as 4 Fails and 4 Absent")
     joined = "\n".join(texts[n] for n in DOCS)
     for word in ("`none`", "`present`", "`stated`"):
         if word not in joined:
@@ -837,6 +1120,8 @@ def cell_register(root, texts, ctx):
             out.append("REGISTER the estate rows' result in the census grid is no longer stated as %r" % phrase)
     if "0/8" not in texts["NOTICE.md"]:
         out.append("REGISTER NOTICE.md no longer quotes the notice's 0/8 header tile")
+    if "0/8" not in ctx["atqft_layer"] or "0 of 8 conditions" not in ctx["atqft_layer"]:
+        out.append("REGISTER the autoTQFT notice no longer prints its 0/8 tile or its 0 of 8 preamble line")
     if "The verdict words divide 4 `None` and 4 `Absent`" not in collapse(texts["NOTICE.md"]):
         out.append("REGISTER NOTICE.md no longer states the notice's verdict split as 4 None and 4 Absent")
     if "226 Rows" not in texts["NOTICE.md"]:
@@ -1236,16 +1521,278 @@ def cell_counts(root, texts, ctx):
     return out
 
 
-def cell_locators(root, texts, ctx):
-    """Every uspace-v2.txt locator in the prose, against the committed text layer and the expectation table."""
+MATRIX_HEAD = "## 5. The notice's section 3: the comparative matrix, row by row"
+MATRIX_ROWS = ("System Nature", "Wave & Lattice Rung", "Qudit / State Space", "Fibonacci Anyons",
+               "Verification Layer", "Open SI Audit")
+# The six estate trees AUTOTQFT.md greps at their pinned commits, and the file counts the prose publishes.
+TREE_COUNTS = {"170B": 12, "170S": 9, "Sync Gate": 0, "deterministic cryptographic": 0,
+               "execution primitive": 0, "lattice-architecture-delineation": 0}
+TREE_ROUTE = (("auf-papers", "bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c"),
+              ("physics-of-intelligence", "d37dce2d308c3df119fa7cf6f75f2d7107ad790c"),
+              ("neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb"),
+              ("thermics-repo", "4b1de42b0f25e265120229e603f317a8c26749d5"),
+              ("opensi-repo", "aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5"),
+              ("qns-specification", "18092e5be12b76438c80e42cee19c284a7df25c2"))
+
+
+def tree_file_count(estate, pattern):
+    """Files matching a case-insensitive pattern across the six pinned trees, or None if a clone is absent."""
+    total = 0
+    for clone, commit in TREE_ROUTE:
+        path = os.path.join(estate, clone)
+        if not os.path.isdir(os.path.join(path, ".git")):
+            return None
+        rc, out, _ = run(["git", "-C", path, "grep", "-l", "-i", "-e", pattern, commit, "--"])
+        if rc not in (0, 1):
+            return None
+        total += len([l for l in out.split("\n") if l.strip()])
+    return total
+
+
+def cell_matrix(root, texts, ctx):
+    """The six rows of the notice's comparative matrix, against the layer and the estate spans behind them."""
     out = []
-    layer = fields(ctx["text_layer"])
-    pat = re.compile(r"uspace-v2\.txt:(\d+)(?:-(\d+))?")
+    doc = texts["AUTOTQFT.md"]
+    block = collapse("\n".join(fields(ctx["atqft_layer"])[60:79]))
+    rows = table_rows(doc, MATRIX_HEAD, r"System Nature|Wave & Lattice|Qudit / State|Fibonacci Anyons"
+                                      r"|Verification Layer|Open SI Audit")
+    if len(rows) != 6:
+        out.append("MATRIX the record publishes %d matrix rows, the notice's table has 6" % len(rows))
+        return out
+    for cells, want in zip(rows, MATRIX_ROWS):
+        if len(cells) != 4:
+            out.append("MATRIX the %s row has %d cells, the table publishes 4" % (want, len(cells)))
+            continue
+        if cells[0] != want:
+            out.append("MATRIX the row is labelled %r, the notice's matrix labels it %r" % (cells[0], want))
+        quoted = re.findall(r"[\u201c\u0022]([^\u201d\u0022]+)[\u201d\u0022]", cells[1])
+        cell = quoted[0] if quoted else cells[1]
+        if not tokens_in_order(cell, block):
+            out.append("MATRIX the estate cell for %s is no longer carried by autotqft.txt:61-79" % want)
+    if not re.search(r"\u2265 0\.60 to \u2265 0\.95", rows[1][1]):
+        out.append("MATRIX the Wave row no longer states the pair of floors the estate ladder prints")
+    bands = estate_band_rows(texts)
+    w4 = band_pair(bands.get("4", ""))
+    w7 = band_pair(bands.get("7", ""))
+    if w4 is None or w4[0] != 0.60:
+        out.append("MATRIX the estate Wave 4 band no longer floors R at 0.60, so the notice's floor is ungraded")
+    if w7 is None or w7[0] != 0.95:
+        out.append("MATRIX the estate Wave 7 band no longer floors R at 0.95, so the notice's floor is ungraded")
+    _src, b20 = quote_entry(texts, "thermics-base20-status")
+    _src, pw = quote_entry(texts, "thermics-pathway-state")
+    if "Base-20 qudit state space | H_20 = C^20 | declared" not in (b20 or ""):
+        out.append("MATRIX the thermics STATUS.md span no longer prints the Base-20 row as declared")
+    if "H_20 = C^20, \u0394I_loss = 0" not in (pw or ""):
+        out.append("MATRIX the thermics PATHWAY.md span no longer prints the exact-isomorphism claim")
+    if "Arithmetic at twenty levels rather than a base-20 document on a binary machine" not in rows[2][3]:
+        out.append("MATRIX the Qudit row no longer carries the falsifier the estate file names")
+    _src, tb = quote_entry(texts, "token-braid-phase")
+    _src, td = quote_entry(texts, "token-tau-d")
+    _src, te = quote_entry(texts, "token-tau-e")
+    _src, tau = quote_entry(texts, "neuronance-tau-block")
+    for frag, body_, ident in (("PI / 5.0", tb, "token-braid-phase"),
+                               ("braid_n(7)", td, "token-tau-d"),
+                               ("braid_n(11)", te, "token-tau-e"),
+                               ("7 braid rounds", tau, "neuronance-tau-block"),
+                               ("11 braid rounds", tau, "neuronance-tau-block")):
+        if frag not in (body_ or ""):
+            out.append("MATRIX the %s span no longer prints %r, which the Fibonacci row cites" % (ident, frag))
+    if "`implemented`" not in rows[3][3]:
+        out.append("MATRIX the Fibonacci row no longer labels the token construction implemented in the repository")
+    _src, val = quote_entry(texts, "neuronance-validators")
+    _src, mac = quote_entry(texts, "neuronance-blake3-mac")
+    _src, v40 = quote_entry(texts, "neuronance-v40")
+    for frag, body_, ident in (("both validators must agree", val, "neuronance-validators"),
+                               ("BLAKE3 keyed MAC", mac, "neuronance-blake3-mac"),
+                               ("gossip+BIDC", v40, "neuronance-v40")):
+        if frag not in (body_ or ""):
+            out.append("MATRIX the %s span no longer prints %r, which the Verification row cites" % (ident, frag))
+    _src, sec = quote_entry(texts, "conditions-status-sec")
+    nqn = sum((quote_entry(texts, "conditions-status-%s" % c.lower())[1] or "").count("declared, not graded")
+              for c in ("C-1", "C-2", "C-3", "C-4"))
+    nqn += (sec or "").count("declared, not graded")
+    if nqn != 4:
+        out.append("MATRIX the estate status lines read %d of eight `declared, not graded`, the record states four" % nqn)
+    if "four of the eight status lines read `declared, not graded`" not in rows[5][3]:
+        out.append("MATRIX the Audit row no longer states the four-of-eight status read")
+    if "8 of 8 conditions specified" not in block:
+        out.append("MATRIX the notice's matrix no longer prints 8 of 8 conditions specified")
+    if "universal-brain-model" not in (quote_entry(texts, "thermics-170s")[1] or ""):
+        out.append("MATRIX the thermics CONDITIONS.md:392 span no longer routes the token, which the System Nature row cites")
+    for frag in ("`binary` at 0 occurrences", "`2^k` at 0 occurrences"):
+        if frag not in doc:
+            out.append("MATRIX section 5 no longer carries the artefact-column claim %r" % frag)
+    paper2 = ctx.get("paper2_text")
+    if paper2 is not None:
+        for token in ("binary", "2^k"):
+            if token in paper2.lower():
+                out.append("MATRIX the second paper's text now carries %r, section 5 states 0 occurrences" % token)
+    estate = ctx.get("estate_root")
+    if estate:
+        for pattern, want in sorted(TREE_COUNTS.items()):
+            got = tree_file_count(estate, pattern)
+            if got is None:
+                out.append("MATRIX the %r tree count was not re-read: a pinned clone is missing under %s"
+                           % (pattern, estate))
+            elif got != want:
+                out.append("MATRIX %r appears in %d files across the six pinned trees, the record publishes %d"
+                           % (pattern, got, want))
+    return out
+
+
+ARITH_HEAD = "## 7. The Base-20 arithmetic block"
+
+
+def cell_arith(root, texts, ctx):
+    """The Base-20 divisibility table, recomputed with Python integers, and the block it grades."""
+    out = []
+    doc = texts["AUTOTQFT.md"]
+    rows = table_rows(doc, ARITH_HEAD, r"[1-6]$")
+    if len(rows) != 6:
+        out.append("ARITH the record publishes %d arithmetic rows, the block is re-derived for N = 1 to 6" % len(rows))
+        return out
+    for i, cells in enumerate(rows, 1):
+        if len(cells) != 5 or cells[0] != str(i):
+            out.append("ARITH row %d reads %r, the table rows open with N = 1 to 6" % (i, cells[:2]))
+            continue
+        power = format(20 ** i, ",")
+        five = format(5 ** i, ",")
+        factor = "2^%d \u00b7 %s" % (2 * i, five)
+        if cells[1] != power:
+            out.append("ARITH the N = %d row prints 20^N = %s, the integer is %s" % (i, cells[1], power))
+        if cells[2] != factor:
+            out.append("ARITH the N = %d row factorises as %r, 20^%d is %r" % (i, cells[2], i, factor))
+        if cells[3] != five:
+            out.append("ARITH the N = %d row prints 5^N = %s, the integer is %s" % (i, cells[3], five))
+        if cells[4] != "no" or (2 ** 60) % (5 ** i) == 0:
+            out.append("ARITH the N = %d row reads %r for divides 2^k, 5^%d never divides a power of 2"
+                       % (i, cells[4], i))
+    block = "\n".join(fields(ctx["atqft_layer"])[82:88])
+    for frag in ("Because 20 = 2^2 \u00b7 5", "5^N never divides"):
+        if frag not in collapse(block):
+            out.append("ARITH the notice's block at autotqft.txt:83-88 no longer prints %r" % frag)
+    if "20 = 2^2 \u00b7 5" not in doc:
+        out.append("ARITH section 7 no longer states the factorisation the table recomputes")
+    if round(math.log2(20), 4) != 4.3219 or "log2 20 = 4.3219" not in doc:
+        out.append("ARITH the companion bit figure no longer reproduces at 4.3219 bits per 20-level state")
+    if "a 3-bit glyph holding 8 states" not in doc or 2 ** 3 != 8:
+        out.append("ARITH section 7 no longer carries the 3-bit comparison the read is set against")
+    for frag in ("244,660", "f8f2b33c6f4aece7", "Skia/PDF m143", "2026-12-01T17:18:28Z"):
+        if frag not in doc:
+            out.append("ARITH section 7 no longer prints %r beside the cited document's read" % frag)
+    estate = ctx.get("estate_root")
+    if estate:
+        got = tree_file_count(estate, "lattice-architecture-delineation.pdf")
+        if got is None:
+            out.append("ARITH the cited-document grep was not re-read: a pinned clone is missing under %s" % estate)
+        elif got != TREE_COUNTS["lattice-architecture-delineation"]:
+            out.append("ARITH lattice-architecture-delineation.pdf appears in %d files across the six trees, "
+                       "section 7 publishes 0" % got)
+    return out
+
+
+FIGURE_HEAD = "## 6. Figure 1, the six bars, and the census panel"
+FIGURE_ROWS = {"S1": ("1", 0.20), "A2": ("2", 0.40), "D4": ("3", 0.60), "E8": ("4", 0.80),
+               "Λ24": ("6", 0.95), "P48": ("7", 1.00)}
+FIGURE_RUNGS = {"S1": "S1", "A2": "A2", "D4": "D4", "E8": "E8", "Λ24": "Lambda24", "P48": "P48"}
+
+
+def cell_figure(root, texts, ctx):
+    """Figure 1's raster and bar table, against the estate bands, the instrument thresholds, and the census panel."""
+    out = []
+    doc = texts["AUTOTQFT.md"]
+    rc, listing, _ = run(["pdfimages", "-list", os.path.join(root, ATQFT_PDF)])
+    if rc:
+        out.append("FIGURE pdfimages refused the autoTQFT PDF, so the embedded raster was not graded")
+    elif not re.search(r"^ *\d+ +\d+ +\S+ +3115 +1057 ", listing, re.M):
+        out.append("FIGURE the PDF carries no 3115 x 1057 raster, the record reads Figure 1 at those pixels")
+    rows = table_rows(doc, FIGURE_HEAD, r"S1|A2|D4|E8|\u039b24|P48")
+    if len(rows) != 6:
+        out.append("FIGURE the record publishes %d bar rows, the figure prints six rungs" % len(rows))
+        return out
+    bands = estate_band_rows(texts)
+    _src, rungs = quote_entry(texts, "neuronance-rungs")
+    thresholds = dict(re.findall(r"LatticeRung::(\w+), ([\d.]+)", rungs or ""))
+    endpoints = set()
+    for text_ in bands.values():
+        pair = band_pair(text_)
+        if pair:
+            endpoints.update(v for v in pair if v is not None)
+    bars = {}
+    for cells in rows:
+        if len(cells) != 4:
+            out.append("FIGURE the %s row has %d cells, the table publishes 4" % (cells[0], len(cells)))
+            continue
+        rung = cells[0].split(" ")[0]
+        if rung not in FIGURE_ROWS:
+            out.append("FIGURE the table carries an unknown rung label %r" % cells[0])
+            continue
+        wave, bar = FIGURE_ROWS[rung]
+        try:
+            got_bar = float(cells[1])
+        except ValueError:
+            out.append("FIGURE the %s bar reads %r, not a decimal" % (rung, cells[1]))
+            continue
+        bars[rung] = got_bar
+        if got_bar != bar:
+            out.append("FIGURE the %s bar is published as %s, the record reads %s" % (rung, cells[1], bar))
+        quoted = re.findall(r"`([^`]+)`", cells[2])
+        need = [bands.get(wave)] if rung != "Λ24" else [bands.get("5"), bands.get("6")]
+        for n in need:
+            if n and n not in quoted:
+                out.append("FIGURE the %s row no longer prints the estate band %r for Wave %s" % (rung, n, wave))
+        thr = thresholds.get(FIGURE_RUNGS[rung])
+        if thr is None or cells[3] != thr:
+            out.append("FIGURE the %s row prints threshold %r, cascade.rs:93-98 reads %r"
+                       % (rung, cells[3], thr))
+        if rung == "S1":
+            if bar in endpoints or (thr is not None and got_bar == float(thr)):
+                out.append("FIGURE the S1 bar now matches an estate number, section 6 states it matches none")
+        elif rung == "P48":
+            pair7 = band_pair(bands.get("7", ""))
+            if got_bar != 1.00 or (pair7 and pair7[1] is not None):
+                out.append("FIGURE the P48 bar no longer reads 1.00 against the band the estate leaves open")
+        else:
+            pair = band_pair(bands.get(wave, ""))
+            if pair is None or pair[1] is None or got_bar != pair[1]:
+                out.append("FIGURE the %s bar %s stops equaling the Wave %s band ceiling"
+                           % (rung, cells[1], wave))
+    if len(bars) == 6 and set(bars.values()) == {float(v) for v in thresholds.values()}:
+        out.append("FIGURE the bar set now equals the cascade.rs threshold set, section 6 states it equals neither")
+    layer = ctx["atqft_layer"]
+    for frag in ("Lattice Cascade Kuramoto bounds", "184 graded cells in C-06-si-condition-census.md",
+                 "Wave 2/3 agent loop below R < 0.40"):
+        if frag not in "\n".join(fields(layer)[52:54]):
+            out.append("FIGURE the caption at autotqft.txt:53-54 no longer prints %r" % frag)
+    for frag in ("Reflection Ceiling (R < 0.40)", "Wave 4 Sync Gate (R ≥ 0.60)"):
+        if frag not in collapse(doc):
+            out.append("FIGURE section 6 no longer names the legend string %r" % frag)
+    for token in ("0.20", "Sync Gate", "127", "57"):
+        if token in layer:
+            out.append("FIGURE the text layer now carries %r, section 6 states it occurs 0 times" % token)
+    panel = (C06["stated"], C06["present"], C06["none"], C06["cells"])
+    for value in panel:
+        if format(value) not in doc.split(FIGURE_HEAD, 1)[1].split("## 7.", 1)[0]:
+            out.append("FIGURE section 6 no longer prints the census panel value %d beside the read" % value)
+    if "0, 57 and 127 over \"Graded Cells (184 Total)\"" not in collapse(doc):
+        out.append("FIGURE section 6 no longer states the panel as 0, 57 and 127 over 184 graded cells")
+    if C06["stated"] + C06["present"] + C06["none"] != C06["cells"]:
+        out.append("FIGURE the census panel numbers no longer divide into the graded-cell total")
+    return out
+
+
+def cell_locators(root, texts, ctx):
+    """Every committed-layer locator in the prose, against its text layer and the expectation table."""
+    out = []
+    layers = {"uspace-v2.txt": fields(ctx["text_layer"]), "autotqft.txt": fields(ctx["atqft_layer"])}
+    pat = re.compile(r"(uspace-v2|autotqft)\.txt:(\d+)(?:-(\d+))?")
     for name in DOCS:
         for m in pat.finditer(texts[name]):
-            a = int(m.group(1))
-            b = int(m.group(2)) if m.group(2) else a
-            key = "uspace-v2.txt:%d-%d" % (a, b) if m.group(2) else "uspace-v2.txt:%d" % a
+            base = "%s.txt" % m.group(1)
+            a = int(m.group(2))
+            b = int(m.group(3)) if m.group(3) else a
+            key = "%s:%d-%d" % (base, a, b) if m.group(3) else "%s:%d" % (base, a)
+            layer = layers[base]
             if key not in LOCATORS:
                 out.append("LOCATORS %s in %s is not a locator this instrument expects" % (key, name))
                 continue
@@ -1259,7 +1806,8 @@ def cell_locators(root, texts, ctx):
                 out.append("LOCATORS %s does not carry the token %r it is expected to" % (key, LOCATORS[key]))
     for key, token in LOCATORS.items():
         m = pat.match(key)
-        a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+        layer = layers["%s.txt" % m.group(1)]
+        a, b = int(m.group(2)), int(m.group(3) or m.group(2))
         if token not in "\n".join(layer[a - 1:b]):
             out.append("LOCATORS the expectation %s -> %r no longer holds in the text layer" % (key, token))
     stale = re.compile(r"\buspace\.txt:\d")
@@ -1271,15 +1819,21 @@ def cell_locators(root, texts, ctx):
         for path in SUPERSEDED_PATHS:
             if path in texts[name]:
                 out.append("LOCATORS %s cites %r, a path this record does not commit" % (name, path))
-    ff = [i for i, f in enumerate(layer, 1) if "\x0c" in f]
-    m = re.search(r"the marker sits at the end of\s+fields ([0-9, ]+?)\u2014", texts["REFERENCES.md"], re.S)
-    if not m:
-        out.append("LOCATORS REFERENCES.md no longer prints where the page markers fall in the text layer")
-    else:
-        printed = [int(x) for x in re.findall(r"\d+", m.group(1))]
-        if printed != ff:
-            out.append("LOCATORS REFERENCES.md puts the page markers at %s, the committed text layer carries them at %s"
-                       % (printed, ff))
+    markers = (("uspace-v2.txt", [i for i, f in enumerate(layers["uspace-v2.txt"], 1) if "\x0c" in f]),
+               ("autotqft.txt", [i for i, f in enumerate(layers["autotqft.txt"], 1) if "\x0c" in f]))
+    if markers[1][1] != list(ATQFT_MARKERS):
+        out.append("LOCATORS the autoTQFT layer carries its page markers at %s, the record pins %s"
+                   % (markers[1][1], list(ATQFT_MARKERS)))
+    sentences = re.findall(r"the marker sits at the end of\s+fields ([0-9, ]+?)\u2014",
+                           texts["REFERENCES.md"], re.S)
+    if len(sentences) < 2:
+        out.append("LOCATORS REFERENCES.md states the marker fields for %d layer(s), the record commits two"
+                   % len(sentences))
+    for (base, ff), printed in zip(markers, sentences):
+        got = [int(x) for x in re.findall(r"\d+", printed)]
+        if got != ff:
+            out.append("LOCATORS REFERENCES.md puts the %s page markers at %s, the committed text layer carries them at %s"
+                       % (base, got, ff))
     return out
 
 
@@ -1300,7 +1854,7 @@ def quote_paras(text):
 
 def cell_quotes(root, texts, ctx):
     out = []
-    sources = [norm(ctx["text_layer"])]
+    sources = [norm(ctx["text_layer"]), norm(ctx["atqft_layer"])]
     qtext = texts["docs/estate-quotes.txt"]
     for chunk in qtext.split("### id=")[1:]:
         body = chunk.split("\n\n", 1)
@@ -1331,7 +1885,7 @@ def cell_quotes(root, texts, ctx):
     bodies = {}
     for chunk in qtext.split("### id=")[1:]:
         head = chunk.split("\n", 1)[0]
-        rest = chunk[1].split("\n### id=", 1)[0]
+        rest = chunk.split("\n", 1)[1] if "\n" in chunk else ""
         parts = rest.split("\n\n", 1)
         bodies[head] = norm(parts[1]) if len(parts) == 2 else ""
     for row in table_rows(texts["REFERENCES.md"], "## 3. Quotations, with their sources", r"`"):
@@ -1341,21 +1895,26 @@ def cell_quotes(root, texts, ctx):
         spans = re.findall(r'"([^"]+)"', quoted) or [quoted]
         frags = [norm(f) for span in spans for f in span.split("\u2026") if len(norm(f)) >= 3]
         src = row[2]
-        if src.startswith("`id "):
-            ident = src.strip("`").split()[-1]
+        loc = re.search(r"(uspace-v2|autotqft)\.txt:(\d+)(?:-(\d+))?", src)
+        idm = re.search(r"\bid `([a-z0-9-]+)`", src)
+        if loc:
+            base = ctx["text_layer"] if loc.group(1) == "uspace-v2" else ctx["atqft_layer"]
+            a = int(loc.group(2))
+            b = int(loc.group(3)) if loc.group(3) else a
+            corpus = norm("\n".join(fields(base)[a - 1:b]))
+        elif idm:
+            ident = idm.group(1)
             if ident not in bodies:
                 out.append("QUOTES REFERENCES.md section 3 cites the id %r, which docs/estate-quotes.txt does not carry" % ident)
                 continue
-            corpus = bodies[ident]
+            corpus = bodies[ident].replace("`", "")
         elif "uspace" in src:
-            loc = re.search(r"uspace-v2\.txt:(\d+)(?:-(\d+))?", src)
-            if loc:
-                a = int(loc.group(1))
-                b = int(loc.group(2)) if loc.group(2) else a
-                corpus = norm("\n".join(fields(ctx["text_layer"])[a - 1:b]))
-            else:
-                corpus = layer
+            corpus = layer
+        elif "autotqft" in src:
+            corpus = norm(ctx["atqft_layer"])
         else:
+            out.append("QUOTES the REFERENCES.md section 3 row cites %r, which names neither a stored id nor a committed layer"
+                       % src[:60])
             continue
         for frag in frags:
             if frag not in corpus:
@@ -1593,6 +2152,70 @@ def cell_pins(root, texts, ctx):
             got = norm(texts["docs/estate-quotes.txt"].split("### id=" + ident, 1)[1].split("\n\n", 1)[1])
             if want and want not in got and got not in want:
                 out.append("PINS the stored quotation %s is not the span %s:%d-%d at %s" % (ident, path, a, b, commit[:7]))
+        joined_docs = "\n".join(texts[n] for n in DOCS)
+        for repo, commit, path, size, blob_oid, printed in ANYON_BLOBS:
+            clone = os.path.join(estate, repo)
+            if not os.path.isdir(os.path.join(clone, ".git")):
+                skips.append("PINS: %s is not cloned under %s, so the anyon route blob was not re-read" % (repo, estate))
+                continue
+            rc, blob, err = run_bytes(["git", "-C", clone, "cat-file", "blob", "%s:%s" % (commit, path)])
+            if rc:
+                out.append("PINS the anyon route %s has no %s at %s (%s)" % (repo, path, commit[:12], err.strip()[:80]))
+                continue
+            if len(blob) != size:
+                out.append("PINS %s:%s at %s is %d bytes, VERIFICATION.md section 10 prints %s"
+                           % (repo, path, commit[:12], len(blob), printed))
+            if blob_oid:
+                rc2, got_oid, _ = run(["git", "-C", clone, "rev-parse", "%s:%s" % (commit, path)])
+                if got_oid.strip() != blob_oid:
+                    out.append("PINS %s:%s at %s is blob %s, the record states %s"
+                               % (repo, path, commit[:12], got_oid.strip(), blob_oid))
+            if path.endswith(".pdf") and PRIOR_ART_CDATE not in blob:
+                out.append("PINS the prior-art PDF no longer carries the CreationDate %r" % PRIOR_ART_CDATE.decode())
+        neuro = os.path.join(estate, "neuronance")
+        if os.path.isdir(os.path.join(neuro, ".git")):
+            rc, oids, _ = run_bytes(["git", "-C", neuro, "rev-parse",
+                                     "%s:%s" % (TOKEN_COMMITS[0], TOKEN_PATH),
+                                     "%s:%s" % (TOKEN_COMMITS[1], TOKEN_PATH)])
+            parts = oids.decode("ascii", "replace").split()
+            if rc or len(parts) != 2 or parts[0] != parts[1]:
+                out.append("PINS %s is not one blob at the two neuronance commits, the record states one file"
+                           " read byte-for-byte identical at two commits" % TOKEN_PATH)
+        for repo, commit, want in ANYON_INSTANTS:
+            clone = os.path.join(estate, repo)
+            if not os.path.isdir(os.path.join(clone, ".git")):
+                continue
+            rc, stamp, err = run(["git", "-C", clone, "show", "-s", "--format=%aI", commit])
+            if rc or not stamp.strip():
+                out.append("PINS %s carries no commit %s to date (%s)" % (repo, commit[:12], err.strip()[:60]))
+                continue
+            got = datetime.fromisoformat(stamp.strip())
+            want_dt = datetime.fromisoformat(want.replace("Z", "+00:00"))
+            if got != want_dt:
+                out.append("PINS %s at %s is authored %s, VERIFICATION.md section 10 prints %s"
+                           % (repo, commit[:12], got.isoformat(), want))
+            if want not in joined_docs:
+                out.append("PINS the author instant %s for %s is printed in no document of this record"
+                           % (want, commit[:12]))
+        auf = os.path.join(estate, "auf-repo")
+        if os.path.isdir(os.path.join(auf, ".git")):
+            rc, roots, _ = run_bytes(["git", "-C", auf, "rev-list", "--max-parents=0", "HEAD"])
+            ids = roots.decode().split()
+            if not ids:
+                out.append("PINS auf-repo exposes no root commit, so the initial-commit date was not re-read")
+            else:
+                root = ids[-1]
+                rc, stamp, _ = run(["git", "-C", auf, "show", "-s", "--format=%aI", root])
+                got = datetime.fromisoformat(stamp.strip())
+                want_dt = datetime.fromisoformat(AUF_INITIAL.replace("Z", "+00:00"))
+                if got != want_dt:
+                    out.append("PINS auf-repo's initial commit is authored %s, the record prints %s"
+                               % (got.isoformat(), AUF_INITIAL))
+                for fname in AFT_EARLY_FILES:
+                    rc, blob, _ = run_bytes(["git", "-C", auf, "cat-file", "blob", "%s:%s" % (root, fname)])
+                    if rc or AFT_EARLY_LABEL not in blob.decode("utf-8", "replace"):
+                        out.append("PINS the auf-repo initial commit's %s no longer carries %r"
+                                   % (fname, AFT_EARLY_LABEL))
     if ctx.get("net"):
         try:
             import urllib.request
@@ -1600,7 +2223,9 @@ def cell_pins(root, texts, ctx):
             return ["PINS: urllib is unavailable, so no external surface was re-read"], skips
         for url, needle, label in (
                 ("https://arxiv.org/abs/2612.41456", "Submitted on 24 Dec 2026", "abs page"),
-                ("https://export.arxiv.org/api/query?id_list=2612.41456", ARXIV["published"], "Atom API")):
+                ("https://export.arxiv.org/api/query?id_list=2612.41456", ARXIV["published"], "Atom API"),
+                ("https://arxiv.org/abs/2612.49146", "Submitted on 30 Dec 2026", "second abs page"),
+                ("https://export.arxiv.org/api/query?id_list=2612.49146", ARXIV2["published"], "second Atom API")):
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             try:
                 with urllib.request.urlopen(req, timeout=45) as fh:
@@ -1611,9 +2236,50 @@ def cell_pins(root, texts, ctx):
             text = body.decode("utf-8", "replace")
             if needle not in text:
                 out.append("PINS the %s no longer prints %r" % (label, needle))
-            if label == "abs page" and str(ARXIV["authors"]) != str(len(re.findall(r'name="citation_author"', text))):
-                out.append("PINS the abs page carries %d authors, the record states %d"
-                           % (len(re.findall(r'name="citation_author"', text)), ARXIV["authors"]))
+            if label in ("abs page", "second abs page"):
+                want_authors = ARXIV["authors"] if label == "abs page" else ARXIV2["authors"]
+                n_authors = len(re.findall(r'name="citation_author"', text))
+                if want_authors != n_authors:
+                    out.append("PINS the %s carries %d authors, the record states %d"
+                               % (label, n_authors, want_authors))
+        try:
+            req = urllib.request.Request("https://crt.sh/?q=aevov.com&output=json",
+                                         headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=60) as fh:
+                certs = json.loads(fh.read().decode("utf-8", "replace"))
+            got_first = min(x["not_before"][:10] for x in certs)
+            if got_first != AEVOV_READ["cert_first"]:
+                out.append("PINS crt.sh now prints the earliest aevov.com not_before %s, the record states %s"
+                           % (got_first, AEVOV_READ["cert_first"]))
+            elif len(certs) != AEVOV_READ["cert_entries"]:
+                skips.append("PINS: crt.sh prints %d entries where the record states %d; the log grows with every "
+                             "reissue and the earliest not_before still matches" % (len(certs), AEVOV_READ["cert_entries"]))
+        except Exception as exc:
+            skips.append("PINS: crt.sh could not be read (%s), so the certificate history was not re-derived"
+                         % str(exc)[:80])
+        try:
+            req = urllib.request.Request("https://aevov.com/", headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=60) as fh:
+                served = fh.read()
+        except Exception as exc:
+            skips.append("PINS: https://aevov.com/ could not be read (%s), so the web-surface counts were not "
+                         "re-derived" % str(exc)[:80])
+            served = None
+        if served is not None:
+            got_sha = hashlib.sha256(served).hexdigest()
+            if got_sha != AEVOV_READ["full_sha"]:
+                skips.append("PINS: the served document hashes %s, the record states %s; the site is live and the "
+                             "read is dated %s, a snapshot and not a fixed artefact"
+                             % (got_sha[:16], AEVOV_READ["sha"], AEVOV_READ["stamp"]))
+            else:
+                if len(served) != AEVOV_READ["bytes"]:
+                    out.append("PINS the served document is %d bytes, the record states %d"
+                               % (len(served), AEVOV_READ["bytes"]))
+                low = served.decode("utf-8", "replace").lower()
+                for needle, cnt in (("anyon", AEVOV_READ["anyon"]), ("anyonic", AEVOV_READ["anyonic"])):
+                    if low.count(needle) != cnt:
+                        out.append("PINS the served document counts %r %d times, the record states %d"
+                                   % (needle, low.count(needle), cnt))
     if ctx.get("census"):
         import urllib.request
         tmp = tempfile.mkdtemp(prefix="check-delineations-census-")
@@ -1641,8 +2307,71 @@ def cell_pins(root, texts, ctx):
                     if "phase" in raw.lower():
                         out.append("PINS the word phase now occurs in the paper, the record states 0 occurrences")
             except Exception as exc:
-                skips.append("PINS: the paper's bytes could not be fetched (%s), so NOTICE.md section 4 was not re-derived"
-                             % str(exc)[:90])
+                skips.append("PINS: the first paper's bytes could not be fetched (%s), so NOTICE.md section 4 "
+                             "was not re-derived" % str(exc)[:90])
+            src2 = os.path.join(tmp, "v2.pdf")
+            try:
+                req = urllib.request.Request("https://arxiv.org/pdf/2612.49146v1", headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(req, timeout=120) as fh, open(src2, "wb") as sink:
+                    shutil.copyfileobj(fh, sink)
+                txt2 = os.path.join(tmp, "v2.txt")
+                rc, _, _ = run(["pdftotext", src2, txt2])
+                if rc:
+                    out.append("PINS pdftotext refused the fetched second paper")
+                else:
+                    raw2 = open(txt2, encoding="utf-8", errors="replace").read()
+                    enc2 = raw2.encode("utf-8")
+                    if len(enc2) != ARXIV2["text_bytes"]:
+                        out.append("PINS the second paper's text is %d bytes, AUTOTQFT.md section 3 prints %d"
+                                   % (len(enc2), ARXIV2["text_bytes"]))
+                    if len(raw2.split("\n")) != ARXIV2["text_fields"]:
+                        out.append("PINS the second paper's text has %d newline-delimited fields, the record "
+                                   "states %d" % (len(raw2.split("\n")), ARXIV2["text_fields"]))
+                    if not hashlib.sha256(enc2).hexdigest().startswith(ARXIV2["text_sha"][:16]):
+                        out.append("PINS the second paper's text hashes %s, the record states %s"
+                                   % (hashlib.sha256(enc2).hexdigest()[:16], ARXIV2["text_sha"][:16]))
+                    ctx["paper2_text"] = raw2
+                    ctx["paper2_counts"] = vocab_counts(raw2)
+                    counts2 = count_stems(raw2)
+                    present2 = [c for c in CONDITIONS if any(counts2[c].values())]
+                    if (len(present2), len(CONDITIONS) - len(present2)) != (5, 3):
+                        out.append("PINS the second paper's bytes return %d present and %d none conditions, "
+                                   "the derived block publishes 5 and 3"
+                                   % (len(present2), len(CONDITIONS) - len(present2)))
+                    total2 = sum(sum(v.values()) for v in counts2.values())
+                    if total2 != 698:
+                        out.append("PINS the second paper's bytes count %d stem occurrences over the 36 stems, "
+                                   "AUTOTQFT.md section 3 prints 698" % total2)
+                    if raw2.lower().count("phase") != 118:
+                        out.append("PINS the second paper's bytes count the word phase %d times, the table prints 118"
+                                   % raw2.lower().count("phase"))
+                    lines2 = raw2.split("\n")
+                    if len(lines2) <= 4234 or lines2[854].strip() != \
+                            "provide more efficient feedback than classical numerical":
+                        out.append("PINS line 855 of the second paper's text no longer prints the classical sentence")
+                    if len(lines2) <= 4234 or "Batch calculations had a memory allocation limit of 60 GiB per job" \
+                            not in lines2[4233]:
+                        out.append("PINS line 4234 of the second paper's text no longer prints the memory-limit sentence")
+                    block2 = re.search(r"```text\n(ART party=arXiv:2612\.49146.*?)```", texts["AUTOTQFT.md"], re.S)
+                    if block2:
+                        for line in block2.group(1).split("\n"):
+                            m2 = re.match(r"^COND party=\S+ artefact=.+? cond=(C-\d|SEC-\d) "
+                                          r"verdict=(none|present|stated) stems=(.+)$", line.strip())
+                            if not m2:
+                                continue
+                            cid, verdict, stemstr = m2.group(1), m2.group(2), m2.group(3)
+                            for pair in stemstr.split(","):
+                                s, _, n = pair.rpartition(":")
+                                if s in counts2[cid] and counts2[cid][s] != int(n):
+                                    out.append("PINS the second paper's bytes count stem %r at %d for %s, "
+                                               "the derived block prints %s" % (s, counts2[cid][s], cid, n))
+                            recomputed = "present" if any(counts2[cid].values()) else "none"
+                            if verdict != recomputed:
+                                out.append("PINS the %s verdict is %s on the fetched bytes, the derived block "
+                                           "prints %s" % (cid, recomputed, verdict))
+            except Exception as exc:
+                skips.append("PINS: the second paper's bytes could not be fetched (%s), so AUTOTQFT.md section 3 "
+                             "was not re-derived" % str(exc)[:90])
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
     return out, skips
@@ -1680,6 +2409,50 @@ QUOTE_SOURCES = (
      "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (190, 191)),
     ("conditions-status-sec", "thermics-repo",
      "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (202, 205)),
+    ("conditions-req-c1", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (119, 119)),
+    ("conditions-req-c2", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (138, 138)),
+    ("conditions-req-c3", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (159, 159)),
+    ("conditions-req-c4", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (176, 176)),
+    ("thermics-170s", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "CONDITIONS.md", (392, 392)),
+    ("thermics-base20-status", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "STATUS.md", (30, 34)),
+    ("thermics-pathway-state", "thermics-repo",
+     "4b1de42b0f25e265120229e603f317a8c26749d5", "PATHWAY.md", (72, 73)),
+    ("neuronance-wave2-bound", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (63, 63)),
+    ("neuronance-validators", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (122, 122)),
+    ("neuronance-blake3-mac", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (149, 149)),
+    ("neuronance-v40", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (17, 17)),
+    ("neuronance-ceiling-block", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (218, 226)),
+    ("neuronance-tau-block", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (779, 784)),
+    ("neuronance-v40-engine", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "README.md", (1150, 1151)),
+    ("neuronance-rungs", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb",
+     "wave4-wasm/src/cascade.rs", (92, 98)),
+    ("token-braid-phase", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb",
+     "wave4-wasm/src/token.rs", (10, 10)),
+    ("token-tau-d", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "wave4-wasm/src/token.rs", (160, 160)),
+    ("token-tau-e", "neuronance", "aace12ba246bc9ec9235181f2c250d979a0dfbcb", "wave4-wasm/src/token.rs", (183, 183)),
+    ("physics-sec-canonical", "physics-of-intelligence",
+     "d37dce2d308c3df119fa7cf6f75f2d7107ad790c", "README.md", (160, 163)),
+    ("delineations-02-sec", "physics-of-intelligence",
+     "d37dce2d308c3df119fa7cf6f75f2d7107ad790c", "delineations/02-lbm-qualification-conditions.md", (75, 78)),
+    ("anyon-eto-braid", "auf-papers",
+     "bdaa4c54e6b3f2c029c04bf918e153739e9cdb0c", "Embodied_Thermodynamic_Organism.pdf", (244, 248)),
+    ("anyon-170b-readme", "lbm-repo",
+     "27165c6927594c16881559c8d3e5d26a89e685f8", "README.md", (26, 26)),
+    ("anyon-170b-memory", "lbm-repo",
+     "27165c6927594c16881559c8d3e5d26a89e685f8", "neuro-cognitive-stack/neuro-memory.md", (6, 6)),
+    ("anyon-auf-plasma", "auf-repo",
+     "8a7e38f78b44a7c266c3d28c4b42ccccc48b0f60", "papers/plasma-drives-unified-field", (23, 25)),
+    ("anyon-priorart-braid", "auf-papers",
+     "38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb",
+     "papers-2026-10-12/formal-prior-art-notice-and-architectural-demarcation-paper.pdf", (77, 82)),
+    ("token-braid-phase-v1", "neuronance", "a946444d5987b649d88a8ed1cf72f7be76970b74",
+     "wave4-wasm/src/token.rs", (10, 10)),
 )
 
 
@@ -1694,15 +2467,20 @@ def cell_dates(root, texts, ctx):
             stamps.add(m.group(0))
     joined = "\n".join(texts[n] for n in DOCS)
     for need in (PDF_CREATED, ARXIV["published"], "2026-12-28", "2026-12-24", "2026-12-14", "2026-06-04",
-                 "2026-01-17", "2026-01-28", "2026-09-14"):
+                 "2026-01-17", "2026-01-28", "2026-09-14",
+                 ATQFT_CREATED, ARXIV2["published"], "2026-12-31", "2026-11-03", "2026-05-17"):
         if need not in joined:
             out.append("DATES the record never states %s" % need)
     if texts["README.md"].count(PDF_CREATED) < 1:
         out.append("DATES README.md section 2 no longer prints the notice's own creation stamp")
+    if texts["README.md"].count(ATQFT_CREATED) < 1:
+        out.append("DATES README.md no longer prints the second notice's own creation stamp")
     if "submitted December 28, 2026" not in joined:
         out.append("DATES the notice's dating line is no longer quoted in the record")
     if "submitted December 28, 2026" not in ctx["text_layer"]:
         out.append("DATES the notice no longer dates the artefact to a December 28 submission")
+    if "Published December 30, 2026" not in ctx["atqft_layer"]:
+        out.append("DATES the second notice no longer dates its artefact to a December 30 publication")
     sec9 = texts["README.md"].split("## 9. The dating line", 1)
     if len(sec9) < 2:
         out.append("DATES README.md carries no dating-line section")
@@ -1716,6 +2494,12 @@ def cell_dates(root, texts, ctx):
             out.append("DATES the estate anchor %s reads %s, after the artefact's own record date" % (label, day))
         if day not in joined:
             out.append("DATES the anchor date %s for %s is stated nowhere in the record" % (day, label))
+    for _route, _clone, _commit, day, _days, _label in ANYON_ROUTES:
+        if day > ARXIV2["published"][:10]:
+            out.append("DATES the anyon route %s reads %s, after the second artefact's record date"
+                       % (_route[:40], day))
+        if day not in joined:
+            out.append("DATES the anyon route date %s is stated nowhere in the record" % day)
     if len(stamps) < 8:
         out.append("DATES only %d distinct calendar dates appear across the record" % len(stamps))
     ctx["dates"] = len(stamps)
@@ -1726,13 +2510,13 @@ def cell_citation(root, texts, ctx):
     out = []
     bib = texts["CITATION.bib"]
     entries = re.findall(r"^@misc\{([a-z0-9]+),", bib, re.M)
-    if len(entries) != 9:
-        out.append("CITATION %d entries in CITATION.bib, the record states 9" % len(entries))
+    if len(entries) != 12:
+        out.append("CITATION %d entries in CITATION.bib, the record states 12" % len(entries))
     if len(set(entries)) != len(entries):
         dupes = [k for k, n in Counter(entries).items() if n > 1]
         out.append("CITATION duplicated keys %s" % ", ".join(dupes))
-    if "| `CITATION.bib` | 9 entries" not in texts["README.md"]:
-        out.append("CITATION README.md section 11 does not state 9 entries")
+    if "| `CITATION.bib` | 12 entries" not in texts["README.md"]:
+        out.append("CITATION README.md section 11 does not state 12 entries")
     body = "\n".join(texts[n] for n in DOCS)
     checks = (
         ("aevov2026spatialnotice", PDF_SHA),
@@ -1744,6 +2528,9 @@ def cell_citation(root, texts, ctx):
         ("afolabi2026c06census", "effd74faf1c84a538888ea75b2b06589a62a91963c4a498c920ff24acbadc54b"),
         ("afolabi2026opensi", "4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7"),
         ("afolabi2026neuronance", "3b78f85342a9df06"),
+        ("aevov2026autotqftnotice", ATQFT_PDF_SHA),
+        ("tang2026autotqft", "1,172,256"),
+        ("afolabi2026priorart", "7da47b9d663cb10f"),
     )
     for key, needle in checks:
         if key not in entries:
@@ -1752,12 +2539,15 @@ def cell_citation(root, texts, ctx):
             out.append("CITATION %s prints %s which no document of this record states" % (key, needle[:32]))
     for needle, why in ((NOTICE_PDF.rsplit("/", 1)[1], "does not name the designated file"),
                         (PDF_SHA, "does not carry the designated digest"),
-                        ("{:,}".format(PDF_BYTES), "does not print the designated byte count")):
+                        ("{:,}".format(PDF_BYTES), "does not print the designated byte count"),
+                        (ATQFT_PDF.rsplit("/", 1)[1], "does not name the second designated file"),
+                        (ATQFT_PDF_SHA, "does not carry the second designated digest"),
+                        ("{:,}".format(ATQFT_PDF_BYTES), "does not print the second designated byte count")):
         if needle not in bib:
             out.append("CITATION the notice entry %s of the document README.md section 2 designates" % why)
     if "arXiv non-exclusive distribution 1.0" not in bib or "nonexclusive-distrib/1.0" not in body:
         out.append("CITATION the subject paper's licence is not stated in both the bib file and the prose")
-    prose = body + "\n" + texts[NOTICE_TXT]
+    prose = body + "\n" + texts[NOTICE_TXT] + "\n" + texts[ATQFT_TXT]
     for token in sorted(set(re.findall(r"\b[0-9a-f]{16,64}\b", bib))):
         if token not in prose:
             out.append("CITATION the bib file prints the digest %s which no document of this record carries"
@@ -1891,7 +2681,7 @@ def cell_priority(root, texts, ctx):
     """The estate's dated priority, recomputed from the two date strings printed in each row."""
     out = []
     doc = texts["PRIORITY.md"]
-    rows = table_rows(doc, "## 1. The estate's anchors, against the artefact's one date",
+    rows = table_rows(doc.split("### 1.1", 1)[0], "## 1. The estate's anchors, against the artefact's one date",
                       r"Quantum Mirror Theory deposit|`aevov/|four-layer Spatial Intelligence definition"
                       r"|C-06 condition census|eight physical conditions")
     if len(rows) != len(ANCHORS):
@@ -1954,6 +2744,107 @@ def cell_priority(root, texts, ctx):
             out.append("PRIORITY README.md section 3 no longer carries the margin %r" % phrase)
     if "recomputes every day count" not in readme:
         out.append("PRIORITY README.md no longer states that this cell recomputes the day counts")
+    art2_day = ARXIV2["published"][:10]
+    arows = table_rows(doc, "### 1.1 The anyon construction, and the routes that date it", r"`aevov/")
+    if len(arows) != len(ANYON_ROUTES):
+        out.append("PRIORITY section 1.1 prints %d route rows, this instrument pins %d anyon routes"
+                   % (len(arows), len(ANYON_ROUTES)))
+    seen_routes = set()
+    for cells in arows:
+        if len(cells) != 5:
+            out.append("PRIORITY section 1.1 has a row with %d cells, the table publishes 5" % len(cells))
+            continue
+        route, day, what, label, days = cells
+        match = next((r for r in ANYON_ROUTES if r[0] == route), None)
+        if match is None:
+            out.append("PRIORITY section 1.1 prints a route this instrument does not pin: %s" % route)
+            continue
+        seen_routes.add(route)
+        _route, _clone, commit, want_day, want_days, want_label = match
+        if day != want_day:
+            out.append("PRIORITY the %s route is pinned at %s, the row reads %s" % (route[:40], want_day, day))
+        if commit[:12] not in route:
+            out.append("PRIORITY the %s row does not name the pinned commit prefix %s" % (route[:40], commit[:12]))
+        if label != want_label:
+            out.append("PRIORITY the %s route carries %r here, section 1.1 labels it %r"
+                       % (route[:40], want_label, label))
+        if not what.strip():
+            out.append("PRIORITY the %s route names no dated print for its claim" % route[:40])
+        margin2 = (datetime.fromisoformat(art2_day) - datetime.fromisoformat(day)).days
+        if margin2 != want_days:
+            out.append("PRIORITY the pinned %s route gives %d days before the second artefact, the constant reads %d"
+                       % (route[:40], margin2, want_days))
+        if days != str(margin2):
+            out.append("PRIORITY the %s row prints %s days before the artefact, its own dates give %d"
+                       % (route[:40], days, margin2))
+    for _route, _clone, _commit, _day, _days, _label in ANYON_ROUTES:
+        if _route not in seen_routes:
+            out.append("PRIORITY section 1.1 carries no row for the pinned route %s" % _route)
+    for phrase, want_n, a, b in ANYON_MARGIN:
+        got_n = (datetime.fromisoformat(b) - datetime.fromisoformat(a)).days
+        if want_n != got_n:
+            out.append("PRIORITY the pinned margin %r reads %d days, its own dates give %d" % (phrase, want_n, got_n))
+        if phrase not in prose and phrase not in collapse(texts["VERIFICATION.md"]):
+            out.append("PRIORITY the margin statement %r is gone from section 1.1 and section 10" % phrase)
+    if ("measured against the artefact's publication date %s rather than the %s date"
+            % (art2_day, art_day)) not in prose:
+        out.append("PRIORITY section 1.1 no longer states which artefact date its margins use")
+    at = collapse(texts["AUTOTQFT.md"])
+    m227 = (datetime.fromisoformat(art2_day) - datetime.fromisoformat("2026-05-17")).days
+    m107 = (datetime.fromisoformat(art2_day) - datetime.fromisoformat("2026-09-14")).days
+    if ("put the estate's anyonic naming %d days and its \u03c0/5 Rust implementation %d days before the artefact"
+            % (m227, m107)) not in at:
+        out.append("PRIORITY AUTOTQFT.md section 12 no longer states the anyon margins as %d and %d days"
+                   % (m227, m107))
+    vhead = "## 10. The anyon construction, at its routes"
+    verif = texts["VERIFICATION.md"]
+    if vhead not in verif:
+        out.append("PRIORITY VERIFICATION.md carries no section 10")
+        return out
+    sec10 = verif.split(vhead, 1)[1]
+    if ARXIV2["published"] not in collapse(sec10):
+        out.append("PRIORITY VERIFICATION.md section 10 no longer prints the second artefact's publication instant")
+    vrows = table_rows(verif, vhead, r"`aevov/|the same file")
+    if len(vrows) != 6:
+        out.append("PRIORITY VERIFICATION.md section 10 prints %d route rows, the record derives its counts from 6"
+                   % len(vrows))
+    commits = set()
+    repos = set()
+    dayset = set()
+    for cells in vrows:
+        if len(cells) != 5:
+            out.append("PRIORITY the section 10 table has a row with %d cells" % len(cells))
+            continue
+        commits |= set(re.findall(r"`([0-9a-f]{12})`", cells[0]))
+        repos |= set(re.findall(r"`aevov/([A-Za-z0-9\-]+)`", cells[0]))
+        if not re.match(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$", cells[2]):
+            out.append("PRIORITY the section 10 row prints the unreadable instant %r" % cells[2])
+            continue
+        got_margin = (datetime.fromisoformat(art2_day)
+                      - datetime.fromisoformat(cells[2][:10])).days
+        if cells[4] != str(got_margin):
+            out.append("PRIORITY the section 10 row prints %s days before the artefact, its instant gives %d"
+                       % (cells[4], got_margin))
+        dayset.add(got_margin)
+    if dayset:
+        counts_line = ("The table's counts: %d route rows, %d distinct commits, %d distinct repositories, "
+                       "%d day counts before the artefact ranging %d to %d"
+                       % (len(vrows), len(commits), len(repos), len(dayset), min(dayset), max(dayset)))
+        if counts_line not in collapse(verif):
+            out.append("PRIORITY VERIFICATION.md section 10 no longer states the counts line %r" % counts_line)
+        if {r[4] for r in ANYON_ROUTES} - dayset:
+            out.append("PRIORITY the section 1.1 day counts no longer sit inside the section 10 set")
+    if "one file read byte-for-byte identical at two commits" not in collapse(verif):
+        out.append("PRIORITY VERIFICATION.md section 10 no longer states the token.rs blob equality")
+    for needle in (format(AEVOV_READ["bytes"], ","), "x-cr8-digest", "`AnyonicVFS` 7 times",
+                   "`anyonKeys` 6 times", "page line %d" % AEVOV_READ["fibonacci_line"],
+                   "page lines %s" % AEVOV_READ["braid_lines"], "%d log entries" % AEVOV_READ["cert_entries"],
+                   AEVOV_READ["cert_first"], AEVOV_READ["stamp"], "`Math.PI / 5` and `meshwork` occur 0 times"):
+        if needle not in sec10:
+            out.append("PRIORITY VERIFICATION.md section 10 no longer prints the web-surface read %r" % needle)
+    for zero in ("`anyon` occurs 0 times", "`Fibonacci` 0 times", "`\u03c0/5` 0 times"):
+        if zero not in collapse(sec10):
+            out.append("PRIORITY VERIFICATION.md section 10 no longer states the Zenodo deposit read %r" % zero)
     return out
 
 
@@ -1968,7 +2859,7 @@ def vocab_table_rows(texts):
                       r"`[^`]+`")
     parsed = {}
     for cells in rows:
-        if len(cells) != 4 or not cells[0].startswith("`"):
+        if len(cells) != 5 or not cells[0].startswith("`"):
             continue
         parsed[cells[0].strip("`")] = [c for c in cells[1:]]
     return parsed
@@ -1993,18 +2884,18 @@ def cell_pack(root, texts, ctx):
     for label in table:
         if label not in VOCAB:
             out.append("PACK PRIORITY.md section 3 counts a string this instrument does not pin: %r" % label)
-    header = re.search(r"^\| term \|([^|]+)\|([^|]+)\|([^|]+)\|$", texts["PRIORITY.md"], re.M)
+    header = re.search(r"^\| term \|([^|]+)\|([^|]+)\|([^|]+)\|([^|]+)\|$", texts["PRIORITY.md"], re.M)
     if not header:
         out.append("PACK PRIORITY.md section 3 has no column header to read the corpus sizes from")
     else:
-        sizes = [format(n, ",") for n in (ARXIV["text_bytes"], 33232, 74242)]
+        sizes = [format(n, ",") for n in (ARXIV["text_bytes"], 33232, 74242, ARXIV2["text_bytes"])]
         for col, size in zip(header.groups(), sizes):
             if size not in col:
                 out.append("PACK the published column %r does not name the %s-byte corpus it is counted over"
                            % (col.strip(), size))
     zeros = [k for k in VOCAB_KEYS if VOCAB[k][0] == 0]
     nonzero = [k for k in VOCAB_KEYS if VOCAB[k][0]]
-    stmt = ("The table holds %d counted strings; %d read 0 occurrences in the artefact's text, and the"
+    stmt = ("The table holds %d counted strings; %d read 0 occurrences in the Uspace artefact's text, and the"
             % (len(VOCAB_KEYS), len(zeros)))
     if stmt not in collapse(texts["PRIORITY.md"]):
         out.append("PACK PRIORITY.md section 3 no longer states the read as %d strings of which %d are zero"
@@ -2020,6 +2911,14 @@ def cell_pack(root, texts, ctx):
                             ("NOTICE.md", "%d of the %d counted strings read 0 occurrences" % (len(zeros), len(VOCAB_KEYS)))):
             if phrase not in collapse(texts[doc]):
                 out.append("PACK %s no longer carries the vocabulary read as %r" % (doc, phrase))
+    zeros2 = [k for k in VOCAB_KEYS if VOCAB[k][3] == 0]
+    nz2 = sorted((k for k in VOCAB_KEYS if VOCAB[k][3]), key=lambda k: -VOCAB[k][3])
+    enum2 = (", ".join("`%s` %d" % (k, VOCAB[k][3]) for k in nz2[:-1])
+             + " and `%s` %d" % (nz2[-1], VOCAB[nz2[-1]][3]))
+    stmt2 = ("In the autoTQFT artefact's text the same count reads %d zeros and %d non-zeros: %s"
+             % (len(zeros2), len(VOCAB_KEYS) - len(zeros2), enum2))
+    if stmt2 not in collapse(texts["PRIORITY.md"]):
+        out.append("PACK PRIORITY.md section 3 no longer states the second artefact's read as %r" % stmt2)
     for claim in ("`lattice` 0 times", "`packing` 0 times", "`substrate` 0 times"):
         if claim.replace("`", "") not in collapse(texts["README.md"]).replace("`", ""):
             out.append("PACK README.md section 3 no longer states %s in the artefact's text" % claim)
@@ -2036,13 +2935,22 @@ def cell_pack(root, texts, ctx):
         out.append("PACK VERIFICATION.md no longer states how many stems the census cross-check shares")
     paper = ctx.get("paper_counts")
     if paper is None:
-        skips.append("PACK: the artefact column was not re-counted. `--census` fetches the paper's bytes and "
-                     "counts them again.")
+        skips.append("PACK: the Uspace artefact column was not re-counted. `--census` fetches the paper's bytes "
+                     "and counts them again.")
     else:
         for label in sorted(VOCAB_KEYS):
             if paper[label] != VOCAB[label][0]:
                 out.append("PACK the paper's bytes read %d occurrences of %r, the published column is %d"
                            % (paper[label], label, VOCAB[label][0]))
+    paper2 = ctx.get("paper2_counts")
+    if paper2 is None:
+        skips.append("PACK: the autoTQFT artefact column was not re-counted. `--census` fetches "
+                     "arXiv:2612.49146v1 and counts its bytes again.")
+    else:
+        for label in sorted(VOCAB_KEYS):
+            if paper2[label] != VOCAB[label][3]:
+                out.append("PACK the second paper's bytes read %d occurrences of %r, the published column is %d"
+                           % (paper2[label], label, VOCAB[label][3]))
     for corpus, key, column, flag in (("aevov/thermics CONDITIONS.md", "conditions_counts", 1, "--pins"),
                                       ("aevov/neuronance README.md", "neuronance_counts", 2, "--pins")):
         got = ctx.get(key)
@@ -2079,7 +2987,7 @@ def cell_pack(root, texts, ctx):
 
 OFFLINE = (cell_files, cell_docs, cell_audit, cell_stems, cell_register, cell_priority, cell_cascade,
            cell_bands, cell_layers, cell_counts, cell_locators, cell_quotes, cell_pins, cell_dates,
-           cell_citation, cell_license, cell_boundary, cell_pack)
+           cell_citation, cell_license, cell_boundary, cell_pack, cell_matrix, cell_arith, cell_figure)
 
 
 def run_all(root, ctx):
@@ -2178,7 +3086,7 @@ def _mutate_status_path(s):
 
 
 def _mutate_readme_lines(s):
-    return s.replace("| `LICENSE` | CC BY 4.0 | 69 |", "| `LICENSE` | CC BY 4.0 | 68 |")
+    return s.replace("| `LICENSE` | CC BY 4.0 | 72 |", "| `LICENSE` | CC BY 4.0 | 68 |")
 
 
 def _mutate_boundary_fragment(s):
@@ -2223,7 +3131,7 @@ def _mutate_license_docs(s):
 MUTANTS = (
     ("AUDIT", "README.md", _mutate_readme, "this record's verdict for"),
     ("STEMS", "NOTICE.md", _mutate_notice_stems, "verdict"),
-    ("STEMS", "NOTICE.md", _mutate_notice_art, "the ART row prints fields="),
+    ("STEMS", "NOTICE.md", _mutate_notice_art, "ART row prints fields="),
     ("CASCADE", "README.md", _mutate_readme_cascade, "gives"),
     ("BANDS", "NOTICE.md", _mutate_notice_bands, "no longer transcribes"),
     ("LAYERS", "README.md", _mutate_layers, "Metabolic layer"),
@@ -2243,8 +3151,8 @@ MUTANTS = (
     ("BOUNDARY", "README.md", _mutate_readme_assertion, "hardware operation"),
     ("BOUNDARY", "README.md", _mutate_boundary_fragment, "fragment"),
     ("BOUNDARY", "STATUS.md", _mutate_token_value, "Hub token form"),
-    ("FILES", "README.md", lambda s: s.replace("| `LICENSE` | CC BY 4.0 | 69 |", "| `LICENCE.md` | CC BY 4.0 | 69 |"), "names"),
-    ("FILES", "README.md", _mutate_readme_lines, "carries 69 newlines"),
+    ("FILES", "README.md", lambda s: s.replace("| `LICENSE` | CC BY 4.0 | 72 |", "| `LICENCE.md` | CC BY 4.0 | 72 |"), "names"),
+    ("FILES", "README.md", _mutate_readme_lines, "README.md section 11 prints"),
     ("DOCS", "README.md", lambda s: s.replace("239,867", "239,860"), "the notice's byte count"),
     ("REGISTER", "NOTICE.md", lambda s: s.replace("The verdict words divide 4 `None` and 4 `Absent`",
                                                   "The verdict words divide 5 `None` and 3 `Absent`"), "4 None and 4 Absent"),
@@ -2252,6 +3160,9 @@ MUTANTS = (
     ("PINS", "VERIFICATION.md", _mutate_sec3_counts, "section 3 gives"),
     ("PRIORITY", "PRIORITY.md", _mutate_priority_days, "its own two dates give"),
     ("PACK", "PRIORITY.md", _mutate_pack_counts, "the published row for"),
+    ("MATRIX", "AUTOTQFT.md", lambda s: s.replace("≥ 0.60 to ≥ 0.95", "≥ 0.65 to ≥ 0.95"), "the pair of floors"),
+    ("ARITH", "AUTOTQFT.md", lambda s: s.replace("2^6 · 125", "2^6 · 126"), "factorises"),
+    ("FIGURE", "AUTOTQFT.md", lambda s: s.replace("| A2 (W2) | 0.40 |", "| A2 (W2) | 0.45 |"), "the A2 bar"),
 )
 
 

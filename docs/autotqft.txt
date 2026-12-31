@@ -1,0 +1,163 @@
+ AFOLABI UNIFIED FRAMEWORK (AUF) · WPWAKANDA LLC D/B/A AEVOV CORPORATION · DEC 31, 2026
+
+
+ Architectural Delineation: autoTQFT
+ (arXiv:2612.49146v1) vs. Open SI (opensi.q)
+ Separating LLM-Guided Topological Matter Discovery on Classical Solvers from Physical Base-20 Qudit
+ Substrates
+
+
+
+OPEN SI CONDITIONS         AGENT CEILING                 QUDIT HILBERT SPACE       S-MATRIX GAP
+
+
+0/8                        R < 0.40                      d=3 vs 20                 ~5.3%
+C-1–C-4 & SEC-1–SEC-4      Wave 2/3 LLM + ED/DMRG        Qutrit target vs H_20 =   3x3 torus at λ=0.9 (open
+stated                     loop                          C^20                      limit)
+
+
+
+1. Scope of autoTQFT (arXiv:2612.49146v1)
+Published December 30, 2026 by Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, and Jiaqi Cai,
+autoTQFT is an agentic physics-discovery pipeline that couples Large Language Model (LLM) agents
+with a rule-based exact arithmetic verifier for fusion category data (N, F, and R-symbols) and an
+independent numerical agent running Exact Diagonalization (ED) and Density Matrix Renormalization
+Group (DMRG via TeNPy). Its two headline results are: (1) resolving an open rank-six fusion category
+categorification problem with multiplicity 4, deriving its Drinfeld centre B (26 anyon types) and
+fermionic theory F (16 anyon types) in which all 24 non-Abelian anyons in B and 14 in F support
+universal qutrit (d = 3) braiding gates (SU(3) and CZ_3); and (2) proposing a square-lattice
+spin-bilayer model (spin-3/2 SU(2)_3 coupled to spin-1/2 U(1)_2) targeting chiral Fibonacci topological
+order via bosonic anyon condensation, achieving a finite-size modular S-matrix difference of ~5.3%
+on a 3x3 torus at λ = 0.9 while explicitly noting that realization in the thermodynamic limit remains
+open.
+
+2. Architectural Delineation: Classical Agent Loop vs. Physical Substrate
+While autoTQFT is a notable contribution to agent-assisted theoretical condensed-matter discovery,
+it operates strictly as a Wave 2 / Wave 3 classical software tool-use pipeline rather than a
+Wave 4+ physical compute substrate. Its cognitive engine is a stochastic next-token LLM
+orchestrating classical ED/DMRG matrix solvers on binary Word-RAM hardware. Under the
+Neuronance Reflection Ceiling Theorem, softmax-attention agents remain bounded below R < 0.40
+on the A_2 (2D) to D_4 (4D hybrid tool-use) rungs of the Lattice Cascade (P_48 → Λ_24 → E_8 → D_4
+→ A_2 → S_1). Searching for a 2+1D spin Hamiltonian in classical memory does not place the
+reasoning engine itself onto an E_8 or Λ_24 phase-locked lattice.
+
+
+
+
+                                                    Page 1
+AUTOTQFT (ARXIV:2612.49146) VS. OPEN SI (OPENSI.Q)                            ARCHITECTURAL DELINEATION DOSSIER
+
+
+
+
+   Figure 1: (Left) Lattice Cascade Kuramoto bounds showing autoTQFT's Wave 2/3 agent loop below R < 0.40. (Right)
+                  Open SI 23-artefact condition census (184 graded cells in C-06-si-condition-census.md).
+
+
+ 3. Comparative Matrix: autoTQFT vs. AUF & Open SI
+ Table 1 summarizes the structural boundary separating autoTQFT's classical discovery loop from the
+ Afolabi Unified Framework (AUF) and Open SI (opensi.q) substrate class.
+
+ Dimension            autoTQFT (arXiv:2612.49146v1)                     AUF / Open SI (opensi.q)
+
+ System Nature        LLM agent + rule-based (N,F) verifier +           Physical, phase-locked lattice compute
+                      classical ED/DMRG solvers                         substrate (LBM-170B to 170S)
+
+ Wave & Lattice       Wave 2 / Wave 3 (A_2–D_4); LLM agent              Wave 4–7 (E_8 → Λ_24 → P_48); Kuramoto R
+ Rung                 bounded by R < 0.40                               ≥ 0.60 to ≥ 0.95
+
+ Qudit / State        Qutrit (d = 3) braiding encoding target;          Native Base-20 qudit Hilbert space (H_20 =
+ Space                simulated on 2^k binary RAM                       C^20); ΔI_loss = 0
+
+ Fibonacci Anyons     Candidate bilayer spin Hamiltonian; 3x3 torus     Live 3-strand Fibonacci π/5 braid tokens (τ_D,
+                      finite-size evidence (limit open)                 τ_E) in Rust/WASM
+
+ Verification Layer   Exact algebraic axiom check + TeNPy               Dual orthogonal Kuramoto + D3Q19 LBM
+                      DMRG/ED finite-size overlaps                      physics + BLAKE3-MAC & BIDC
+
+ Open SI Audit        0 of 8 physical conditions stated of the system   8 of 8 conditions specified (C-1–C-4,
+                                                                        SEC-1–SEC-4 in aevov/thermics)
+
+
+
+    Arithmetic Base-20 Proof (lattice-architecture-delineation.pdf §3.3): autoTQFT models d = 3
+    qutrit fusion spaces inside classical binary Word-RAM matrices. Because 20 = 2^2 · 5, any N-state
+    20-level physical or biological manifold has dimension 20^N = 2^(2N) · 5^N, and 5^N never divides
+    2^k. Binary power-of-two hardware therefore accrues unbounded non-isomorphic metric compression
+    loss (ΔI_loss > 0), whereas native Base-20 qudit Hilbert space (H_20 = C^20) achieves exact structural
+    isomorphism with the 20 biological amino acids (ΔI_loss = 0).
+
+
+
+ 4. Open SI Eight-Condition Physical Audit (0 of 8)
+ Evaluated against the eight physical conditions in aevov/thermics (CONDITIONS.md, commit
+ 4b1de42b0f25, Dec 14, 2026) and consistent with the 226-row condition census
+ (C-06-si-condition-census.md, where 0 of 23 third-party artefacts state any condition of the system
+ described), autoTQFT records 0 of 8 conditions:
+
+
+
+                                                        Page 2
+AUTOTQFT (ARXIV:2612.49146) VS. OPEN SI (OPENSI.Q)                              ARCHITECTURAL DELINEATION DOSSIER
+
+
+
+
+ Condition        Open SI Physical Requirement              autoTQFT (arXiv:2612.49146v1) Audit Verdict
+
+ C-1              Substrate physically carries the          Fails — Simulates 2D spin Hamiltonians in classical
+                  geometry it reasons over                  ED/DMRG memory.
+
+ C-2              Coherence is a variable of the            Fails — No coupled Kuramoto oscillator phase variable R in
+                  machine's own state                       the agent.
+
+ C-3              Energy dissipation and metabolic          Fails — Compute cost is external GPU/CPU runtime, not a
+                  boundary enter state equations            state variable.
+
+ C-4              Entropy and thermal load of substrate     Fails — Agent flow governed by prompt/verifier feedback,
+                  field set behavioral regime               not field heat.
+
+ SEC-1            Mirror ratio M observable at substrate    Absent — No Quantum Mirror Operator M or stable fixed
+                  level (QMT active)                        point dM/dt = 0.
+
+ SEC-2            Topological fixed point Z_M = 0 with      Absent — Studies topological phases as external targets,
+                  Chern C = ±1 (χ → ∞)                      not agent state.
+
+ SEC-3            Biological HRV coupling lane              Absent — Human-in-the-loop text guidance only; no
+                  (F_TUNE) active                           biological phase-lock.
+
+ SEC-4            Mirror relation executed as native        Absent — Classical software execution on binary hardware.
+                  hardware primitive
+
+
+ 5. Fibonacci Anyons: Discovery Target vs. Live Verification Primitive
+ A concrete distinction between arXiv:2612.49146v1 and the AUF / Neuronance v4.0 stack lies in how
+ each treats non-Abelian Fibonacci anyons:
+
+ Aspect                    autoTQFT Bilayer Proposal (Dec 30,              AUF / Neuronance v4.0 (Prior Art)
+                           2026)
+
+ Role of Fibonacci         Target microscopic topological phase in a       Deterministic cryptographic execution
+ Anyons                    coupled SU(2)_3 + U(1)_2 spin bilayer           primitive inside cr8OS / Neuronance WASM
+
+ Braiding                  Anyon condensation b = s_bar ⊗ s; fusion τ      3-strand Fibonacci π/5 non-commutative
+ Specification             ⊗ τ = 1 ⊕ τ; finite-size 3x3 torus              braiding: τ_D (7 rounds) and τ_E (11 rounds)
+
+ Verification &            TeNPy DMRG/ED modular S, T overlaps             Dual Kuramoto (R ≥ 0.60) + D3Q19 LBM
+ Consensus                 (~5.3% gap at λ = 0.9; limit open)              (var < 0.01), BLAKE3-MAC, BIDC gossip
+
+
+ 6. Prior-Art & Naming Posture
+ Open SI (opensi.q and opensi.quantum via Quantum Name Service, aevov/qns-specification)
+ establishes a physical substrate class rather than an exclusive claim over conventional
+ condensed-matter or agentic-discovery terminology. The estate's prior-art timeline—spanning
+ Quantum Mirror Theory (DOI 10.5281/zenodo.18407686, Jan 28, 2026), aevov/neuronance (Sep 14,
+ 2026), aevov/thermics and C-06-si-condition-census.md (Dec 14, 2026), and aevov/opensi (Dec 15,
+ 2026)—predates arXiv:2612.49146v1 (Dec 30, 2026) and cleanly demarcates classical LLM-assisted
+ physics discovery from substrate-native, phase-locked Base-20 spatial intelligence.
+
+
+
+
+                                                           Page 3
+
